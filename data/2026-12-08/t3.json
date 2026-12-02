@@ -1,0 +1,987 @@
+{
+  "date": "2026-12-08",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:25:04.485Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Run at the park, then parachute and tunnels at Total Tot Time",
+          "main": {
+            "ref": "place:rock-quarry-park",
+            "arrive": "09:30",
+            "leave": "12:00",
+            "also": [
+              {
+                "ref": "event:durham-rec:19599:2026-12-08",
+                "source": {
+                  "kind": "event",
+                  "title": "Total Tot Time",
+                  "start": "2026-12-08T10:00:00",
+                  "end": "2026-12-08T12:00:00",
+                  "venue": "Edison Johnson Rec Ctr",
+                  "address": "W Murray Ave, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "cost": null,
+                  "lat": 36.0299,
+                  "lon": -78.9011,
+                  "ages": "0 - 6",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "why": "Your 3-year-old plays at Rock Quarry Park first, then goes to Total Tot Time at Edison Johnson Rec Center for gym play with a parachute and tunnels. A family needs to sign up.",
+            "tips": [
+              "Let {them} burn off wiggles at the park so the gym feels fun.",
+              "Tell {them} the parachute is next, then walk to the car together.",
+              "Head home for lunch right after so the nap goes smoothly."
+            ],
+            "interests": [
+              "movement",
+              "music"
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Rock Quarry Park",
+              "address": "701 Stadium Dr, Durham, NC",
+              "lat": 36.03166363636364,
+              "lon": -78.90176545454545,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+              "amenities": [
+                "playground",
+                "splashpad",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "A slow garden morning in Raleigh where your 3-year-old can wander, look closely and choose where to go.",
+              "tips": [
+                "Give {them} a small job, like finding something red.",
+                "Bring water and a snack."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:wake:25082",
+              "arrive": "09:55",
+              "leave": "11:40",
+              "also": [
+                {
+                  "ref": "place:falcon-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Falcon Park",
+                    "address": "611 E. Academy Street, Fuquay-Varina, NC",
+                    "lat": 35.5858018605673,
+                    "lon": -78.79303938673571,
+                    "url": "https://www.fuquay-varina.org/Facilities/Facility/Details/9",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "south-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old joins a read-aloud of The Polar Express with train activities at Fuquay-Varina Community Library, then plays at Falcon Park.",
+              "tips": [
+                "Ask {them} to call out the train sounds.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "vehicles"
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "The Polar Express",
+                "start": "2026-12-08T10:00:00-05:00",
+                "end": "2026-12-08T11:00:00-05:00",
+                "venue": "Fuquay-Varina Community Library",
+                "address": "271 Bramblehill Drive, Fuquay-Varina, NC",
+                "url": "https://www.wake.gov/events/polar-express-1",
+                "cost": "Free",
+                "lat": 35.5850617253451,
+                "lon": -78.7802518504044,
+                "ages": "All Ages",
+                "registration": null,
+                "indoor": true,
+                "area": "south-wake",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6b069baae294dee6f1c23fed:2026-12-08T09:30:00",
+              "arrive": "09:25",
+              "leave": "10:50",
+              "also": [
+                {
+                  "ref": "place:apex-jaycee-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Apex Jaycee Park",
+                    "address": "451 W Williams St",
+                    "lat": 35.73153667419235,
+                    "lon": -78.8606349988391,
+                    "url": "https://www.apexnc.org/797/Apex-Jaycee-Park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old sings and plays simple games at Bible Story Time at Apex UMC, with faith-based stories, then plays at Apex Jaycee Park.",
+              "tips": [
+                "Sit close so {they} can join the songs.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "music"
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Apex UMC - Bible Story Time",
+                "start": "2026-12-08T09:30:00",
+                "end": "2026-12-08T10:00:00",
+                "venue": "Apex UMC",
+                "address": "100 S Hughes St, Apex, NC 27502",
+                "url": "https://www.facebook.com/events/1460418503827812/1460418513827811",
+                "cost": null,
+                "lat": 35.7295708,
+                "lon": -78.8500597,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Rock Quarry Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Rock Quarry Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Walk to Edison Johnson Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Total Tot Time"
+            },
+            {
+              "start": "12:00",
+              "end": "12:10",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "12:10",
+              "end": "12:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:30",
+              "end": "13:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Make art at the Art Cart, then play at Heater Park",
+          "main": {
+            "ref": "event:macaroni-kid:6ae6db3bf8b8c308e54f0264:2026-12-08T12:00:00",
+            "arrive": "14:00",
+            "leave": "15:40",
+            "also": [
+              {
+                "ref": "place:heater-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Heater Park",
+                  "address": "400 S West Street, Cary, NC",
+                  "lat": 35.782741238152695,
+                  "lon": -78.78762242839083,
+                  "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                  "amenities": [
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "After quiet time, your 3-year-old tries creative projects at the Art Cart at DCP Academy Pavilion, then plays at Heater Park.",
+            "tips": [
+              "Let {them} choose what to make and stop when {they} {is} done.",
+              "Bring wipes and a snack for the park.",
+              "Say the park is next when it is time to go."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Art Cart",
+              "start": "2026-12-08T12:00:00",
+              "end": "2026-12-08T15:00:00",
+              "venue": "DCP Academy Pavilion",
+              "address": "327 S Academy St, Cary, NC 27511",
+              "url": "https://downtowncarypark.com/things-to-do/calendar/w_art-cart-263",
+              "cost": "Art Cart Events Art Cart Dec 8, 2026 12:00 pm - 3:00 pm DCP Academy Pavilion Plan Your Visit Follow Us on Social Media: Let your creativity bloom with our Art Cart in the Park! Explore a world of artistic possibilities with our free offerings",
+              "lat": 35.7837385,
+              "lon": -78.7809406,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "14:00",
+              "leave": "15:30",
+              "why": "An easy garden walk after quiet time, with room for your 3-year-old to wander and look around.",
+              "tips": [
+                "Bring a snack and water.",
+                "Let {them} choose which way to turn."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:wake:24999",
+              "arrive": "14:15",
+              "leave": "16:00",
+              "also": [
+                {
+                  "ref": "place:optimist-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Optimist Park",
+                    "address": "5900 Whittier Dr, Raleigh, NC 27609",
+                    "lat": 35.86353,
+                    "lon": -78.64661,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/optimist-park",
+                    "amenities": [
+                      "community-center",
+                      "pool",
+                      "nature",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old watches model trains travel through scenes at North Regional Library, then plays at Optimist Park.",
+              "tips": [
+                "Ask {them} to find the longest train.",
+                "Save a snack for the park."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-08T13:30:00-05:00",
+                "end": "2026-12-08T16:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-13",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:rocky-creek-park",
+              "arrive": "14:00",
+              "leave": "15:30",
+              "why": "Your 3-year-old gets an easy afternoon on the playground at Rocky Creek Park in Durham.",
+              "tips": [
+                "Bring water and a snack.",
+                "Give a five-minute warning before leaving."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Rocky Creek Park",
+                "address": "1014 N Elizabeth St, Durham, NC",
+                "lat": 36.0026175,
+                "lon": -78.8900025,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rocky-Creek-Park-62",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:40",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:40",
+              "end": "14:00",
+              "kind": "travel",
+              "title": "Drive to DCP Academy Pavilion"
+            },
+            {
+              "start": "14:00",
+              "end": "15:00",
+              "kind": "outing",
+              "title": "Art Cart"
+            },
+            {
+              "start": "15:00",
+              "end": "15:10",
+              "kind": "travel",
+              "title": "Drive to Heater Park"
+            },
+            {
+              "start": "15:10",
+              "end": "15:40",
+              "kind": "outing",
+              "title": "Heater Park"
+            },
+            {
+              "start": "15:40",
+              "end": "16:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:00",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Explore Marbles Kids Museum, then run at John Chavis Park",
+          "main": {
+            "ref": "event:museum:marbles:44028",
+            "arrive": "10:00",
+            "leave": "12:30",
+            "also": [
+              {
+                "ref": "place:john-chavis-memorial-park",
+                "source": {
+                  "kind": "park",
+                  "title": "John Chavis Memorial Park",
+                  "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                  "lat": 35.7698,
+                  "lon": -78.63021,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                  "amenities": [
+                    "community-center",
+                    "playground",
+                    "carousel",
+                    "fields"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your 3-year-old explores Marbles Kids Museum on Homeschool Day, then burns off energy at John Chavis Memorial Park.",
+            "tips": [
+              "Let {them} pick the first thing to try and stay as long as {they} like{s}.",
+              "Bring a snack to eat at the park.",
+              "Tell {them} the park is next so leaving the museum goes smoothly."
+            ],
+            "interests": [
+              "science",
+              "movement"
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Homeschool Day",
+              "start": "2026-12-08T09:00:00",
+              "end": "2026-12-08T17:00:00",
+              "venue": "Marbles Kids Museum",
+              "address": "201 E Hargett St, Raleigh, NC 27601",
+              "url": "https://marbleskidsmuseum.org/event/46799/",
+              "cost": "Museum admission $12.50 at the door, $9.50 bought ahead; under 1 free",
+              "lat": 35.7789,
+              "lon": -78.6361,
+              "ages": null,
+              "registration": null,
+              "indoor": true,
+              "area": "raleigh",
+              "source": "museum",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:durham-rec:19599:2026-12-08",
+              "arrive": "09:55",
+              "leave": "12:40",
+              "also": [
+                {
+                  "ref": "place:northgate-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Northgate Park",
+                    "address": "300 W Club Blvd, Durham, NC",
+                    "lat": 36.02113714285714,
+                    "lon": -78.89581,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old plays in the gym at Total Tot Time with a parachute and tunnels, then goes to Northgate Park. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle for the gym.",
+                "Save the snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-08T10:00:00",
+                "end": "2026-12-08T12:00:00",
+                "venue": "Edison Johnson Rec Ctr",
+                "address": "W Murray Ave, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                "cost": null,
+                "lat": 36.0299,
+                "lon": -78.9011,
+                "ages": "0 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3bf8b8c308e54f0264:2026-12-08T12:00:00",
+              "arrive": "13:00",
+              "leave": "14:30",
+              "also": [
+                {
+                  "ref": "place:heater-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Heater Park",
+                    "address": "400 S West Street, Cary, NC",
+                    "lat": 35.782741238152695,
+                    "lon": -78.78762242839083,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old tries creative projects at the Art Cart at DCP Academy Pavilion, then plays at Heater Park.",
+              "tips": [
+                "Let {them} choose what to make.",
+                "Bring wipes and a snack."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Art Cart",
+                "start": "2026-12-08T12:00:00",
+                "end": "2026-12-08T15:00:00",
+                "venue": "DCP Academy Pavilion",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_art-cart-263",
+                "cost": "Art Cart Events Art Cart Dec 8, 2026 12:00 pm - 3:00 pm DCP Academy Pavilion Plan Your Visit Follow Us on Social Media: Let your creativity bloom with our Art Cart in the Park! Explore a world of artistic possibilities with our free offerings",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake:25082",
+              "arrive": "09:55",
+              "leave": "11:40",
+              "also": [
+                {
+                  "ref": "place:falcon-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Falcon Park",
+                    "address": "611 E. Academy Street, Fuquay-Varina, NC",
+                    "lat": 35.5858018605673,
+                    "lon": -78.79303938673571,
+                    "url": "https://www.fuquay-varina.org/Facilities/Facility/Details/9",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "south-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old joins a read-aloud of The Polar Express with train activities at Fuquay-Varina Community Library, then plays at Falcon Park.",
+              "tips": [
+                "Ask {them} to call out the train sounds.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "vehicles"
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "The Polar Express",
+                "start": "2026-12-08T10:00:00-05:00",
+                "end": "2026-12-08T11:00:00-05:00",
+                "venue": "Fuquay-Varina Community Library",
+                "address": "271 Bramblehill Drive, Fuquay-Varina, NC",
+                "url": "https://www.wake.gov/events/polar-express-1",
+                "cost": "Free",
+                "lat": 35.5850617253451,
+                "lon": -78.7802518504044,
+                "ages": "All Ages",
+                "registration": null,
+                "indoor": true,
+                "area": "south-wake",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Marbles Kids Museum"
+            },
+            {
+              "start": "10:00",
+              "end": "12:30",
+              "kind": "outing",
+              "title": "Marbles Kids Museum",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:30",
+              "end": "12:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.489Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Tuesday",
+      "tempF": 57,
+      "precipProbability": 2,
+      "shortForecast": "Mostly Sunny",
+      "windMph": 8,
+      "windFrom": "N",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 47,
+          "pop": 2,
+          "cloud": 24
+        },
+        {
+          "t": "06:00",
+          "tempF": 46,
+          "pop": 2,
+          "cloud": 24
+        },
+        {
+          "t": "07:00",
+          "tempF": 46,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "08:00",
+          "tempF": 47,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "09:00",
+          "tempF": 50,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "10:00",
+          "tempF": 52,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "11:00",
+          "tempF": 54,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "12:00",
+          "tempF": 55,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "13:00",
+          "tempF": 56,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "14:00",
+          "tempF": 57,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "15:00",
+          "tempF": 57,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "16:00",
+          "tempF": 56,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "17:00",
+          "tempF": 54,
+          "pop": 1,
+          "cloud": 34
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

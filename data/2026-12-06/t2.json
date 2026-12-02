@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-06",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-28T19:21:53.769Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Decorate holiday cookies, then run at the playground",
+          "main": {
+            "ref": "event:macaroni-kid:6af16abc6d4092bf8d6ecf09:2026-12-06T10:00:00",
+            "arrive": "10:00",
+            "leave": "11:15",
+            "why": "Your toddler decorates a holiday cookie, then burns off energy at C.M. Herndon Park before the nap.",
+            "tips": [
+              "Snack lightly before you go so {they} can enjoy the cookie.",
+              "Tell your child the park comes next to make leaving the table easy."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:c-m-herndon-park",
+                "source": {
+                  "kind": "park",
+                  "title": "C.M. Herndon Park",
+                  "address": "511 Scott King Rd, Durham, NC",
+                  "lat": 35.87651,
+                  "lon": -78.93593500000001,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Holiday Cookie Decorating",
+              "start": "2026-12-06T10:00:00",
+              "end": "2026-12-06T17:00:00",
+              "venue": "For Garden's Sake",
+              "address": "9197 NC-751, Durham, NC 27713",
+              "url": "https://www.facebook.com/events/1743141514481551/1743141524481550",
+              "cost": "Holiday Cookie Decorating Join us for a day of holiday cheer at our Holiday Cookie Decorating event! Enjoy FREE admission and onsite parking as you immerse yourself in festive music and family traditions",
+              "lat": 35.8648218,
+              "lon": -78.9478642,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:marla-dorrel-park",
+              "arrive": "08:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Marla Dorrel Park, then paints a plate with Santa at Color Me Mine.",
+              "tips": [
+                "Let {them} play first, then walk over together.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6aed600b1d6eb729c9e62318:2026-12-06T09:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Paint with Santa @ Color Me Mine",
+                    "start": "2026-12-06T09:00:00",
+                    "end": "2026-12-06T11:00:00",
+                    "venue": "Waverly Place",
+                    "address": "302 Colonades Way, Cary, NC 27518",
+                    "url": "https://waverlycary.com/events/paint-with-santa-color-me-mine/?occurrence=2026-12-06",
+                    "cost": null,
+                    "lat": 35.7382157,
+                    "lon": -78.7782955,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "cary-apex",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Marla Dorrel Park",
+                "address": "111 Thurston Drive, Cary, NC",
+                "lat": 35.74652368501479,
+                "lon": -78.76244117163957,
+                "url": "http://www.kidstogethercary.org/",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:c-m-herndon-park",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "A simple morning of running and climbing at C.M. Herndon Park.",
+              "tips": [
+                "Bring water and a snack.",
+                "Give a five minute warning before you leave."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "C.M. Herndon Park",
+                "address": "511 Scott King Rd, Durham, NC",
+                "lat": 35.87651,
+                "lon": -78.93593500000001,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to For Garden's Sake"
+            },
+            {
+              "start": "10:00",
+              "end": "11:15",
+              "kind": "outing",
+              "title": "For Garden's Sake"
+            },
+            {
+              "start": "11:15",
+              "end": "11:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:35",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Play at the park, then paint a plate with Santa",
+          "main": {
+            "ref": "place:marla-dorrel-park",
+            "arrive": "08:30",
+            "leave": "11:00",
+            "why": "Your toddler plays at Marla Dorrel Park first, then paints a plate with Santa at Color Me Mine.",
+            "tips": [
+              "Let {them} run first so {they} can sit for the painting.",
+              "Bring a snack and a wipe for paint hands."
+            ],
+            "interests": [
+              "movement",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6aed600b1d6eb729c9e62318:2026-12-06T09:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Paint with Santa @ Color Me Mine",
+                  "start": "2026-12-06T09:00:00",
+                  "end": "2026-12-06T11:00:00",
+                  "venue": "Waverly Place",
+                  "address": "302 Colonades Way, Cary, NC 27518",
+                  "url": "https://waverlycary.com/events/paint-with-santa-color-me-mine/?occurrence=2026-12-06",
+                  "cost": null,
+                  "lat": 35.7382157,
+                  "lon": -78.7782955,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Marla Dorrel Park",
+              "address": "111 Thurston Drive, Cary, NC",
+              "lat": 35.74652368501479,
+              "lon": -78.76244117163957,
+              "url": "http://www.kidstogethercary.org/",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6af16abc6d4092bf8d6ecf09:2026-12-06T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:15",
+              "why": "Your toddler decorates a holiday cookie, then plays at C.M. Herndon Park.",
+              "tips": [
+                "Bring a wipe for sticky hands.",
+                "Let {them} pick the sprinkles."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:c-m-herndon-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "C.M. Herndon Park",
+                    "address": "511 Scott King Rd, Durham, NC",
+                    "lat": 35.87651,
+                    "lon": -78.93593500000001,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Holiday Cookie Decorating",
+                "start": "2026-12-06T10:00:00",
+                "end": "2026-12-06T17:00:00",
+                "venue": "For Garden's Sake",
+                "address": "9197 NC-751, Durham, NC 27713",
+                "url": "https://www.facebook.com/events/1743141514481551/1743141524481550",
+                "cost": "Holiday Cookie Decorating Join us for a day of holiday cheer at our Holiday Cookie Decorating event! Enjoy FREE admission and onsite parking as you immerse yourself in festive music and family traditions",
+                "lat": 35.8648218,
+                "lon": -78.9478642,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "north-raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:c-m-herndon-park",
+              "arrive": "09:00",
+              "leave": "10:45",
+              "why": "A relaxed morning of play at C.M. Herndon Park.",
+              "tips": [
+                "Bring water and a snack.",
+                "Give a five minute warning before you leave."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "C.M. Herndon Park",
+                "address": "511 Scott King Rd, Durham, NC",
+                "lat": 35.87651,
+                "lon": -78.93593500000001,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "07:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "07:50",
+              "end": "08:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:10",
+              "end": "08:30",
+              "kind": "travel",
+              "title": "Drive to Marla Dorrel Park"
+            },
+            {
+              "start": "08:30",
+              "end": "08:50",
+              "kind": "outing",
+              "title": "Marla Dorrel Park"
+            },
+            {
+              "start": "08:50",
+              "end": "09:00",
+              "kind": "travel",
+              "title": "Drive to Waverly Place"
+            },
+            {
+              "start": "09:00",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Paint with Santa @ Color Me Mine"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Ride a real fire truck after nap",
+          "main": {
+            "ref": "event:museum:durham-central-park:13952",
+            "arrive": "14:30",
+            "leave": "15:45",
+            "why": "Your toddler climbs up for a fire truck ride at Durham Central Park.",
+            "tips": [
+              "Let {them} look at the truck before climbing up.",
+              "Bring a snack for after."
+            ],
+            "interests": [
+              "vehicles"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "6th Annual Toys and Books for Rides",
+              "start": "2026-12-06T12:00:00",
+              "end": "2026-12-06T16:00:00",
+              "venue": "Durham Central Park",
+              "address": "501 Foster Street, Durham, NC, 27701",
+              "url": "https://durhamcentralpark.org/upcoming-event/6th-annual-toys-and-books-for-rides/",
+              "cost": null,
+              "lat": 36.0008,
+              "lon": -78.9021,
+              "ages": "Featured Events",
+              "registration": null,
+              "indoor": false,
+              "area": "durham",
+              "source": "museum",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:c-m-herndon-park",
+              "arrive": "14:30",
+              "leave": "16:00",
+              "why": "An easy afternoon of running and climbing at C.M. Herndon Park.",
+              "tips": [
+                "Bring a snack and water.",
+                "Give a five minute warning before you leave."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "C.M. Herndon Park",
+                "address": "511 Scott King Rd, Durham, NC",
+                "lat": 35.87651,
+                "lon": -78.93593500000001,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:marla-dorrel-park",
+              "arrive": "14:30",
+              "leave": "16:00",
+              "why": "Your toddler explores the play spaces at Marla Dorrel Park.",
+              "tips": [
+                "Let {them} lead the way.",
+                "Bring a snack for the walk back."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Marla Dorrel Park",
+                "address": "111 Thurston Drive, Cary, NC",
+                "lat": 35.74652368501479,
+                "lon": -78.76244117163957,
+                "url": "http://www.kidstogethercary.org/",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "14:10",
+              "end": "14:30",
+              "kind": "travel",
+              "title": "Drive to Durham Central Park"
+            },
+            {
+              "start": "14:30",
+              "end": "15:45",
+              "kind": "outing",
+              "title": "Durham Central Park"
+            },
+            {
+              "start": "15:45",
+              "end": "16:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:05",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.467Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Sunday",
+      "tempF": 68,
+      "precipProbability": 15,
+      "shortForecast": "Mostly Cloudy then Slight Chance Rain Showers",
+      "windMph": 6,
+      "windFrom": "E",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 53,
+          "pop": 1,
+          "cloud": 69
+        },
+        {
+          "t": "06:00",
+          "tempF": 53,
+          "pop": 1,
+          "cloud": 69
+        },
+        {
+          "t": "07:00",
+          "tempF": 53,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "08:00",
+          "tempF": 54,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "09:00",
+          "tempF": 55,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "10:00",
+          "tempF": 57,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "11:00",
+          "tempF": 60,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "12:00",
+          "tempF": 64,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "13:00",
+          "tempF": 66,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "14:00",
+          "tempF": 67,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "15:00",
+          "tempF": 66,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "16:00",
+          "tempF": 65,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "17:00",
+          "tempF": 63,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "18:00",
+          "tempF": 61,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "19:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "20:00",
+          "tempF": 58,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "21:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "22:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "23:00",
+          "tempF": 60,
+          "pop": 58,
+          "cloud": 89
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

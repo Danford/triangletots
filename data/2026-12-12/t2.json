@@ -1,0 +1,1040 @@
+{
+  "date": "2026-12-12",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-29T11:05:59.607Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Walk a story page by page, then play",
+          "main": {
+            "ref": "event:wake-parks:8358:2026-12-12",
+            "arrive": "09:30",
+            "leave": "11:10",
+            "also": [
+              {
+                "ref": "place:beech-bluff-county-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Beech Bluff County Park",
+                  "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                  "lat": 35.58537279715877,
+                  "lon": -78.6793341971644,
+                  "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                  "amenities": [
+                    "playground",
+                    "garden",
+                    "greenway",
+                    "restroom",
+                    "picnic-shelter"
+                  ],
+                  "indoor": false,
+                  "area": "south-wake",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your toddler walks the StoryWalk from page to page, then plays at the park's playground. The StoryWalk is a drop-in, so come and go as {they} like{s}.",
+            "tips": [
+              "Let your child run ahead to find the next page.",
+              "Bring a snack for the playground.",
+              "Give a five-minute warning, then head to the car."
+            ],
+            "interests": [
+              "stories",
+              "nature",
+              "movement"
+            ],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+              "start": "2026-12-12T08:00:00",
+              "end": "2026-12-12T17:30:00",
+              "venue": "Beech Bluff County Park",
+              "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+              "cost": "Free",
+              "lat": 35.58537279715877,
+              "lon": -78.6793341971644,
+              "ages": null,
+              "registration": false,
+              "indoor": false,
+              "area": "south-wake",
+              "source": "wake-parks",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:museum:durham-central-park:13957",
+              "arrive": "09:30",
+              "leave": "11:10",
+              "also": [
+                {
+                  "ref": "place:old-north-durham-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Old North Durham Park",
+                    "address": "310 W Geer St, Durham, NC",
+                    "lat": 36.004560000000005,
+                    "lon": -78.899686,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Old-North-Durham-Park-52",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Wander the Durham Winter Market outdoors, then burn off energy on the playground at Old North Durham Park. The market is a drop-in.",
+              "tips": [
+                "Bring a snack so your child can graze while you look around.",
+                "Hold hands in the crowd."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "DFM Winter Market",
+                "start": "2026-12-12T09:00:00",
+                "end": "2026-12-12T12:00:00",
+                "venue": "Durham Central Park",
+                "address": "501 Foster Street, Durham, NC, 27701",
+                "url": "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-12/",
+                "cost": null,
+                "lat": 36.0008,
+                "lon": -78.9021,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "durham",
+                "source": "museum",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e04001936d33f73c4958:2026-12-12T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:00",
+              "also": [],
+              "why": "A skating session just for kids under 7 and their parents on an outdoor rink. Tickets are bought in person.",
+              "tips": [
+                "Bring warm socks and gloves.",
+                "Plan to skate in short turns and take breaks."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-12/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a3293793b1ce980ac1329c:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:20",
+              "also": [],
+              "why": "Nature Play Day at the Nature PlaySpace has open-ended play with a museum play facilitator. Your child can build and explore at {their} own pace.",
+              "tips": [
+                "Dress for mud and dirt.",
+                "Let your child choose what to play with."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Play Day",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T12:00:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1697 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1563039434829867/1624087168725093",
+                "cost": "This free, drop-in event runs from 10:00 am to 12:00 pm",
+                "lat": 35.8069733,
+                "lon": -78.715012,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:raleigh:moore-square-winterfaire-1",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "also": [
+                {
+                  "ref": "place:john-chavis-memorial-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "John Chavis Memorial Park",
+                    "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                    "lat": 35.7698,
+                    "lon": -78.63021,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "carousel",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Stroll the Moore Square Winterfaire, a drop-in, then play at John Chavis Memorial Park, which has a playground and a carousel.",
+              "tips": [
+                "Keep a snack handy for after the nap.",
+                "Let your child pick which part of the park to try first."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Moore Square Winterfaire",
+                "start": "2026-12-12T11:00:00",
+                "end": "2026-12-12T21:00:00",
+                "venue": "Moore Square",
+                "address": "201 South Blount St, Raleigh, NC 27601",
+                "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+                "cost": null,
+                "lat": 35.77749,
+                "lon": -78.6358,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "raleigh",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Beech Bluff County Park"
+            },
+            {
+              "start": "09:30",
+              "end": "11:10",
+              "kind": "outing",
+              "title": "Beech Bluff County Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:30",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Watch a parade, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6a621a0583b0448bb953f2c8:2026-12-12T10:00:00",
+            "arrive": "09:50",
+            "leave": "11:50",
+            "also": [
+              {
+                "ref": "place:harper-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Harper Park",
+                  "address": "207 Main St, Knightdale, NC",
+                  "lat": 35.790229270785545,
+                  "lon": -78.48288796000294,
+                  "url": "https://www.knightdalenc.gov/harperpark",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter",
+                    "restroom"
+                  ],
+                  "indoor": false,
+                  "area": "east-wake",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your child watches floats, bands and Santa go by at the Knightdale Christmas Parade, then runs around the playground at Harper Park.",
+            "tips": [
+              "Bring a snack for the wait before the parade.",
+              "Let your toddler wave at the floats and bands.",
+              "Leave the parade when {they} start{s} to tire, then head to the park."
+            ],
+            "interests": [
+              "music",
+              "vehicles",
+              "movement"
+            ],
+            "area": "east-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Christmas Parade",
+              "start": "2026-12-12T10:00:00",
+              "end": null,
+              "venue": "Town of Knightdale",
+              "address": "810 N First Ave, Knightdale, NC 27545",
+              "url": "https://www.knightdalenc.gov/event/christmas-parade-2",
+              "cost": null,
+              "lat": 35.7957839,
+              "lon": -78.4745353,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "east-wake",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:8358:2026-12-12",
+              "arrive": "10:00",
+              "leave": "11:45",
+              "also": [
+                {
+                  "ref": "place:beech-bluff-county-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                    "amenities": [
+                      "playground",
+                      "garden",
+                      "greenway",
+                      "restroom",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "south-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Follow the StoryWalk page by page, then play at the park's playground. The StoryWalk is a drop-in.",
+              "tips": [
+                "Let your child lead the way to each page.",
+                "Pack a snack for the playground."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-12T08:00:00",
+                "end": "2026-12-12T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "also": [
+                {
+                  "ref": "place:heater-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Heater Park",
+                    "address": "400 S West Street, Cary, NC",
+                    "lat": 35.782741238152695,
+                    "lon": -78.78762242839083,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Visit Santa's Workshop in Cary, a drop-in with festive fun, then play at Heater Park.",
+              "tips": [
+                "Come early in your window to avoid lines.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa’s Workshop",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T13:30:00",
+                "venue": "DCP Academy Pavilion and Plaza",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+                "cost": "This event is free and open to the public",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:museum:durham-central-park:13957",
+              "arrive": "09:30",
+              "leave": "11:10",
+              "also": [
+                {
+                  "ref": "place:old-north-durham-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Old North Durham Park",
+                    "address": "310 W Geer St, Durham, NC",
+                    "lat": 36.004560000000005,
+                    "lon": -78.899686,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Old-North-Durham-Park-52",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Browse the Durham Winter Market outdoors, then play at Old North Durham Park. The market is a drop-in.",
+              "tips": [
+                "Bring a snack to share.",
+                "Keep your child close in the crowd."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "DFM Winter Market",
+                "start": "2026-12-12T09:00:00",
+                "end": "2026-12-12T12:00:00",
+                "venue": "Durham Central Park",
+                "address": "501 Foster Street, Durham, NC, 27701",
+                "url": "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-12/",
+                "cost": null,
+                "lat": 36.0008,
+                "lon": -78.9021,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "durham",
+                "source": "museum",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:raleigh:moore-square-winterfaire-1",
+              "arrive": "15:30",
+              "leave": "17:00",
+              "also": [
+                {
+                  "ref": "place:john-chavis-memorial-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "John Chavis Memorial Park",
+                    "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                    "lat": 35.7698,
+                    "lon": -78.63021,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "carousel",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Wander the Moore Square Winterfaire, a drop-in, then play at John Chavis Memorial Park, which has a playground and a carousel.",
+              "tips": [
+                "Bring a snack for the late afternoon.",
+                "Leave the park before it gets dark."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Moore Square Winterfaire",
+                "start": "2026-12-12T11:00:00",
+                "end": "2026-12-12T21:00:00",
+                "venue": "Moore Square",
+                "address": "201 South Blount St, Raleigh, NC 27601",
+                "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+                "cost": null,
+                "lat": 35.77749,
+                "lon": -78.6358,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "raleigh",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Town of Knightdale"
+            },
+            {
+              "start": "09:50",
+              "end": "10:45",
+              "kind": "outing",
+              "title": "Christmas Parade"
+            },
+            {
+              "start": "10:45",
+              "end": "10:55",
+              "kind": "travel",
+              "title": "Drive to Harper Park"
+            },
+            {
+              "start": "10:55",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "Harper Park"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Wander a winter fair, then play at the park",
+          "main": {
+            "ref": "event:raleigh:moore-square-winterfaire-1",
+            "arrive": "14:30",
+            "leave": "16:30",
+            "also": [
+              {
+                "ref": "place:john-chavis-memorial-park",
+                "source": {
+                  "kind": "park",
+                  "title": "John Chavis Memorial Park",
+                  "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                  "lat": 35.7698,
+                  "lon": -78.63021,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                  "amenities": [
+                    "community-center",
+                    "playground",
+                    "carousel",
+                    "fields"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Stroll the Moore Square Winterfaire, a drop-in, then play at John Chavis Memorial Park, which has a playground and a carousel.",
+            "tips": [
+              "Bring a snack for after the nap.",
+              "Let your child pick which part of the park to try first.",
+              "Give a five-minute warning before leaving."
+            ],
+            "interests": [
+              "movement",
+              "music"
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Moore Square Winterfaire",
+              "start": "2026-12-12T11:00:00",
+              "end": "2026-12-12T21:00:00",
+              "venue": "Moore Square",
+              "address": "201 South Blount St, Raleigh, NC 27601",
+              "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+              "cost": null,
+              "lat": 35.77749,
+              "lon": -78.6358,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "raleigh",
+              "source": "raleigh",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:museum:durham-central-park:13957",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "also": [
+                {
+                  "ref": "place:old-north-durham-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Old North Durham Park",
+                    "address": "310 W Geer St, Durham, NC",
+                    "lat": 36.004560000000005,
+                    "lon": -78.899686,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Old-North-Durham-Park-52",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Wander the Durham Winter Market outdoors, then play at Old North Durham Park. The market is a drop-in.",
+              "tips": [
+                "Bring a snack for the park.",
+                "Hold hands in the crowd."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "DFM Winter Market",
+                "start": "2026-12-12T09:00:00",
+                "end": "2026-12-12T12:00:00",
+                "venue": "Durham Central Park",
+                "address": "501 Foster Street, Durham, NC, 27701",
+                "url": "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-12/",
+                "cost": null,
+                "lat": 36.0008,
+                "lon": -78.9021,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "durham",
+                "source": "museum",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-12",
+              "arrive": "09:30",
+              "leave": "11:10",
+              "also": [
+                {
+                  "ref": "place:beech-bluff-county-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                    "amenities": [
+                      "playground",
+                      "garden",
+                      "greenway",
+                      "restroom",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "south-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Walk the StoryWalk page by page, then play at the park's playground. The StoryWalk is a drop-in.",
+              "tips": [
+                "Let your child run ahead to each page.",
+                "Pack a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-12T08:00:00",
+                "end": "2026-12-12T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a621a0583b0448bb953f2c8:2026-12-12T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:45",
+              "also": [
+                {
+                  "ref": "place:harper-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Harper Park",
+                    "address": "207 Main St, Knightdale, NC",
+                    "lat": 35.790229270785545,
+                    "lon": -78.48288796000294,
+                    "url": "https://www.knightdalenc.gov/harperpark",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Watch floats, bands and Santa at the Knightdale Christmas Parade, then play at Harper Park.",
+              "tips": [
+                "Bring a snack for the wait.",
+                "Head to the park when your toddler tires."
+              ],
+              "interests": [
+                "music",
+                "vehicles",
+                "movement"
+              ],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Christmas Parade",
+                "start": "2026-12-12T10:00:00",
+                "end": null,
+                "venue": "Town of Knightdale",
+                "address": "810 N First Ave, Knightdale, NC 27545",
+                "url": "https://www.knightdalenc.gov/event/christmas-parade-2",
+                "cost": null,
+                "lat": 35.7957839,
+                "lon": -78.4745353,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "14:10",
+              "end": "14:30",
+              "kind": "travel",
+              "title": "Drive to Moore Square"
+            },
+            {
+              "start": "14:30",
+              "end": "16:30",
+              "kind": "outing",
+              "title": "Moore Square"
+            },
+            {
+              "start": "16:30",
+              "end": "16:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[short-nap] alternative place:heater-park: leaves 16:10, but event:totc:17496:2026-12-12 ends 16:00; allow 10 minutes to get there and stay at least 20"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.570Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

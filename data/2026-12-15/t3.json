@@ -1,0 +1,1042 @@
+{
+  "date": "2026-12-15",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-12-02T11:05:33.670Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Learn about trees, then run around the playground",
+          "main": {
+            "ref": "event:wake:25138",
+            "arrive": "09:50",
+            "leave": "11:30",
+            "why": "Little Nature Explorers - Trees is a preschool program with a story and hands-on tree games. A family needs to sign up. Then {they} can burn off energy at Leesville Community Park.",
+            "tips": [
+              "Sign up ahead, since this program asks families to register.",
+              "Bring a snack for the park so the move from program to playground is easy.",
+              "Say the park is next so leaving the library feels like a treat."
+            ],
+            "interests": [
+              "nature",
+              "stories"
+            ],
+            "also": [
+              {
+                "ref": "place:leesville-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Leesville Community Park",
+                  "address": "5105 Country Trail, Raleigh, NC 27613",
+                  "lat": 35.88424,
+                  "lon": -78.71549,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                  "amenities": [
+                    "greenway",
+                    "playground",
+                    "garden"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Little Nature Explorers - Trees",
+              "start": "2026-12-15T10:00:00-05:00",
+              "end": "2026-12-15T10:45:00-05:00",
+              "venue": "Leesville Community Library",
+              "address": "5105 Country Trail, Raleigh, NC, 27613",
+              "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "cost": "Free",
+              "lat": 35.8853834071854,
+              "lon": -78.7152342620879,
+              "ages": "Young Children",
+              "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6b0b4569a621c4c6a0e38ae1_20261215:2026-12-15T09:30:00",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Rockers & Learners at We Rock the Spectrum is a toddler time with sensory P.E. Come and go as {they} like{s}, then finish at North Cary Park.",
+              "tips": [
+                "Wear socks and clothes that are easy to move in.",
+                "Let {them} pick the first activity and follow {their} lead."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:north-cary-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "North Cary Park",
+                    "address": "1100 Norwell Boulevard, Cary, NC",
+                    "lat": 35.82069209264168,
+                    "lon": -78.78920258410102,
+                    "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/north-cary-park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Rockers & Learners",
+                "start": "2026-12-15T09:30:00",
+                "end": "2026-12-15T12:30:00",
+                "venue": "We Rock the Spectrum - Cary",
+                "address": "2104 Village Market Place, Morrisville, NC 27560",
+                "url": null,
+                "cost": null,
+                "lat": 35.8082619,
+                "lon": -78.81684659999999,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:durham-rec:19599:2026-12-15",
+              "arrive": "09:50",
+              "leave": "12:00",
+              "why": "Total Tot Time is open gym play with a parachute and tunnels. A family needs to sign up. Stay as long as {they} like{s} before heading home.",
+              "tips": [
+                "Sign up before you go.",
+                "Bring water and a snack for the gym."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-15T10:00:00",
+                "end": "2026-12-15T12:00:00",
+                "venue": "Edison Johnson Rec Ctr",
+                "address": "W Murray Ave, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                "cost": null,
+                "lat": 36.0299,
+                "lon": -78.9011,
+                "ages": "0 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:oakwood-park",
+              "arrive": "15:00",
+              "leave": "16:30",
+              "why": "Start with a short play at Oakwood Park, then settle in for stories, music and crafts at the Xmas Celebration Around the World at the Main Library.",
+              "tips": [
+                "Let {them} get the wiggles out at the park first.",
+                "Bring a small snack for after the craft."
+              ],
+              "interests": [
+                "stories",
+                "music",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:libcal:durham-county-library:17996918",
+                  "source": {
+                    "kind": "event",
+                    "title": "Xmas Celebration Around the World",
+                    "start": "2026-12-15T15:30:00",
+                    "end": "2026-12-15T16:30:00",
+                    "venue": "Main Library",
+                    "address": "300 N. Roxboro St, Durham, NC",
+                    "url": "https://durhamcountylibrary.libcal.com/event/17996918",
+                    "cost": "Free",
+                    "lat": 35.99490876306902,
+                    "lon": -78.8964971677054,
+                    "ages": "Elementary School, Pre-School, Toddler",
+                    "registration": false,
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "libcal",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Oakwood Park",
+                "address": "411 Holloway St, Durham, NC",
+                "lat": 35.9948325,
+                "lon": -78.8938225,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Oakwood-Park-49",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-15",
+              "arrive": "09:30",
+              "leave": "10:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your child walk from page to page of a story outside, at {their} own pace.",
+              "tips": [
+                "Let {them} lead the way to the next page.",
+                "Bring a snack to enjoy at the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-15T08:00:00",
+                "end": "2026-12-15T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Leesville Community Library"
+            },
+            {
+              "start": "09:50",
+              "end": "10:45",
+              "kind": "outing",
+              "title": "Little Nature Explorers - Trees"
+            },
+            {
+              "start": "10:45",
+              "end": "10:55",
+              "kind": "travel",
+              "title": "Walk to Leesville Community Park"
+            },
+            {
+              "start": "10:55",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Leesville Community Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Parachute and tunnels, then the playground",
+          "main": {
+            "ref": "event:durham-rec:19599:2026-12-15",
+            "arrive": "09:50",
+            "leave": "12:30",
+            "why": "At Total Tot Time {they} can play with a parachute and crawl through tunnels in the gym until noon. A family needs to sign up. Rock Quarry Park follows for the playground.",
+            "tips": [
+              "Sign up before you go.",
+              "Bring a water bottle and a snack for the park.",
+              "Tell {them} the playground is next when it is time to go."
+            ],
+            "interests": [
+              "movement",
+              "music"
+            ],
+            "also": [
+              {
+                "ref": "place:rock-quarry-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Rock Quarry Park",
+                  "address": "701 Stadium Dr, Durham, NC",
+                  "lat": 36.03166363636364,
+                  "lon": -78.90176545454545,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                  "amenities": [
+                    "playground",
+                    "splashpad",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "durham",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Total Tot Time",
+              "start": "2026-12-15T10:00:00",
+              "end": "2026-12-15T12:00:00",
+              "venue": "Edison Johnson Rec Ctr",
+              "address": "W Murray Ave, Durham, NC",
+              "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+              "cost": null,
+              "lat": 36.0299,
+              "lon": -78.9011,
+              "ages": "0 - 6",
+              "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+              "indoor": true,
+              "area": "durham",
+              "source": "durham-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6b0b4569a621c4c6a0e38ae1_20261215:2026-12-15T09:30:00",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Rockers & Learners is a toddler time with sensory P.E. Come and go as {they} like{s}, then play at North Cary Park.",
+              "tips": [
+                "Wear socks and clothes that are easy to move in.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:north-cary-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "North Cary Park",
+                    "address": "1100 Norwell Boulevard, Cary, NC",
+                    "lat": 35.82069209264168,
+                    "lon": -78.78920258410102,
+                    "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/north-cary-park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Rockers & Learners",
+                "start": "2026-12-15T09:30:00",
+                "end": "2026-12-15T12:30:00",
+                "venue": "We Rock the Spectrum - Cary",
+                "address": "2104 Village Market Place, Morrisville, NC 27560",
+                "url": null,
+                "cost": null,
+                "lat": 35.8082619,
+                "lon": -78.81684659999999,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake:25138",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Little Nature Explorers - Trees has a story and hands-on tree games. A family needs to sign up. Leesville Community Park follows.",
+              "tips": [
+                "Sign up ahead.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Trees",
+                "start": "2026-12-15T10:00:00-05:00",
+                "end": "2026-12-15T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-15",
+              "arrive": "09:30",
+              "leave": "10:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your child walk from page to page of a story outside.",
+              "tips": [
+                "Let {them} lead the way to the next page.",
+                "Bring a snack to enjoy at the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-15T08:00:00",
+                "end": "2026-12-15T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:oakwood-park",
+              "arrive": "15:00",
+              "leave": "16:30",
+              "why": "Play at Oakwood Park first, then enjoy stories, music and crafts at the Xmas Celebration Around the World at the Main Library.",
+              "tips": [
+                "Let {them} run first so sitting for stories is easier.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "stories",
+                "music",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:libcal:durham-county-library:17996918",
+                  "source": {
+                    "kind": "event",
+                    "title": "Xmas Celebration Around the World",
+                    "start": "2026-12-15T15:30:00",
+                    "end": "2026-12-15T16:30:00",
+                    "venue": "Main Library",
+                    "address": "300 N. Roxboro St, Durham, NC",
+                    "url": "https://durhamcountylibrary.libcal.com/event/17996918",
+                    "cost": "Free",
+                    "lat": 35.99490876306902,
+                    "lon": -78.8964971677054,
+                    "ages": "Elementary School, Pre-School, Toddler",
+                    "registration": false,
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "libcal",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Oakwood Park",
+                "address": "411 Holloway St, Durham, NC",
+                "lat": 35.9948325,
+                "lon": -78.8938225,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Oakwood-Park-49",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Edison Johnson Rec Ctr"
+            },
+            {
+              "start": "09:50",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Total Tot Time",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:00",
+              "end": "12:10",
+              "kind": "travel",
+              "title": "Walk to Rock Quarry Park"
+            },
+            {
+              "start": "12:10",
+              "end": "12:30",
+              "kind": "outing",
+              "title": "Rock Quarry Park"
+            },
+            {
+              "start": "12:30",
+              "end": "12:40",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "12:40",
+              "end": "13:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Wander Oak View's grounds and look for animals",
+          "main": {
+            "ref": "place:historic-oak-view-county-park",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Historic Oak View County Park has a garden, greenway and animals to look for. Let your child set the pace and stop at whatever catches {their} eye.",
+            "tips": [
+              "Bring a snack and water for a break on a picnic shelter.",
+              "Ask {them} to spot animals and plants as you walk.",
+              "Give a ten minute warning before you head home."
+            ],
+            "interests": [
+              "nature",
+              "animals"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Historic Oak View County Park",
+              "address": "4028 Carya Dr., Raleigh, NC  27610",
+              "lat": 35.76980126731367,
+              "lon": -78.57063248179927,
+              "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/historic-oak-view-county-park",
+              "amenities": [
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "animals",
+                "garden"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:hillside-park",
+              "arrive": "11:30",
+              "leave": "13:00",
+              "why": "Play at Hillside Park first, then decorate cupcakes at Giggles and Glaze at W.D. Hill Recreation Center. A family needs to sign up.",
+              "tips": [
+                "Sign up ahead for the cupcake class.",
+                "Keep lunch light so there is room for a sweet treat."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19751",
+                  "source": {
+                    "kind": "event",
+                    "title": "Giggles and Glaze",
+                    "start": "2026-12-15T12:00:00",
+                    "end": "2026-12-15T13:00:00",
+                    "venue": "W.D. Hill Recreation Center",
+                    "address": "1308 Fayetteville St, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/giggles-and-glaze/19751?locale=en-US",
+                    "cost": "$1.50 for Durham residents, $6.50 for others",
+                    "lat": 35.9797,
+                    "lon": -78.8985,
+                    "ages": "2 - 5",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/giggles-and-glaze/19751?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Hillside Park",
+                "address": "1301 S Roxboro St, Durham, NC",
+                "lat": 35.98093222222222,
+                "lon": -78.90178333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "pool",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6b0b4569a621c4c6a0e38ae1_20261215:2026-12-15T09:30:00",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Rockers & Learners is a toddler time with sensory P.E. Come and go as {they} like{s}, then play at North Cary Park.",
+              "tips": [
+                "Wear socks and clothes that are easy to move in.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:north-cary-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "North Cary Park",
+                    "address": "1100 Norwell Boulevard, Cary, NC",
+                    "lat": 35.82069209264168,
+                    "lon": -78.78920258410102,
+                    "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/north-cary-park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Rockers & Learners",
+                "start": "2026-12-15T09:30:00",
+                "end": "2026-12-15T12:30:00",
+                "venue": "We Rock the Spectrum - Cary",
+                "address": "2104 Village Market Place, Morrisville, NC 27560",
+                "url": null,
+                "cost": null,
+                "lat": 35.8082619,
+                "lon": -78.81684659999999,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-15",
+              "arrive": "09:30",
+              "leave": "10:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your child walk from page to page of a story outside.",
+              "tips": [
+                "Let {them} lead the way to the next page.",
+                "Bring a snack to enjoy at the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-15T08:00:00",
+                "end": "2026-12-15T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake:25138",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Little Nature Explorers - Trees has a story and hands-on tree games. A family needs to sign up. Leesville Community Park follows.",
+              "tips": [
+                "Sign up ahead.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Trees",
+                "start": "2026-12-15T10:00:00-05:00",
+                "end": "2026-12-15T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Historic Oak View County Park"
+            },
+            {
+              "start": "09:30",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Historic Oak View County Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:20",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "retried": [
+        "[quiet] main place:rock-quarry-park: leaves 11:45, but event:durham-rec:19599:2026-12-15 ends 12:00; allow 10 minutes to get there and stay at least 20"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:05:33.670Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

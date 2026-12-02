@@ -1,0 +1,1993 @@
+{
+  "date": "2026-12-05",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-28T19:20:05.880Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Stroll the garden, then make natural ornaments",
+          "main": {
+            "ref": "place:nc-botanical-garden",
+            "arrive": "09:30",
+            "leave": "11:20",
+            "why": "Your toddler wanders the display gardens, then joins the Natural Ornaments family workshop at the NC Botanical Garden.",
+            "tips": [
+              "Let your child burn off wiggles in the garden before the workshop starts.",
+              "Bring a snack for after, and leave a little early so the drive is done before nap.",
+              "Let {them} lead the making and stop whenever {they} {is} ready."
+            ],
+            "interests": [
+              "nature",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:museum:nc-botanical-garden:29806",
+                "source": {
+                  "kind": "event",
+                  "title": "Natural Ornaments – Family Workshop",
+                  "start": "2026-12-05T10:00:00",
+                  "end": "2026-12-05T11:30:00",
+                  "venue": "NC Botanical Garden",
+                  "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                  "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                  "cost": "$14 – $16",
+                  "lat": 35.901081,
+                  "lon": -79.031939,
+                  "ages": "Special Events",
+                  "registration": null,
+                  "indoor": false,
+                  "area": "chapel-hill",
+                  "source": "museum",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "chapel-hill",
+            "outdoor": true,
+            "source": {
+              "kind": "garden",
+              "title": "NC Botanical Garden",
+              "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+              "lat": 35.9011,
+              "lon": -79.0319,
+              "url": "https://ncbg.unc.edu/visit/",
+              "amenities": [
+                "garden",
+                "nature",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "chapel-hill",
+              "cost": "Free",
+              "note": "Free. Display gardens, and nature trails through the forest behind them."
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "11:10",
+              "why": "Your toddler meets Santa inside the historic gristmill and can try a holiday craft.",
+              "tips": [
+                "Bring your own phone or camera, since volunteers take the photos with it.",
+                "Talk about Santa on the drive so the visit feels familiar."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:10",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Follow your child to the activity that holds {their} attention.",
+                "Give a ten minute warning before you head out."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6b00b9e1a99e45469766db65:2026-12-05T14:00:00",
+              "arrive": "14:30",
+              "leave": "15:45",
+              "why": "Your toddler explores the 1870s hotel dressed for the holidays and hears carolers, then runs at Heater Park.",
+              "tips": [
+                "Let your child look and listen from your arms or beside you.",
+                "Save the snack for the playground."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:heater-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Heater Park",
+                    "address": "400 S West Street, Cary, NC",
+                    "lat": 35.782741238152695,
+                    "lon": -78.78762242839083,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Victorian Christmas at the Page-Walker",
+                "start": "2026-12-05T14:00:00",
+                "end": "2026-12-05T17:00:00",
+                "venue": "Friends of the Page-Walker",
+                "address": "119 Ambassador Loop, Cary, NC 27513",
+                "url": "https://www.facebook.com/events/1687257786523058",
+                "cost": null,
+                "lat": 35.788772,
+                "lon": -78.7794104,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "Your toddler walks the StoryWalk loop at Beech Bluff County Park and reads one page of the story at each stop.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end of the loop."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to NC Botanical Garden"
+            },
+            {
+              "start": "09:30",
+              "end": "10:00",
+              "kind": "outing",
+              "title": "NC Botanical Garden"
+            },
+            {
+              "start": "10:00",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Natural Ornaments – Family Workshop"
+            },
+            {
+              "start": "11:20",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Meet Santa at the old mill and try a holiday craft",
+          "main": {
+            "ref": "event:wake-parks:9474",
+            "arrive": "09:50",
+            "leave": "11:20",
+            "why": "Your toddler meets Santa inside the historic gristmill at Yates Mill County Park and can make a holiday craft.",
+            "tips": [
+              "Bring your own phone or camera, since volunteers take the photos with it.",
+              "Talk about Santa on the drive so the visit feels familiar.",
+              "Bring a snack for after, so goodbye is easier."
+            ],
+            "interests": [
+              "nature",
+              "art"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Meet Santa at Yates Mill (morning)",
+              "start": "2026-12-05T10:00:00",
+              "end": "2026-12-05T12:00:00",
+              "venue": "Historic Yates Mill County Park",
+              "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+              "cost": "Free",
+              "lat": 35.72157134974476,
+              "lon": -78.68526087901417,
+              "ages": null,
+              "registration": false,
+              "indoor": false,
+              "area": "raleigh",
+              "source": "wake-parks",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:20",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Let your child pick the activity.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:00",
+              "why": "A skating session just for kids under 7 and their grown-ups on an outdoor rink. Your toddler glides with your help.",
+              "tips": [
+                "Buy tickets in person to get the kids' discount.",
+                "Hold your child close and keep the first loop short."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child lead from page to page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Historic Yates Mill County Park"
+            },
+            {
+              "start": "09:50",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Historic Yates Mill County Park"
+            },
+            {
+              "start": "11:20",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:40",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Glide on the ice, then play at Lion's Park",
+          "main": {
+            "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+            "arrive": "09:55",
+            "leave": "11:45",
+            "why": "Your toddler glides around an outdoor rink in the session for kids under 7 and their grown-ups, then runs at Lion's Park.",
+            "tips": [
+              "Buy tickets in person to get the kids' discount.",
+              "Hold your child close and keep the first loop short.",
+              "Pack a snack for the park so skating ends on a happy note."
+            ],
+            "interests": [
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:lion-s-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Lion's Park",
+                  "address": "815 Tanglewood Drive, Cary, NC",
+                  "lat": 35.77424041224595,
+                  "lon": -78.76884109221454,
+                  "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                  "amenities": [
+                    "playground",
+                    "restroom"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Little Fentonian Skate the Square",
+              "start": "2026-12-05T10:00:00",
+              "end": "2026-12-05T11:00:00",
+              "venue": "Skate the Square",
+              "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+              "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+              "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+              "lat": 35.7799271,
+              "lon": -78.75655429999999,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Your toddler meets Santa inside the historic gristmill and can try a holiday craft.",
+              "tips": [
+                "Bring your own phone or camera, since volunteers take the photos with it.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your toddler wanders the display gardens, then joins the Natural Ornaments family workshop.",
+              "tips": [
+                "Walk the garden first so your child gets the wiggles out.",
+                "Let {them} lead the making."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:nc-botanical-garden:29806",
+                  "source": {
+                    "kind": "event",
+                    "title": "Natural Ornaments – Family Workshop",
+                    "start": "2026-12-05T10:00:00",
+                    "end": "2026-12-05T11:30:00",
+                    "venue": "NC Botanical Garden",
+                    "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                    "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                    "cost": "$14 – $16",
+                    "lat": 35.901081,
+                    "lon": -79.031939,
+                    "ages": "Special Events",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "chapel-hill",
+                    "source": "museum",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Follow your child to the activity {they} like{s}.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:15",
+              "end": "09:35",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:35",
+              "end": "09:55",
+              "kind": "travel",
+              "title": "Drive to Skate the Square"
+            },
+            {
+              "start": "09:55",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Little Fentonian Skate the Square"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Lion's Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:45",
+              "kind": "outing",
+              "title": "Lion's Park"
+            },
+            {
+              "start": "11:45",
+              "end": "12:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:05",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T11:04:36.988Z",
+      "reason": "Rain is now likely, so each main outing moved to a library with a children's area (North Regional, East Regional and Holly Springs), and your other ideas stay as options.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Saturday",
+        "tempF": 71,
+        "precipProbability": 76,
+        "shortForecast": "Rain Showers",
+        "windMph": 12,
+        "windFrom": "W",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "06:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "07:00",
+            "tempF": 63,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "08:00",
+            "tempF": 64,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "09:00",
+            "tempF": 65,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "10:00",
+            "tempF": 66,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "11:00",
+            "tempF": 67,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "12:00",
+            "tempF": 68,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "13:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "14:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "15:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "17:00",
+            "tempF": 66,
+            "pop": 10,
+            "cloud": 41
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Pick out picture books in the children's area",
+          "main": {
+            "ref": "place:north-regional-library",
+            "arrive": "09:15",
+            "leave": "10:45",
+            "why": "Your toddler browses the books and plays in the children's area at North Regional Library, with room to pick favorites and settle in for a story.",
+            "tips": [
+              "Let your child choose two or three books to sit and look at together.",
+              "Plan a snack for the car or for after, so leaving feels easy.",
+              "Give a ten minute warning, then check out one book to take home."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "north-raleigh",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "11:10",
+              "why": "Your toddler meets Santa inside the historic gristmill and can try a holiday craft.",
+              "tips": [
+                "Bring your own phone or camera, since volunteers take the photos with it.",
+                "Talk about Santa on the drive so the visit feels familiar."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:10",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Follow your child to the activity that holds {their} attention.",
+                "Give a ten minute warning before you head out."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6b00b9e1a99e45469766db65:2026-12-05T14:00:00",
+              "arrive": "14:30",
+              "leave": "15:45",
+              "why": "Your toddler explores the 1870s hotel dressed for the holidays and hears carolers, then runs at Heater Park.",
+              "tips": [
+                "Let your child look and listen from your arms or beside you.",
+                "Save the snack for the playground."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:heater-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Heater Park",
+                    "address": "400 S West Street, Cary, NC",
+                    "lat": 35.782741238152695,
+                    "lon": -78.78762242839083,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Victorian Christmas at the Page-Walker",
+                "start": "2026-12-05T14:00:00",
+                "end": "2026-12-05T17:00:00",
+                "venue": "Friends of the Page-Walker",
+                "address": "119 Ambassador Loop, Cary, NC 27513",
+                "url": "https://www.facebook.com/events/1687257786523058",
+                "cost": null,
+                "lat": 35.788772,
+                "lon": -78.7794104,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "Your toddler walks the StoryWalk loop at Beech Bluff County Park and reads one page of the story at each stop.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end of the loop."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:35",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:35",
+              "end": "08:55",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:55",
+              "end": "09:15",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "09:15",
+              "end": "10:45",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "10:45",
+              "end": "11:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:05",
+              "end": "11:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:15",
+              "end": "11:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:45",
+              "end": "12:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Settle in with books at the library",
+          "main": {
+            "ref": "place:east-regional-library",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your toddler explores the books and the children's area at East Regional Library at {their} own pace.",
+            "tips": [
+              "Let your child pick the books and turn the pages.",
+              "Bring a snack for after, so goodbye is easier.",
+              "Give a ten minute warning, then choose one book to borrow."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "east-wake",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "East Regional Library",
+              "address": "946 Steeple Square Court, Knightdale, NC",
+              "lat": 35.8028243321954,
+              "lon": -78.487155767495,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "east-wake",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "11:20",
+              "why": "Your toddler meets Santa inside the historic gristmill at Yates Mill County Park and can make a holiday craft.",
+              "tips": [
+                "Bring your own phone or camera, since volunteers take the photos with it.",
+                "Talk about Santa on the drive so the visit feels familiar."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:20",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Let your child pick the activity.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:00",
+              "why": "A skating session just for kids under 7 and their grown-ups on an outdoor rink. Your toddler glides with your help.",
+              "tips": [
+                "Buy tickets in person to get the kids' discount.",
+                "Hold your child close and keep the first loop short."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child lead from page to page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to East Regional Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "East Regional Library"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Browse the books and play in the children's area",
+          "main": {
+            "ref": "place:holly-springs-community-library",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your toddler looks through picture books and plays in the children's area at Holly Springs Community Library.",
+            "tips": [
+              "Let your child lead you to the books that catch {their} eye.",
+              "Pack a snack for the car so leaving ends on a happy note.",
+              "Give a ten minute warning, then pick one book to take home."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "south-wake",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "Holly Springs Community Library",
+              "address": "300 W Ballentine Street, Holly Springs, NC",
+              "lat": 35.6501910329069,
+              "lon": -78.836553655507,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "south-wake",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Your toddler meets Santa inside the historic gristmill and can try a holiday craft.",
+              "tips": [
+                "Bring your own phone or camera, since volunteers take the photos with it.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your toddler wanders the display gardens, then joins the Natural Ornaments family workshop.",
+              "tips": [
+                "Walk the garden first so your child gets the wiggles out.",
+                "Let {them} lead the making."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:nc-botanical-garden:29806",
+                  "source": {
+                    "kind": "event",
+                    "title": "Natural Ornaments – Family Workshop",
+                    "start": "2026-12-05T10:00:00",
+                    "end": "2026-12-05T11:30:00",
+                    "venue": "NC Botanical Garden",
+                    "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                    "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                    "cost": "$14 – $16",
+                    "lat": 35.901081,
+                    "lon": -79.031939,
+                    "ages": "Special Events",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "chapel-hill",
+                    "source": "museum",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Sensory play, songs and stories in Hideaway Woods. Drop in and stay as long as {they} like{s}.",
+              "tips": [
+                "Follow your child to the activity {they} like{s}.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "music",
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-05T08:00:00",
+                "end": "2026-12-05T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Holly Springs Community Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Holly Springs Community Library"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "plan": "early-nap",
+          "message": "NC Botanical Garden is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "late-nap",
+          "message": "Meet Santa at Yates Mill (morning) is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "short-nap",
+          "message": "Little Fentonian Skate the Square is outdoors and the forecast is now 76% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.446Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Saturday",
+      "tempF": 75,
+      "precipProbability": 78,
+      "shortForecast": "Showers And Thunderstorms then Partly Sunny",
+      "windMph": 6,
+      "windFrom": "W",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "06:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "07:00",
+          "tempF": 63,
+          "pop": 6,
+          "cloud": 76
+        },
+        {
+          "t": "08:00",
+          "tempF": 64,
+          "pop": 6,
+          "cloud": 71
+        },
+        {
+          "t": "09:00",
+          "tempF": 65,
+          "pop": 6,
+          "cloud": 65
+        },
+        {
+          "t": "10:00",
+          "tempF": 67,
+          "pop": 6,
+          "cloud": 60
+        },
+        {
+          "t": "11:00",
+          "tempF": 69,
+          "pop": 6,
+          "cloud": 57
+        },
+        {
+          "t": "12:00",
+          "tempF": 72,
+          "pop": 6,
+          "cloud": 55
+        },
+        {
+          "t": "13:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "14:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "15:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "16:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "17:00",
+          "tempF": 69,
+          "pop": 3,
+          "cloud": 54
+        },
+        {
+          "t": "18:00",
+          "tempF": 65,
+          "pop": 3,
+          "cloud": 56
+        },
+        {
+          "t": "19:00",
+          "tempF": 62,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "20:00",
+          "tempF": 61,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "21:00",
+          "tempF": 60,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "22:00",
+          "tempF": 59,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "23:00",
+          "tempF": 58,
+          "pop": 1,
+          "cloud": 59
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

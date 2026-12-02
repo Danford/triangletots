@@ -1,0 +1,50 @@
+{
+  "builtAt": "2026-12-02T11:12:39.285Z",
+  "today": "2026-12-02",
+  "plannedDays": 14,
+  "horizonDays": 14,
+  "lastDay": "2026-12-15",
+  "audit": {
+    "hard": 5,
+    "soft": 61,
+    "rules": {
+      "no-address": {
+        "hard": true,
+        "main": 1,
+        "other": 0
+      },
+      "misplaced": {
+        "hard": true,
+        "main": 0,
+        "other": 2
+      },
+      "no-location": {
+        "hard": true,
+        "main": 0,
+        "other": 1
+      },
+      "stops-apart": {
+        "hard": true,
+        "main": 0,
+        "other": 1
+      },
+      "shift-across-town": {
+        "hard": false,
+        "main": 51,
+        "other": 0
+      },
+      "repeat": {
+        "hard": false,
+        "main": 6,
+        "other": 0
+      },
+      "shift-at-home": {
+        "hard": false,
+        "main": 4,
+        "other": 0
+      }
+    }
+  },
+  "guides": 20,
+  "guidesFailed": []
+}

@@ -1,0 +1,1045 @@
+{
+  "date": "2026-12-14",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-12-01T11:07:50.589Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Playground, a cedar story and a craft",
+          "main": {
+            "ref": "place:crowder-county-park",
+            "arrive": "09:40",
+            "leave": "11:00",
+            "why": "Your 2-year-old plays at the playground first, then joins Tiny Tots at 10:15 for a story about a cedar tree and a craft. A family needs to sign up for the story time.",
+            "tips": [
+              "Sign up ahead of time for Tiny Tots, which meets at Cardinal Shelter.",
+              "Bring a snack for before the story so your toddler sits happily.",
+              "Tell your child the craft comes next when it is time to leave the playground."
+            ],
+            "interests": [
+              "stories",
+              "nature",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:wake-parks:9473",
+                "source": {
+                  "kind": "event",
+                  "title": "Tiny Tots: The Sheltering Cedar",
+                  "start": "2026-12-14T10:15:00",
+                  "end": "2026-12-14T11:00:00",
+                  "venue": "Crowder County Park",
+                  "address": "4709 Ten Ten Road",
+                  "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                  "cost": "Free",
+                  "lat": 35.69174392711247,
+                  "lon": -78.76585678897689,
+                  "ages": "At least 1 but less than 7",
+                  "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "source": "wake-parks",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Crowder County Park",
+              "address": "4709 Ten Ten Road",
+              "lat": 35.69174392711247,
+              "lon": -78.76585678897689,
+              "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/crowder-county-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "garden"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "15:00",
+              "leave": "17:00",
+              "why": "Your toddler can ride the carousel or the train, then settle in for holiday brass music from Click Symphony at Oberlin Regional Library at 4:00 pm.",
+              "tips": [
+                "Head to the library by 3:50 pm so you are there before the music starts.",
+                "Let your child pick the carousel or the train first."
+              ],
+              "interests": [
+                "vehicles",
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:24578",
+                  "source": {
+                    "kind": "event",
+                    "title": "Music in the Library: Click Symphony Carols",
+                    "start": "2026-12-14T16:00:00-05:00",
+                    "end": "2026-12-14T17:00:00-05:00",
+                    "venue": "Oberlin Regional Library",
+                    "address": "1930 Clark Avenue, Raleigh, NC",
+                    "url": "https://www.wake.gov/events/music-library-click-symphony-carols",
+                    "cost": "Free",
+                    "lat": 35.7898395688737,
+                    "lon": -78.65822660779,
+                    "ages": "All Ages",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "raleigh",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:hillside-park",
+              "arrive": "09:30",
+              "leave": "11:20",
+              "why": "Run around the playground, then play with the parachute and tunnels at Total Tot Time at W.D. Hill Rec Ctr at 10:00 am. A family needs to sign up.",
+              "tips": [
+                "Sign up before you go.",
+                "Leave the park by 9:50 am so you are not rushed.",
+                "Bring a water bottle for a gym full of running."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19772:2026-12-14",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-14T10:00:00",
+                    "end": "2026-12-14T12:00:00",
+                    "venue": "W.D. Hill Rec Ctr",
+                    "address": "1308 Fayetteville St, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "cost": null,
+                    "lat": 35.9797,
+                    "lon": -78.8985,
+                    "ages": "1 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Hillside Park",
+                "address": "1301 S Roxboro St, Durham, NC",
+                "lat": 35.98093222222222,
+                "lon": -78.90178333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "pool",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:lake-crabtree-county-park",
+              "arrive": "09:00",
+              "leave": "11:00",
+              "why": "A slow morning of playground time and a walk on the greenway, with plenty of room to explore.",
+              "tips": [
+                "Bring a snack and sit down to eat it halfway through.",
+                "Let your toddler lead the walk and turn back when {they} slow{s} down."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Lake Crabtree County Park",
+                "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+                "lat": 35.845600151785014,
+                "lon": -78.80104927513673,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature",
+                  "garden",
+                  "boating"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:00",
+              "end": "09:20",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "travel",
+              "title": "Drive to Crowder County Park"
+            },
+            {
+              "start": "09:40",
+              "end": "10:15",
+              "kind": "outing",
+              "title": "Crowder County Park"
+            },
+            {
+              "start": "10:15",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Tiny Tots: The Sheltering Cedar"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "11:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "A long morning to walk and play at the lake park",
+          "main": {
+            "ref": "place:lake-crabtree-county-park",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Your toddler can climb on the playground and then follow the greenway through the park at {their} own pace.",
+            "tips": [
+              "Bring a snack and eat it at a picnic shelter halfway through.",
+              "Let your child choose which way to go on the greenway.",
+              "Say a countdown for the playground to make leaving easier."
+            ],
+            "interests": [
+              "nature",
+              "movement"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Lake Crabtree County Park",
+              "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+              "lat": 35.845600151785014,
+              "lon": -78.80104927513673,
+              "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "nature",
+                "garden",
+                "boating"
+              ],
+              "indoor": false,
+              "area": "north-raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:crowder-county-park",
+              "arrive": "09:40",
+              "leave": "11:00",
+              "why": "Play at the playground, then join Tiny Tots at 10:15 for a cedar tree story and a craft. A family needs to sign up for the story time.",
+              "tips": [
+                "Sign up ahead of time; the story meets at Cardinal Shelter.",
+                "Bring a snack for before the story."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9473",
+                  "source": {
+                    "kind": "event",
+                    "title": "Tiny Tots: The Sheltering Cedar",
+                    "start": "2026-12-14T10:15:00",
+                    "end": "2026-12-14T11:00:00",
+                    "venue": "Crowder County Park",
+                    "address": "4709 Ten Ten Road",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.69174392711247,
+                    "lon": -78.76585678897689,
+                    "ages": "At least 1 but less than 7",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Crowder County Park",
+                "address": "4709 Ten Ten Road",
+                "lat": 35.69174392711247,
+                "lon": -78.76585678897689,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/crowder-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "garden"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:hillside-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Start at the playground, then play with the parachute and tunnels at Total Tot Time at W.D. Hill Rec Ctr at 10:00 am. A family needs to sign up.",
+              "tips": [
+                "Sign up before you go.",
+                "Bring a water bottle for the gym.",
+                "Leave the park by 9:50 am."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19772:2026-12-14",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-14T10:00:00",
+                    "end": "2026-12-14T12:00:00",
+                    "venue": "W.D. Hill Rec Ctr",
+                    "address": "1308 Fayetteville St, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "cost": null,
+                    "lat": 35.9797,
+                    "lon": -78.8985,
+                    "ages": "1 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Hillside Park",
+                "address": "1301 S Roxboro St, Durham, NC",
+                "lat": 35.98093222222222,
+                "lon": -78.90178333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "pool",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "15:30",
+              "leave": "17:00",
+              "why": "Ride the carousel or the train, then hear Click Symphony play holiday brass music at Oberlin Regional Library at 4:00 pm.",
+              "tips": [
+                "Leave the park by 3:50 pm to reach the library on time.",
+                "Bring a snack for the music."
+              ],
+              "interests": [
+                "vehicles",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:24578",
+                  "source": {
+                    "kind": "event",
+                    "title": "Music in the Library: Click Symphony Carols",
+                    "start": "2026-12-14T16:00:00-05:00",
+                    "end": "2026-12-14T17:00:00-05:00",
+                    "venue": "Oberlin Regional Library",
+                    "address": "1930 Clark Avenue, Raleigh, NC",
+                    "url": "https://www.wake.gov/events/music-library-click-symphony-carols",
+                    "cost": "Free",
+                    "lat": 35.7898395688737,
+                    "lon": -78.65822660779,
+                    "ages": "All Ages",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "raleigh",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:middle-creek-school-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Play at the playground, then go to Fake Bakes Playtime at Middle Creek Community Library at 10:00 am for baking-themed pretend play.",
+              "tips": [
+                "Leave the playground by 9:50 am.",
+                "Pretend to bake a treat on the walk in to build excitement."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25338",
+                  "source": {
+                    "kind": "event",
+                    "title": "Fake Bakes Playtime",
+                    "start": "2026-12-14T10:00:00-05:00",
+                    "end": "2026-12-14T11:30:00-05:00",
+                    "venue": "Middle Creek Community Library",
+                    "address": "111 Middle Creek Park Avenue, Apex, NC",
+                    "url": "https://www.wake.gov/events/fake-bakes-playtime-0",
+                    "cost": "Free",
+                    "lat": 35.6682418176122,
+                    "lon": -78.7587045638366,
+                    "ages": "Young Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "south-wake",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Middle Creek School Park",
+                "address": "151 Middle Creek Park Avenue, Cary, NC",
+                "lat": 35.662513193321765,
+                "lon": -78.7643852913516,
+                "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/middle-creek-school-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Lake Crabtree County Park"
+            },
+            {
+              "start": "09:30",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Lake Crabtree County Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Carousel and train rides, then holiday brass music",
+          "main": {
+            "ref": "place:pullen-park-amusements",
+            "arrive": "15:00",
+            "leave": "17:00",
+            "why": "Your toddler can ride the carousel or the train, then sit and listen to Click Symphony play holiday brass music at Oberlin Regional Library at 4:00 pm.",
+            "tips": [
+              "Leave the park by 3:50 pm to get to the library before the music starts.",
+              "Let your child pick the first ride and plan one more at the end.",
+              "Bring a snack for the music."
+            ],
+            "interests": [
+              "vehicles",
+              "music",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:wake:24578",
+                "source": {
+                  "kind": "event",
+                  "title": "Music in the Library: Click Symphony Carols",
+                  "start": "2026-12-14T16:00:00-05:00",
+                  "end": "2026-12-14T17:00:00-05:00",
+                  "venue": "Oberlin Regional Library",
+                  "address": "1930 Clark Avenue, Raleigh, NC",
+                  "url": "https://www.wake.gov/events/music-library-click-symphony-carols",
+                  "cost": "Free",
+                  "lat": 35.7898395688737,
+                  "lon": -78.65822660779,
+                  "ages": "All Ages",
+                  "registration": null,
+                  "indoor": true,
+                  "area": "raleigh",
+                  "source": "wake-county",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Pullen Park Amusements",
+              "address": "410 Park Ave, Raleigh, NC 27606",
+              "lat": 35.7806,
+              "lon": -78.66396,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+              "amenities": [
+                "carousel",
+                "boating",
+                "train",
+                "amusements",
+                "courts",
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": {
+                "mon": "10 a.m.–6 p.m.",
+                "tue": "10 a.m.–6 p.m.",
+                "wed": "10 a.m.–6 p.m.",
+                "thu": "10 a.m.–6 p.m.",
+                "fri": "10 a.m.–6 p.m.",
+                "sat": "10 a.m.–6 p.m.",
+                "sun": "10 a.m.–6 p.m."
+              },
+              "cost": "Free to get in; rides $2 a ticket"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:crowder-county-park",
+              "arrive": "09:40",
+              "leave": "11:00",
+              "why": "Play at the playground, then join Tiny Tots at 10:15 for a cedar tree story and a craft. A family needs to sign up for the story time.",
+              "tips": [
+                "Sign up ahead of time; the story meets at Cardinal Shelter.",
+                "Bring a snack for before the story."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9473",
+                  "source": {
+                    "kind": "event",
+                    "title": "Tiny Tots: The Sheltering Cedar",
+                    "start": "2026-12-14T10:15:00",
+                    "end": "2026-12-14T11:00:00",
+                    "venue": "Crowder County Park",
+                    "address": "4709 Ten Ten Road",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.69174392711247,
+                    "lon": -78.76585678897689,
+                    "ages": "At least 1 but less than 7",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/tiny-tots-the-sheltering-cedar/9473?locale=en-US",
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Crowder County Park",
+                "address": "4709 Ten Ten Road",
+                "lat": 35.69174392711247,
+                "lon": -78.76585678897689,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/crowder-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "garden"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:lake-crabtree-county-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "A relaxed morning of playground time and a greenway walk, with lots of room to explore.",
+              "tips": [
+                "Bring a snack and sit down to eat it halfway through.",
+                "Let your toddler lead the walk."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Lake Crabtree County Park",
+                "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+                "lat": 35.845600151785014,
+                "lon": -78.80104927513673,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature",
+                  "garden",
+                  "boating"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:hillside-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Start at the playground, then play with the parachute and tunnels at Total Tot Time at W.D. Hill Rec Ctr at 10:00 am. A family needs to sign up.",
+              "tips": [
+                "Sign up before you go.",
+                "Leave the park by 9:50 am.",
+                "Bring a water bottle for the gym."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19772:2026-12-14",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-14T10:00:00",
+                    "end": "2026-12-14T12:00:00",
+                    "venue": "W.D. Hill Rec Ctr",
+                    "address": "1308 Fayetteville St, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "cost": null,
+                    "lat": 35.9797,
+                    "lon": -78.8985,
+                    "ages": "1 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Hillside Park",
+                "address": "1301 S Roxboro St, Durham, NC",
+                "lat": 35.98093222222222,
+                "lon": -78.90178333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "pool",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "14:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "14:40",
+              "end": "15:00",
+              "kind": "travel",
+              "title": "Drive to Pullen Park Amusements"
+            },
+            {
+              "start": "15:00",
+              "end": "15:50",
+              "kind": "outing",
+              "title": "Pullen Park Amusements"
+            },
+            {
+              "start": "15:50",
+              "end": "16:00",
+              "kind": "travel",
+              "title": "Drive to Oberlin Regional Library"
+            },
+            {
+              "start": "16:00",
+              "end": "17:00",
+              "kind": "outing",
+              "title": "Music in the Library: Click Symphony Carols"
+            },
+            {
+              "start": "17:00",
+              "end": "17:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.795Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

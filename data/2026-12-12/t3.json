@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-12",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-29T11:06:11.045Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Visit Santa's Workshop, then a playground romp",
+          "main": {
+            "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+            "arrive": "10:00",
+            "leave": "11:50",
+            "why": "Santa's Workshop at the DCP Academy Pavilion is a free, festive morning for your 3-year-old. Then {they} can burn off energy on the Urban Park playground before lunch.",
+            "tips": [
+              "Tell your child the playground comes next, so leaving the workshop is easier.",
+              "Bring a small snack to eat at the park.",
+              "Head home by about 11:50 so lunch is calm before nap."
+            ],
+            "interests": [
+              "movement",
+              "stories"
+            ],
+            "also": [
+              {
+                "ref": "place:urban-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Urban Park",
+                  "address": "414 E Chatham Street, Cary, NC",
+                  "lat": 35.788329964555295,
+                  "lon": -78.77140766773927,
+                  "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/urban-park",
+                  "amenities": [
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Santa’s Workshop",
+              "start": "2026-12-12T10:00:00",
+              "end": "2026-12-12T13:30:00",
+              "venue": "DCP Academy Pavilion and Plaza",
+              "address": "327 S Academy St, Cary, NC 27511",
+              "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+              "cost": "This event is free and open to the public",
+              "lat": 35.7837385,
+              "lon": -78.7809406,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:john-chavis-memorial-park",
+              "arrive": "10:20",
+              "leave": "12:10",
+              "why": "Start at Chavis Park, which has a playground and a carousel. Then stroll over to the Moore Square Winterfaire and stay as long as {they} like{s}.",
+              "tips": [
+                "Let your child pick the first thing to do at the park.",
+                "Pack a snack for the walk to the Winterfaire."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:raleigh:moore-square-winterfaire-1",
+                  "source": {
+                    "kind": "event",
+                    "title": "Moore Square Winterfaire",
+                    "start": "2026-12-12T11:00:00",
+                    "end": "2026-12-12T21:00:00",
+                    "venue": "Moore Square",
+                    "address": "201 South Blount St, Raleigh, NC 27601",
+                    "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+                    "cost": null,
+                    "lat": 35.77749,
+                    "lon": -78.6358,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "raleigh",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "John Chavis Memorial Park",
+                "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                "lat": 35.7698,
+                "lon": -78.63021,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "carousel",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake:25137",
+              "arrive": "09:50",
+              "leave": "11:35",
+              "why": "Little Nature Explorers is a preschool bird program with a story and hands-on games. A family needs to sign up. Afterward {they} can play at Leesville Community Park.",
+              "tips": [
+                "Sign up ahead of time.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Birds",
+                "start": "2026-12-12T10:00:00-05:00",
+                "end": "2026-12-12T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-birds-tickets-2004893987888",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-birds-tickets-2004893987888",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:totc:199219:2026-12-12",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Meet Santa on the roof of The Durham Hotel, a free visit. Then {they} can run around at Oakwood Park.",
+              "tips": [
+                "Practice saying hello to Santa on the drive.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:oakwood-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Oakwood Park",
+                    "address": "411 Holloway St, Durham, NC",
+                    "lat": 35.9948325,
+                    "lon": -78.8938225,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Oakwood-Park-49",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa on the Roof of The Durham Hotel — free event Dec. 12",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T14:00:00",
+                "venue": "315 E Chapel Hill Street, Durham",
+                "address": "315 E Chapel Hill Street, Durham, NC",
+                "url": "https://triangleonthecheap.com/santa-durham-hotel/",
+                "cost": "Free",
+                "lat": null,
+                "lon": null,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": null,
+                "source": "totc",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Wander the display gardens and the forest trails behind them. Let your child lead the way and stop to look at anything interesting.",
+              "tips": [
+                "Bring a snack and a water bottle.",
+                "Let {them} choose which path to take."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to DCP Academy Pavilion and Plaza"
+            },
+            {
+              "start": "10:00",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "DCP Academy Pavilion and Plaza"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Browse the winter market, then play at the park",
+          "main": {
+            "ref": "event:museum:durham-central-park:13957",
+            "arrive": "09:00",
+            "leave": "11:00",
+            "why": "The DFM Winter Market at Durham Central Park is an easy drop-in to stroll and look around. Then {they} can play at the Trinity Park playground.",
+            "tips": [
+              "Bring a small snack for the walk.",
+              "Tell your child the playground is next, so leaving the market goes smoothly.",
+              "Head home by 11:00 to be ready for quiet time."
+            ],
+            "interests": [
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:trinity-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Trinity Park",
+                  "address": "410 Watts St, Durham, NC",
+                  "lat": 36.005112499999996,
+                  "lon": -78.91073,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Trinity-Park-70",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter"
+                  ],
+                  "indoor": false,
+                  "area": "durham",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "DFM Winter Market",
+              "start": "2026-12-12T09:00:00",
+              "end": "2026-12-12T12:00:00",
+              "venue": "Durham Central Park",
+              "address": "501 Foster Street, Durham, NC, 27701",
+              "url": "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-12/",
+              "cost": null,
+              "lat": 36.0008,
+              "lon": -78.9021,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "durham",
+              "source": "museum",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9467",
+              "arrive": "14:00",
+              "leave": "15:40",
+              "why": "Make winter treats for the birds in a hands-on session. A family needs to sign up. Afterward {they} can play at Blue Jay Point County Park.",
+              "tips": [
+                "Sign up ahead of time.",
+                "Peanuts are used in the treats, so check for allergies.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "place:blue-jay-point-county-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Blue Jay Point County Park",
+                    "address": "3200 Pleasant Union Church Road, Raleigh, NC 27614",
+                    "lat": 35.96762827199893,
+                    "lon": -78.64454785104198,
+                    "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/blue-jay-point-county-park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway",
+                      "nature"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "FWS: Strictly for the Birds",
+                "start": "2026-12-12T14:00:00",
+                "end": "2026-12-12T15:00:00",
+                "venue": "Blue Jay Point County Park",
+                "address": "3200 Pleasant Union Church Road, Raleigh, NC 27614",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/fws-strictly-for-the-birds/9467?locale=en-US",
+                "cost": "Free",
+                "lat": 35.96762827199893,
+                "lon": -78.64454785104198,
+                "ages": null,
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/fws-strictly-for-the-birds/9467?locale=en-US",
+                "indoor": false,
+                "area": "north-raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:john-chavis-memorial-park",
+              "arrive": "10:20",
+              "leave": "12:10",
+              "why": "Start at Chavis Park, which has a playground and a carousel. Then visit the Moore Square Winterfaire.",
+              "tips": [
+                "Let your child pick the first thing to do.",
+                "Pack a snack for the walk."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:raleigh:moore-square-winterfaire-1",
+                  "source": {
+                    "kind": "event",
+                    "title": "Moore Square Winterfaire",
+                    "start": "2026-12-12T11:00:00",
+                    "end": "2026-12-12T21:00:00",
+                    "venue": "Moore Square",
+                    "address": "201 South Blount St, Raleigh, NC 27601",
+                    "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+                    "cost": null,
+                    "lat": 35.77749,
+                    "lon": -78.6358,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "raleigh",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "John Chavis Memorial Park",
+                "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                "lat": 35.7698,
+                "lon": -78.63021,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "carousel",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:50",
+              "why": "Visit Santa's Workshop at the DCP Academy Pavilion, a free drop-in. Then {they} can play at Urban Park.",
+              "tips": [
+                "Tell your child the playground comes next.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:urban-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Urban Park",
+                    "address": "414 E Chatham Street, Cary, NC",
+                    "lat": 35.788329964555295,
+                    "lon": -78.77140766773927,
+                    "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/urban-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa’s Workshop",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T13:30:00",
+                "venue": "DCP Academy Pavilion and Plaza",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+                "cost": "This event is free and open to the public",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:20",
+              "end": "08:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:40",
+              "end": "09:00",
+              "kind": "travel",
+              "title": "Drive to Durham Central Park"
+            },
+            {
+              "start": "09:00",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Durham Central Park"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Visit the farm friends and see Santa",
+          "main": {
+            "ref": "event:macaroni-kid:6aa7810c5fd514fb1b921996:2026-12-12T12:00:00",
+            "arrive": "12:15",
+            "leave": "14:15",
+            "why": "Visit The Feathered Farm for a free photo with Santa and the farm friends. From 12:30 to 2:00 pm there is a photo with Milkshake, the farm's own friend.",
+            "tips": [
+              "Eat lunch before you go.",
+              "Come by 12:30 so you catch the Milkshake photos.",
+              "Tell your child you will say goodbye to the farm friends before you leave."
+            ],
+            "interests": [
+              "animals"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Photos with Santa and Milkshake",
+              "start": "2026-12-12T12:00:00",
+              "end": "2026-12-12T15:00:00",
+              "venue": "The Feathered Farm",
+              "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+              "url": "https://www.facebook.com/events/925222840661875",
+              "cost": "Want to get creative? Check out our ornament painting station! Each guest receives a free ornament to personalize and take home",
+              "lat": 35.8764053,
+              "lon": -78.3027077,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:heater-park",
+              "arrive": "13:20",
+              "leave": "15:15",
+              "why": "Play at Heater Park first, then watch the Cary Jaycees Christmas Parade with bands and floats. Leave whenever your toddler has had enough.",
+              "tips": [
+                "Tell your child the parade starts after play time.",
+                "Bring a snack and sit close to the curb."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:totc:17496:2026-12-12",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cary Jaycees Christmas Parade Dec 12",
+                    "start": "2026-12-12T14:00:00",
+                    "end": "2026-12-12T16:00:00",
+                    "venue": "Downtown Cary",
+                    "address": "319 S. Academy Street, Cary, NC",
+                    "url": "https://triangleonthecheap.com/cary-jaycees-christmas-parade/",
+                    "cost": null,
+                    "lat": 35.78361383504034,
+                    "lon": -78.78112447895201,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "cary-apex",
+                    "source": "totc",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Heater Park",
+                "address": "400 S West Street, Cary, NC",
+                "lat": 35.782741238152695,
+                "lon": -78.78762242839083,
+                "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:john-chavis-memorial-park",
+              "arrive": "10:20",
+              "leave": "12:10",
+              "why": "Start at Chavis Park, which has a playground and a carousel. Then visit the Moore Square Winterfaire.",
+              "tips": [
+                "Let your child pick the first thing to do.",
+                "Pack a snack for the walk."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:raleigh:moore-square-winterfaire-1",
+                  "source": {
+                    "kind": "event",
+                    "title": "Moore Square Winterfaire",
+                    "start": "2026-12-12T11:00:00",
+                    "end": "2026-12-12T21:00:00",
+                    "venue": "Moore Square",
+                    "address": "201 South Blount St, Raleigh, NC 27601",
+                    "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
+                    "cost": null,
+                    "lat": 35.77749,
+                    "lon": -78.6358,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "raleigh",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "John Chavis Memorial Park",
+                "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                "lat": 35.7698,
+                "lon": -78.63021,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "carousel",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Wander the display gardens and the forest trails behind them. Let your child lead the way.",
+              "tips": [
+                "Bring a snack and a water bottle.",
+                "Let {them} choose which path to take."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            },
+            {
+              "ref": "event:museum:durham-central-park:13957",
+              "arrive": "09:00",
+              "leave": "11:00",
+              "why": "Stroll the DFM Winter Market at Durham Central Park, then play at the Trinity Park playground.",
+              "tips": [
+                "Bring a small snack.",
+                "Tell your child the playground is next."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:trinity-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Trinity Park",
+                    "address": "410 Watts St, Durham, NC",
+                    "lat": 36.005112499999996,
+                    "lon": -78.91073,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Trinity-Park-70",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "DFM Winter Market",
+                "start": "2026-12-12T09:00:00",
+                "end": "2026-12-12T12:00:00",
+                "venue": "Durham Central Park",
+                "address": "501 Foster Street, Durham, NC, 27701",
+                "url": "https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-12-12/",
+                "cost": null,
+                "lat": 36.0008,
+                "lon": -78.9021,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "durham",
+                "source": "museum",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:35",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:35",
+              "end": "11:55",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "11:55",
+              "end": "12:15",
+              "kind": "travel",
+              "title": "Drive to The Feathered Farm"
+            },
+            {
+              "start": "12:15",
+              "end": "14:15",
+              "kind": "outing",
+              "title": "The Feathered Farm",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "14:15",
+              "end": "14:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "14:35",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[quiet] alternative event:libcal:durham-county-library:17661064 Nutcracker Storytime with Barriskill Ballerinas @ Southwest! is for Baby, Elementary School, Intergenerational, Kindergarten, Pre-School, Toddler"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.555Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

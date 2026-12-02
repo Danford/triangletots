@@ -1,0 +1,985 @@
+{
+  "date": "2026-12-13",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-30T11:05:02.833Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Run at the park, then a Gingerbread Jamboree",
+          "main": {
+            "ref": "place:davie-street-park",
+            "arrive": "09:00",
+            "leave": "11:00",
+            "why": "Your toddler runs off wiggles at Davie Street Park, then joins the Gingerbread Jamboree at Marbles Kids Museum at 9:30 am.",
+            "tips": [
+              "Pack a small snack for the park so the museum starts on a full tummy.",
+              "Say \"one more slide, then the gingerbread\" a few minutes before you go.",
+              "Let your toddler pick which stations to visit and stay as long as {they} like{s}."
+            ],
+            "interests": [
+              "movement",
+              "stories",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:museum:marbles:47572",
+                "source": {
+                  "kind": "event",
+                  "title": "Gingerbread Jamboree – 9:30am",
+                  "start": "2026-12-13T09:30:00",
+                  "end": "2026-12-13T11:00:00",
+                  "venue": "Marbles Kids Museum",
+                  "address": "201 E Hargett St, Raleigh, NC 27601",
+                  "url": "https://marbleskidsmuseum.org/event/48611/",
+                  "cost": "Museum admission $12.50 at the door, $9.50 bought ahead; under 1 free",
+                  "lat": 35.7789,
+                  "lon": -78.6361,
+                  "ages": "Events Family Events",
+                  "registration": null,
+                  "indoor": true,
+                  "area": "raleigh",
+                  "source": "museum",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Davie Street Park",
+              "address": "910 E. Davie Street, Raleigh, NC 27601",
+              "lat": 35.77497,
+              "lon": -78.62437,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/davie-street-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "courts"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:museum:durham-central-park:13979",
+              "arrive": "10:00",
+              "leave": "11:15",
+              "why": "Stroll the Durham Craft Holiday Market at Durham Central Park and look at the colors and handmade things.",
+              "tips": [
+                "Hold hands in the crowd or use a carrier.",
+                "Bring a snack to eat before the nap drive home."
+              ],
+              "interests": [
+                "art"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Durham Craft Holiday Market",
+                "start": "2026-12-13T10:00:00",
+                "end": "2026-12-13T15:00:00",
+                "venue": "Durham Central Park",
+                "address": "501 Foster Street, Durham, NC, 27701",
+                "url": "https://durhamcentralpark.org/upcoming-event/durham-craft-holiday-market/",
+                "cost": null,
+                "lat": 36.0008,
+                "lon": -78.9021,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "durham",
+                "source": "museum",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Ride the carousel and the train, then spend time on the playground.",
+              "tips": [
+                "Pick one ride to start with and one to end on.",
+                "Bring a snack for a break between rides."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:museum:ncma:6577",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Make giant snowflakes at the pop-up art drop-in, then run on the lawns at Museum Park.",
+              "tips": [
+                "Do the art first, then head outside while your toddler still has energy.",
+                "Bring a snack for the lawn."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "place:ncma-museum-park",
+                  "source": {
+                    "kind": "garden",
+                    "title": "NC Museum of Art Museum Park",
+                    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                    "lat": 35.8105,
+                    "lon": -78.7022,
+                    "url": "https://ncartmuseum.org/museum-park/",
+                    "amenities": [
+                      "garden",
+                      "nature",
+                      "greenway",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "sun": "dawn to dusk",
+                      "mon": "dawn to dusk",
+                      "tue": "dawn to dusk",
+                      "wed": "dawn to dusk",
+                      "thu": "dawn to dusk",
+                      "fri": "dawn to dusk",
+                      "sat": "dawn to dusk"
+                    },
+                    "cost": "Free",
+                    "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Pop-Up Art: Giant Snowflakes",
+                "start": "2026-12-13T12:00:00",
+                "end": "2026-12-13T15:00:00",
+                "venue": "NC Museum of Art",
+                "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                "url": "https://ncartmuseum.org/event/pop-up-art-giant-snowflakes/",
+                "cost": "Museum and park admission is free",
+                "lat": 35.8105,
+                "lon": -78.7022,
+                "ages": "Families",
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "museum",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:lake-crabtree-county-park",
+              "arrive": "09:00",
+              "leave": "10:45",
+              "why": "Explore the nature areas, visit the playground and watch for birds near the water.",
+              "tips": [
+                "Bring a snack for the picnic shelter.",
+                "Let your toddler lead the way on the greenway."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Lake Crabtree County Park",
+                "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+                "lat": 35.845600151785014,
+                "lon": -78.80104927513673,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature",
+                  "garden",
+                  "boating"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:20",
+              "end": "08:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:40",
+              "end": "09:00",
+              "kind": "travel",
+              "title": "Drive to Davie Street Park"
+            },
+            {
+              "start": "09:00",
+              "end": "09:20",
+              "kind": "outing",
+              "title": "Davie Street Park"
+            },
+            {
+              "start": "09:20",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Marbles Kids Museum"
+            },
+            {
+              "start": "09:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Gingerbread Jamboree – 9:30am"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "11:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Playground, then sensory play with Santa",
+          "main": {
+            "ref": "place:crest-street-park",
+            "arrive": "09:30",
+            "leave": "12:00",
+            "why": "Your toddler plays at Crest Street Park, then joins Santa's Sweet Playdate at We Rock the Spectrum Durham for sensory play and creative activities.",
+            "tips": [
+              "Eat a snack at the park before heading in.",
+              "Let your toddler set the pace at the stations and leave when {they} start{s} to fade.",
+              "Tell {them} a favorite playground slide is waiting next time."
+            ],
+            "interests": [
+              "movement",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6afb100abfee176c318de8d6:2026-12-13T10:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Santa's Sweet Playdate (Sensory-Friendly Celebration)",
+                  "start": "2026-12-13T10:00:00",
+                  "end": "2026-12-13T12:00:00",
+                  "venue": "We Rock the Spectrum - Durham",
+                  "address": "3409 Hillsborough Rd Ste J3, Durham, NC 27705",
+                  "url": "https://werockthespectrumdurham.com/",
+                  "cost": "Letters to Santa $34",
+                  "lat": 36.0182489,
+                  "lon": -78.94676299999999,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": null,
+                  "area": "durham",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Crest Street Park",
+              "address": "2503 Crest St, Durham, NC",
+              "lat": 36.012374,
+              "lon": -78.937552,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Crest-Street-Park-14",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "why": "Ride the carousel and the train, then play on the playground.",
+              "tips": [
+                "Pick one ride to start with and one to end on.",
+                "Bring a snack for a break between rides."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:sears-farm-road-park",
+              "arrive": "10:30",
+              "leave": "12:20",
+              "why": "Play at Sears Farm Road Park, then paint a picture at the Open Paint session at Cheers N Paint at 11:00 am.",
+              "tips": [
+                "Dress your toddler in clothes that can get messy.",
+                "Snack at the park first."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6ad35145d2303854f188fc0f:2026-12-13T11:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Open Paint- Pick your Own Painting: Great for all ages",
+                    "start": "2026-12-13T11:00:00",
+                    "end": "2026-12-13T13:00:00",
+                    "venue": "2773 NC-55",
+                    "address": "2773 NC-55, Cary, NC 27519",
+                    "url": "https://www.facebook.com/events/2238235413761559/2238235443761556",
+                    "cost": null,
+                    "lat": 35.7860518,
+                    "lon": -78.87316539999999,
+                    "ages": "Open Paint- Pick your Own Painting: Great for all ages",
+                    "registration": null,
+                    "indoor": null,
+                    "area": "cary-apex",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Sears Farm Road Park",
+                "address": "5077 Sears Farm Road, Cary, NC",
+                "lat": 35.79772786523622,
+                "lon": -78.88310988522716,
+                "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:lake-crabtree-county-park",
+              "arrive": "09:00",
+              "leave": "11:00",
+              "why": "Explore the nature areas, visit the playground and watch for birds near the water.",
+              "tips": [
+                "Bring a snack for the picnic shelter.",
+                "Let your toddler lead the way on the greenway."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Lake Crabtree County Park",
+                "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+                "lat": 35.845600151785014,
+                "lon": -78.80104927513673,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature",
+                  "garden",
+                  "boating"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Crest Street Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Crest Street Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to We Rock the Spectrum - Durham"
+            },
+            {
+              "start": "10:00",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Santa's Sweet Playdate (Sensory-Friendly Celebration)"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Play outside, then paint your own picture",
+          "main": {
+            "ref": "place:sears-farm-road-park",
+            "arrive": "10:30",
+            "leave": "12:20",
+            "why": "Your toddler plays at Sears Farm Road Park, then paints at the Open Paint session at Cheers N Paint, which starts at 11:00 am.",
+            "tips": [
+              "Dress your toddler in clothes that can get messy.",
+              "Bring a snack for the park and plan lunch right after.",
+              "Let {them} choose the colors."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6ad35145d2303854f188fc0f:2026-12-13T11:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "start": "2026-12-13T11:00:00",
+                  "end": "2026-12-13T13:00:00",
+                  "venue": "2773 NC-55",
+                  "address": "2773 NC-55, Cary, NC 27519",
+                  "url": "https://www.facebook.com/events/2238235413761559/2238235443761556",
+                  "cost": null,
+                  "lat": 35.7860518,
+                  "lon": -78.87316539999999,
+                  "ages": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Sears Farm Road Park",
+              "address": "5077 Sears Farm Road, Cary, NC",
+              "lat": 35.79772786523622,
+              "lon": -78.88310988522716,
+              "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Ride the carousel and the train, then play on the playground.",
+              "tips": [
+                "Pick one ride to start with and one to end on.",
+                "Bring a snack for a break between rides."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:crest-street-park",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your toddler plays at Crest Street Park, then joins Santa's Sweet Playdate at We Rock the Spectrum Durham for sensory play and sweet treats.",
+              "tips": [
+                "Snack at the park before heading in.",
+                "Leave when your toddler starts to fade."
+              ],
+              "interests": [
+                "movement",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6afb100abfee176c318de8d6:2026-12-13T10:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Santa's Sweet Playdate (Sensory-Friendly Celebration)",
+                    "start": "2026-12-13T10:00:00",
+                    "end": "2026-12-13T12:00:00",
+                    "venue": "We Rock the Spectrum - Durham",
+                    "address": "3409 Hillsborough Rd Ste J3, Durham, NC 27705",
+                    "url": "https://werockthespectrumdurham.com/",
+                    "cost": "Letters to Santa $34",
+                    "lat": 36.0182489,
+                    "lon": -78.94676299999999,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "durham",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Crest Street Park",
+                "address": "2503 Crest St, Durham, NC",
+                "lat": 36.012374,
+                "lon": -78.937552,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Crest-Street-Park-14",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:museum:ncma:6577",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Make giant snowflakes at the pop-up art drop-in, then run on the lawns at Museum Park.",
+              "tips": [
+                "Do the art first, then head outside while your toddler still has energy.",
+                "Bring a snack for the lawn."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "place:ncma-museum-park",
+                  "source": {
+                    "kind": "garden",
+                    "title": "NC Museum of Art Museum Park",
+                    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                    "lat": 35.8105,
+                    "lon": -78.7022,
+                    "url": "https://ncartmuseum.org/museum-park/",
+                    "amenities": [
+                      "garden",
+                      "nature",
+                      "greenway",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "sun": "dawn to dusk",
+                      "mon": "dawn to dusk",
+                      "tue": "dawn to dusk",
+                      "wed": "dawn to dusk",
+                      "thu": "dawn to dusk",
+                      "fri": "dawn to dusk",
+                      "sat": "dawn to dusk"
+                    },
+                    "cost": "Free",
+                    "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Pop-Up Art: Giant Snowflakes",
+                "start": "2026-12-13T12:00:00",
+                "end": "2026-12-13T15:00:00",
+                "venue": "NC Museum of Art",
+                "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                "url": "https://ncartmuseum.org/event/pop-up-art-giant-snowflakes/",
+                "cost": "Museum and park admission is free",
+                "lat": 35.8105,
+                "lon": -78.7022,
+                "ages": "Families",
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "museum",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:50",
+              "end": "10:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:10",
+              "end": "10:30",
+              "kind": "travel",
+              "title": "Drive to Sears Farm Road Park"
+            },
+            {
+              "start": "10:30",
+              "end": "10:50",
+              "kind": "outing",
+              "title": "Sears Farm Road Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "10:50",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to 2773 NC-55"
+            },
+            {
+              "start": "11:00",
+              "end": "12:20",
+              "kind": "outing",
+              "title": "Open Paint- Pick your Own Painting: Great for all ages"
+            },
+            {
+              "start": "12:20",
+              "end": "12:45",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.677Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

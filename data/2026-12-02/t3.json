@@ -1,0 +1,1064 @@
+{
+  "date": "2026-12-02",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:17:04.180Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Wednesday",
+        "tempF": 58,
+        "precipProbability": 0,
+        "shortForecast": "Sunny",
+        "windMph": 1,
+        "windFrom": "W",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 32,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "06:00",
+            "tempF": 32,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "07:00",
+            "tempF": 33,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "08:00",
+            "tempF": 37,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "09:00",
+            "tempF": 43,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "10:00",
+            "tempF": 48,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "11:00",
+            "tempF": 52,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "12:00",
+            "tempF": 54,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "13:00",
+            "tempF": 56,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "14:00",
+            "tempF": 57,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "15:00",
+            "tempF": 58,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "16:00",
+            "tempF": 57,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "17:00",
+            "tempF": 55,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "18:00",
+            "tempF": 51,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "19:00",
+            "tempF": 48,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "20:00",
+            "tempF": 46,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "21:00",
+            "tempF": 45,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "22:00",
+            "tempF": 44,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "23:00",
+            "tempF": 43,
+            "pop": 0,
+            "cloud": 10
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Listen to a story at the farm shop",
+          "main": {
+            "ref": "event:macaroni-kid:6a70fff58f76bc6c1599d316:2026-12-02T10:15:00",
+            "arrive": "10:05",
+            "leave": "11:15",
+            "why": "Your child listens to a free kids storytime in the Haven Shoppe at Haven Farm. The story subject changes every week.",
+            "tips": [
+              "Sit up close so {they} can see the pictures.",
+              "Ask {them} for the best part of the story on the drive home.",
+              "Head straight home for lunch and a calm start to nap."
+            ],
+            "interests": [
+              "stories",
+              "nature"
+            ],
+            "also": [],
+            "area": "east-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Kids Storytime in the Haven Shoppe",
+              "start": "2026-12-02T10:15:00",
+              "end": "2026-12-02T11:15:00",
+              "venue": "Haven Farm",
+              "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+              "url": "https://www.facebook.com/events/1718764375792918/1718764452459577",
+              "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+              "lat": 35.8364583,
+              "lon": -78.4743383,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "east-wake",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6b02ecae988c677d827d70d0:2026-12-02T09:00:00",
+              "arrive": "09:00",
+              "leave": "10:00",
+              "why": "Your child spends an hour up close with the cows and Abe the donkey at The Feathered Farm in Cow and Donkey Snuggles. Only 7 guests join at a time.",
+              "tips": [
+                "Let {them} watch each animal first, then pet when {they} {is} ready.",
+                "Wear shoes that can get dirty."
+              ],
+              "interests": [
+                "animals"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Cow and Donkey Snuggles",
+                "start": "2026-12-02T09:00:00",
+                "end": null,
+                "venue": "The Feathered Farm",
+                "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+                "url": "https://www.facebook.com/events/1500262658635149",
+                "cost": null,
+                "lat": 35.8764053,
+                "lon": -78.3027077,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "north-raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake:24988",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through little scenes at the Model Train Exhibit at North Regional Library, then runs at Optimist Park.",
+              "tips": [
+                "Ask {them} to count the trains, then pick a favorite.",
+                "Say the playground is next when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:optimist-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Optimist Park",
+                    "address": "5900 Whittier Dr, Raleigh, NC 27609",
+                    "lat": 35.86353,
+                    "lon": -78.64661,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/optimist-park",
+                    "amenities": [
+                      "community-center",
+                      "pool",
+                      "nature",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-02T09:30:00-05:00",
+                "end": "2026-12-02T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-2",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:harris-lake-county-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays on the playground and explores the nature paths at Harris Lake County Park.",
+              "tips": [
+                "Pack a snack for the picnic shelter.",
+                "Let {them} pick which path to follow."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:forest-hills-park",
+              "arrive": "15:15",
+              "leave": "16:45",
+              "why": "After nap, your child plays on the playground and follows the greenway at Forest Hills Park in the afternoon light.",
+              "tips": [
+                "Bring a snack and a warm layer.",
+                "Give a five-minute warning before heading home."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Forest Hills Park",
+                "address": "1639 University Dr, Durham, NC",
+                "lat": 35.98149000000001,
+                "lon": -78.91138333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Forest-Hills-Park-24",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:25",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:25",
+              "end": "09:45",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:45",
+              "end": "10:05",
+              "kind": "travel",
+              "title": "Drive to Haven Farm"
+            },
+            {
+              "start": "10:05",
+              "end": "11:15",
+              "kind": "outing",
+              "title": "Haven Farm"
+            },
+            {
+              "start": "11:15",
+              "end": "11:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:35",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Snuggle the cows and Abe the donkey",
+          "main": {
+            "ref": "event:macaroni-kid:6b02ecae988c677d827d70d0:2026-12-02T09:00:00",
+            "arrive": "09:00",
+            "leave": "10:00",
+            "why": "Your child spends an hour up close with the cows and Abe the donkey at The Feathered Farm in Cow and Donkey Snuggles. Only 7 guests join at a time, so the group stays small.",
+            "tips": [
+              "Let {them} watch each animal first, then pet when {they} {is} ready.",
+              "Wear shoes that can get dirty.",
+              "Say goodbye to each animal before you go."
+            ],
+            "interests": [
+              "animals"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Cow and Donkey Snuggles",
+              "start": "2026-12-02T09:00:00",
+              "end": null,
+              "venue": "The Feathered Farm",
+              "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+              "url": "https://www.facebook.com/events/1500262658635149",
+              "cost": null,
+              "lat": 35.8764053,
+              "lon": -78.3027077,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6a70fff58f76bc6c1599d316:2026-12-02T10:15:00",
+              "arrive": "10:05",
+              "leave": "11:15",
+              "why": "Your child listens to a free kids storytime in the Haven Shoppe at Haven Farm. The story subject changes every week.",
+              "tips": [
+                "Sit up close so {they} can see the pictures.",
+                "Ask {them} for the best part of the story on the drive home."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-02T10:15:00",
+                "end": "2026-12-02T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764452459577",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake:24988",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through little scenes at the Model Train Exhibit at North Regional Library, then runs at Optimist Park.",
+              "tips": [
+                "Ask {them} to count the trains, then pick a favorite.",
+                "Say the playground is next when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:optimist-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Optimist Park",
+                    "address": "5900 Whittier Dr, Raleigh, NC 27609",
+                    "lat": 35.86353,
+                    "lon": -78.64661,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/optimist-park",
+                    "amenities": [
+                      "community-center",
+                      "pool",
+                      "nature",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-02T09:30:00-05:00",
+                "end": "2026-12-02T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-2",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:forest-hills-park",
+              "arrive": "14:15",
+              "leave": "15:45",
+              "why": "After quiet time, your child plays on the playground and follows the greenway at Forest Hills Park.",
+              "tips": [
+                "Bring a snack and a warm layer.",
+                "Give a five-minute warning before heading home."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Forest Hills Park",
+                "address": "1639 University Dr, Durham, NC",
+                "lat": 35.98149000000001,
+                "lon": -78.91138333333333,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Forest-Hills-Park-24",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:20",
+              "end": "08:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:40",
+              "end": "09:00",
+              "kind": "travel",
+              "title": "Drive to The Feathered Farm"
+            },
+            {
+              "start": "09:00",
+              "end": "10:00",
+              "kind": "outing",
+              "title": "The Feathered Farm"
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "10:20",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Explore nature paths and the playground by the lake",
+          "main": {
+            "ref": "place:harris-lake-county-park",
+            "arrive": "10:00",
+            "leave": "12:15",
+            "why": "Your child plays on the playground and explores the nature paths at Harris Lake County Park, with a picnic shelter for a snack.",
+            "tips": [
+              "Let {them} pick which path to follow and how far to go.",
+              "Collect leaves and sticks to look at, then leave them behind.",
+              "Snack at the picnic shelter before the ride home."
+            ],
+            "interests": [
+              "nature",
+              "movement"
+            ],
+            "also": [],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Harris Lake County Park",
+              "address": "2112 County Park Dr., New Hill, NC  27562",
+              "lat": 35.63024208800726,
+              "lon": -78.91757987745865,
+              "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "nature"
+              ],
+              "indoor": false,
+              "area": "south-wake",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:24988",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through little scenes at the Model Train Exhibit at North Regional Library, then runs at Optimist Park.",
+              "tips": [
+                "Ask {them} to count the trains, then pick a favorite.",
+                "Say the playground is next when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:optimist-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Optimist Park",
+                    "address": "5900 Whittier Dr, Raleigh, NC 27609",
+                    "lat": 35.86353,
+                    "lon": -78.64661,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/optimist-park",
+                    "amenities": [
+                      "community-center",
+                      "pool",
+                      "nature",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-02T09:30:00-05:00",
+                "end": "2026-12-02T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-2",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a70fff58f76bc6c1599d316:2026-12-02T10:15:00",
+              "arrive": "10:05",
+              "leave": "11:15",
+              "why": "Your child listens to a free kids storytime in the Haven Shoppe at Haven Farm. The story subject changes every week.",
+              "tips": [
+                "Sit up close so {they} can see the pictures.",
+                "Ask {them} for the best part of the story on the drive home."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-02T10:15:00",
+                "end": "2026-12-02T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764452459577",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:durham-rec:20088:2026-12-02",
+              "arrive": "09:50",
+              "leave": "12:30",
+              "why": "Your child plays in the gym at Total Tot Time at I.R. Holmes, Sr. Rec Ctr with a parachute and tunnels, then runs at Unity Village Park. A family needs to sign up first.",
+              "tips": [
+                "Let {them} choose the first station.",
+                "Bring water and a snack for the park."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:unity-village-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Unity Village Park",
+                    "address": "2011 Matilene St, Durham, NC",
+                    "lat": 35.965544,
+                    "lon": -78.885446,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Unity-Village-Park-72",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-02T10:00:00",
+                "end": "2026-12-02T12:00:00",
+                "venue": "I.R. Holmes, Sr. Rec Ctr",
+                "address": "2000 S Alston Ave, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                "cost": null,
+                "lat": 35.9619,
+                "lon": -78.8908,
+                "ages": "1 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Harris Lake County Park"
+            },
+            {
+              "start": "10:00",
+              "end": "12:15",
+              "kind": "outing",
+              "title": "Harris Lake County Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:15",
+              "end": "12:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:35",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.365Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Wednesday",
+      "tempF": 60,
+      "precipProbability": 0,
+      "shortForecast": "Sunny",
+      "windMph": 1,
+      "windFrom": "NW",
+      "hours": [
+        {
+          "t": "06:00",
+          "tempF": 34,
+          "pop": 0,
+          "cloud": 8
+        },
+        {
+          "t": "07:00",
+          "tempF": 34,
+          "pop": 0,
+          "cloud": 11
+        },
+        {
+          "t": "08:00",
+          "tempF": 36,
+          "pop": 0,
+          "cloud": 7
+        },
+        {
+          "t": "09:00",
+          "tempF": 41,
+          "pop": 0,
+          "cloud": 5
+        },
+        {
+          "t": "10:00",
+          "tempF": 48,
+          "pop": 0,
+          "cloud": 4
+        },
+        {
+          "t": "11:00",
+          "tempF": 52,
+          "pop": 0,
+          "cloud": 2
+        },
+        {
+          "t": "12:00",
+          "tempF": 56,
+          "pop": 0,
+          "cloud": 1
+        },
+        {
+          "t": "13:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 2
+        },
+        {
+          "t": "14:00",
+          "tempF": 59,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "15:00",
+          "tempF": 59,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "16:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "17:00",
+          "tempF": 54,
+          "pop": 0,
+          "cloud": 4
+        },
+        {
+          "t": "18:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 6
+        },
+        {
+          "t": "19:00",
+          "tempF": 48,
+          "pop": 0,
+          "cloud": 7
+        },
+        {
+          "t": "20:00",
+          "tempF": 46,
+          "pop": 0,
+          "cloud": 9
+        },
+        {
+          "t": "21:00",
+          "tempF": 43,
+          "pop": 0,
+          "cloud": 10
+        },
+        {
+          "t": "22:00",
+          "tempF": 43,
+          "pop": 0,
+          "cloud": 12
+        },
+        {
+          "t": "23:00",
+          "tempF": 42,
+          "pop": 0,
+          "cloud": 25
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

@@ -1,0 +1,2064 @@
+{
+  "date": "2026-12-04",
+  "band": "t1",
+  "versions": [
+    {
+      "at": "2026-11-28T19:18:55.152Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Friday",
+        "tempF": 70,
+        "precipProbability": 43,
+        "shortForecast": "Chance Rain Showers",
+        "windMph": 8,
+        "windFrom": "S",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 50,
+            "pop": 8,
+            "cloud": 77
+          },
+          {
+            "t": "06:00",
+            "tempF": 50,
+            "pop": 8,
+            "cloud": 77
+          },
+          {
+            "t": "07:00",
+            "tempF": 51,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "08:00",
+            "tempF": 53,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "09:00",
+            "tempF": 57,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "10:00",
+            "tempF": 60,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "11:00",
+            "tempF": 63,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "12:00",
+            "tempF": 65,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "13:00",
+            "tempF": 67,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "14:00",
+            "tempF": 68,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "15:00",
+            "tempF": 69,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "17:00",
+            "tempF": 68,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "18:00",
+            "tempF": 66,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "19:00",
+            "tempF": 64,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "20:00",
+            "tempF": 63,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "21:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "22:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "23:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "two-naps",
+          "napLabel": "Two naps",
+          "headline": "Visit the farmyard and ride the train outside",
+          "main": {
+            "ref": "place:museum-of-life-and-science",
+            "arrive": "11:00",
+            "leave": "12:45",
+            "why": "Your toddler can see the farmyard animals, climb the Hideaway Woods treehouses and ride the train, all outside at the Museum of Life and Science.",
+            "tips": [
+              "Eat a snack on the way so {they} can stay busy at each stop.",
+              "Let {them} choose which stop comes first and stay as long as {they} like{s}.",
+              "Head out while {they} {is} still happy so the ride home is calm."
+            ],
+            "interests": [
+              "animals",
+              "vehicles",
+              "nature"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "museum",
+              "title": "Museum of Life and Science",
+              "address": "433 W Murray Ave, Durham, NC 27704",
+              "lat": 36.0294,
+              "lon": -78.8993,
+              "url": "https://www.lifeandscience.org/visit/",
+              "amenities": [
+                "nature",
+                "animals",
+                "train",
+                "playground",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "cost": "$24 adults, $19 ages 3–15, under 3 free",
+              "note": "Tickets: $24 adults, $19 ages 3–15, under 3 free. Hideaway Woods treehouses and creek, farmyard, train ride and Dinosaur Trail are outside."
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:method-community-park",
+              "arrive": "12:30",
+              "leave": "13:50",
+              "why": "Your toddler plays at Method Community Park, then looks at dinosaurs and prehistoric animals at Jurassic Quest at the fairgrounds, which starts at 1:00 pm.",
+              "tips": [
+                "Offer a snack at the park before the event.",
+                "Leave by 1:50 pm so there is time to get home for the nap."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6a90c82fce226fb8f3f328cc:2026-12-04T13:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                    "start": "2026-12-04T13:00:00",
+                    "end": "2026-12-04T16:00:00",
+                    "venue": "North Carolina State Fairgrounds",
+                    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                    "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                    "cost": null,
+                    "lat": 35.7955567,
+                    "lon": -78.7113889,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Method Community Park",
+                "address": "514 Method Rd, Raleigh, NC 27607",
+                "lat": 35.79273,
+                "lon": -78.69476,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                "amenities": [
+                  "community-center",
+                  "picnic-shelter",
+                  "courts",
+                  "fields",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "11:00",
+              "leave": "12:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your toddler walk from page to page at {their} own speed. It is free and needs no sign-up.",
+              "tips": [
+                "Carry a small snack for the walk.",
+                "Point to the pictures and let your child set the pace."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:rock-quarry-park",
+              "arrive": "11:00",
+              "leave": "12:30",
+              "why": "Rock Quarry Park has a playground and a greenway, so your toddler can climb and wander at {their} own pace.",
+              "tips": [
+                "Bring a snack and a water cup.",
+                "Leave when {they} start{s} to slow down so lunch goes smoothly."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Rock Quarry Park",
+                "address": "701 Stadium Dr, Durham, NC",
+                "lat": 36.03166363636364,
+                "lon": -78.90176545454545,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": {
+            "ref": "event:wake:24991",
+            "arrive": "11:00",
+            "leave": "12:30",
+            "why": "Your toddler can watch model trains travel through different scenes at the Model Train Exhibit at North Regional Library. It is a free drop-in.",
+            "tips": [
+              "Let {them} watch one scene for a while before moving to the next.",
+              "Bring a snack for after, outside the exhibit."
+            ],
+            "interests": [
+              "vehicles"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-04T09:30:00-05:00",
+              "end": "2026-12-04T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-5",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:30",
+              "end": "10:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "10:30",
+              "end": "10:40",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "10:40",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to Museum of Life and Science"
+            },
+            {
+              "start": "11:00",
+              "end": "12:45",
+              "kind": "outing",
+              "title": "Museum of Life and Science",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:45",
+              "end": "13:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "13:05",
+              "end": "14:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "14:30",
+              "end": "15:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:50",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Meet the residents behind the doors, then run at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6ae0a4677654e6d28f7f4980:2026-12-04T10:00:00",
+            "arrive": "09:50",
+            "leave": "11:10",
+            "why": "Knock Knock is a 30-minute show for very young children at Raleigh Little Theatre, with residents to meet behind different doors. Then your toddler can run at Isabella Cannon Park.",
+            "tips": [
+              "Sit where you can slip out if your child gets wiggly.",
+              "Save the snack for the park.",
+              "Head home while {they} {is} still happy so the nap goes well."
+            ],
+            "interests": [
+              "music",
+              "stories",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:isabella-cannon-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Isabella Cannon Park",
+                  "address": "2601 Kilgore Avenue, Raleigh, NC 27607",
+                  "lat": 35.79245,
+                  "lon": -78.66947,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/isabella-cannon-park",
+                  "amenities": [
+                    "picnic-shelter",
+                    "courts",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Knock Knock - Theatre for the Very Young (TVY)",
+              "start": "2026-12-04T10:00:00",
+              "end": "2026-12-04T10:30:00",
+              "venue": "Raleigh Little Theatre",
+              "address": "301 Pogue St, Raleigh, NC 27607",
+              "url": "https://www.facebook.com/events/1642240614214135/1642240627547467",
+              "cost": null,
+              "lat": 35.791719,
+              "lon": -78.6688599,
+              "ages": null,
+              "registration": null,
+              "indoor": true,
+              "area": "raleigh",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-04",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Early Childhood Drop-In at Hideaway Woods has sensory play, songs and stories for little ones. Drop in and stay as long as your toddler likes.",
+              "tips": [
+                "Bring a snack for a break partway through.",
+                "Leave when {they} start{s} to slow down, before the nap."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-04T09:30:00",
+                "end": "2026-12-04T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "08:30",
+              "leave": "10:00",
+              "why": "A self-led StoryWalk at Beech Bluff County Park gives your child a gentle walk with story pages along the way. It is free and needs no sign-up.",
+              "tips": [
+                "Bring a water cup.",
+                "Let your child lead the way from page to page."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:method-community-park",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Your toddler plays at Method Community Park first, then looks at dinosaurs and prehistoric animals at Jurassic Quest at the fairgrounds, which starts at 3:00 pm.",
+              "tips": [
+                "Offer a snack at the park before the event.",
+                "Leave while {they} {is} still happy so the evening stays calm."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6a90c82c6fe7a99e3f89d330:2026-12-04T15:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                    "start": "2026-12-04T15:00:00",
+                    "end": "2026-12-04T18:00:00",
+                    "venue": "North Carolina State Fairgrounds",
+                    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                    "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                    "cost": null,
+                    "lat": 35.7955567,
+                    "lon": -78.7113889,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Method Community Park",
+                "address": "514 Method Rd, Raleigh, NC 27607",
+                "lat": 35.79273,
+                "lon": -78.69476,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                "amenities": [
+                  "community-center",
+                  "picnic-shelter",
+                  "courts",
+                  "fields",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Raleigh Little Theatre"
+            },
+            {
+              "start": "09:50",
+              "end": "10:30",
+              "kind": "outing",
+              "title": "Knock Knock - Theatre for the Very Young (TVY)"
+            },
+            {
+              "start": "10:30",
+              "end": "10:40",
+              "kind": "travel",
+              "title": "Walk to Isabella Cannon Park"
+            },
+            {
+              "start": "10:40",
+              "end": "11:10",
+              "kind": "outing",
+              "title": "Isabella Cannon Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:20",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "See the dinosaurs, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6a90c82c6fe7a99e3f89d330:2026-12-04T15:00:00",
+            "arrive": "15:30",
+            "leave": "16:55",
+            "why": "Your toddler can look at the dinosaurs and prehistoric animals at Jurassic Quest at the fairgrounds, then run around at Method Community Park.",
+            "tips": [
+              "Let your child take in each big animal from a safe distance first.",
+              "Bring a snack for the park.",
+              "Leave the park before the light fades."
+            ],
+            "interests": [
+              "dinosaurs",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:method-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Method Community Park",
+                  "address": "514 Method Rd, Raleigh, NC 27607",
+                  "lat": 35.79273,
+                  "lon": -78.69476,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                  "amenities": [
+                    "community-center",
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+              "start": "2026-12-04T15:00:00",
+              "end": "2026-12-04T18:00:00",
+              "venue": "North Carolina State Fairgrounds",
+              "address": "4285 Trinity Rd, Raleigh, NC 27607",
+              "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+              "cost": null,
+              "lat": 35.7955567,
+              "lon": -78.7113889,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-04",
+              "arrive": "09:40",
+              "leave": "11:30",
+              "why": "Early Childhood Drop-In at Hideaway Woods has sensory play, songs and stories for little ones. Drop in and stay as long as your toddler likes.",
+              "tips": [
+                "Bring a snack for a break partway through.",
+                "Leave when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-04T09:30:00",
+                "end": "2026-12-04T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:northwest-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Northwest Park has a playground and a greenway, so your toddler can climb and wander at {their} own pace.",
+              "tips": [
+                "Bring a snack to enjoy at the picnic shelter.",
+                "Leave while {they} {is} still happy."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Northwest Park",
+                "address": "998 Parkside Valley Drive",
+                "lat": 35.84166542349021,
+                "lon": -78.8734714486027,
+                "url": "https://www.morrisvillenc.gov/Things-To-Do/Parks-and-Greenways/Northwest-Park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your toddler stroll at {their} own speed from page to page. It is free and needs no sign-up.",
+              "tips": [
+                "Bring a water cup.",
+                "Let your child lead the way."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": {
+            "ref": "event:wake:24769",
+            "arrive": "15:50",
+            "leave": "16:30",
+            "why": "Raleigh Charter High School's Children's Theatre performs a short Polar Express and Grinch show at Oberlin Regional Library. A family needs to sign up.",
+            "tips": [
+              "Sit near the back so your child can wiggle or step out.",
+              "Bring a snack for after."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Raleigh Charter High School Children's Theater Performance",
+              "start": "2026-12-04T16:00:00-05:00",
+              "end": "2026-12-04T16:30:00-05:00",
+              "venue": "Oberlin Regional Library",
+              "address": "1930 Clark Ave., Raleigh, NC, 27605",
+              "url": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "cost": "Free",
+              "lat": 35.7898395688737,
+              "lon": -78.65822660779,
+              "ages": "All Ages",
+              "registration": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "indoor": true,
+              "area": "raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "15:10",
+              "end": "15:30",
+              "kind": "travel",
+              "title": "Drive to North Carolina State Fairgrounds"
+            },
+            {
+              "start": "15:30",
+              "end": "16:55",
+              "kind": "outing",
+              "title": "North Carolina State Fairgrounds"
+            },
+            {
+              "start": "16:55",
+              "end": "17:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:15",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T11:04:54.786Z",
+      "reason": "Rain is likely, so each plan now leads with an indoor outing: model trains for two naps, Total Tot Time for the early nap (the old show is no longer listed) and a short children's show for the late nap.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Friday",
+        "tempF": 70,
+        "precipProbability": 68,
+        "shortForecast": "Rain Showers Likely",
+        "windMph": 7,
+        "windFrom": "S",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 53,
+            "pop": 19,
+            "cloud": 89
+          },
+          {
+            "t": "06:00",
+            "tempF": 53,
+            "pop": 19,
+            "cloud": 89
+          },
+          {
+            "t": "07:00",
+            "tempF": 54,
+            "pop": 27,
+            "cloud": 90
+          },
+          {
+            "t": "08:00",
+            "tempF": 56,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "09:00",
+            "tempF": 58,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "10:00",
+            "tempF": 60,
+            "pop": 27,
+            "cloud": 88
+          },
+          {
+            "t": "11:00",
+            "tempF": 63,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "12:00",
+            "tempF": 65,
+            "pop": 27,
+            "cloud": 90
+          },
+          {
+            "t": "13:00",
+            "tempF": 68,
+            "pop": 68,
+            "cloud": 91
+          },
+          {
+            "t": "14:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 90
+          },
+          {
+            "t": "15:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 90
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 89
+          },
+          {
+            "t": "17:00",
+            "tempF": 68,
+            "pop": 68,
+            "cloud": 91
+          },
+          {
+            "t": "18:00",
+            "tempF": 67,
+            "pop": 68,
+            "cloud": 93
+          },
+          {
+            "t": "19:00",
+            "tempF": 65,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "20:00",
+            "tempF": 65,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "21:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "22:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "23:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "two-naps",
+          "napLabel": "Two naps",
+          "headline": "Watch model trains travel through different scenes",
+          "main": {
+            "ref": "event:wake:24991",
+            "arrive": "11:00",
+            "leave": "12:30",
+            "why": "Your toddler can watch model trains travel through different scenes at the Model Train Exhibit at North Regional Library. It is a free drop-in, so come and go as {they} like{s}.",
+            "tips": [
+              "Let {them} watch one scene for a while before moving to the next.",
+              "Bring a snack for after, outside the exhibit.",
+              "Head out by 12:30 so lunch and the nap go smoothly."
+            ],
+            "interests": [
+              "vehicles"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-04T09:30:00-05:00",
+              "end": "2026-12-04T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-5",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:method-community-park",
+              "arrive": "12:30",
+              "leave": "13:50",
+              "why": "Your toddler plays at Method Community Park, then looks at dinosaurs and prehistoric animals at Jurassic Quest at the fairgrounds, which starts at 1:00 pm.",
+              "tips": [
+                "Offer a snack at the park before the event.",
+                "Leave by 1:50 pm so there is time to get home for the nap."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6a90c82fce226fb8f3f328cc:2026-12-04T13:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                    "start": "2026-12-04T13:00:00",
+                    "end": "2026-12-04T16:00:00",
+                    "venue": "North Carolina State Fairgrounds",
+                    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                    "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                    "cost": null,
+                    "lat": 35.7955567,
+                    "lon": -78.7113889,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Method Community Park",
+                "address": "514 Method Rd, Raleigh, NC 27607",
+                "lat": 35.79273,
+                "lon": -78.69476,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                "amenities": [
+                  "community-center",
+                  "picnic-shelter",
+                  "courts",
+                  "fields",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "11:00",
+              "leave": "12:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your toddler walk from page to page at {their} own speed. It is free and needs no sign-up.",
+              "tips": [
+                "Carry a small snack for the walk.",
+                "Point to the pictures and let your child set the pace."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:rock-quarry-park",
+              "arrive": "11:00",
+              "leave": "12:30",
+              "why": "Rock Quarry Park has a playground and a greenway, so your toddler can climb and wander at {their} own pace.",
+              "tips": [
+                "Bring a snack and a water cup.",
+                "Leave when {they} start{s} to slow down so lunch goes smoothly."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Rock Quarry Park",
+                "address": "701 Stadium Dr, Durham, NC",
+                "lat": 36.03166363636364,
+                "lon": -78.90176545454545,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:30",
+              "end": "10:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "10:30",
+              "end": "10:40",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "10:40",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "11:00",
+              "end": "12:30",
+              "kind": "outing",
+              "title": "North Regional Library",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:30",
+              "end": "12:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:50",
+              "end": "14:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "14:30",
+              "end": "15:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:50",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Play with a parachute and crawl through tunnels",
+          "main": {
+            "ref": "event:durham-rec:19841:2026-12-04",
+            "arrive": "09:50",
+            "leave": "11:10",
+            "why": "Total Tot Time at Walltown Park Rec Ctr is gym play for parents and little ones, with a parachute and tunnels to crawl through. A family needs to sign up.",
+            "tips": [
+              "Join in on the floor so your child feels safe to explore.",
+              "Bring a snack for after the gym.",
+              "Head home while {they} {is} still happy so the nap goes well."
+            ],
+            "interests": [
+              "movement"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Total Tot Time",
+              "start": "2026-12-04T10:00:00",
+              "end": "2026-12-04T12:00:00",
+              "venue": "Walltown Park Rec Ctr",
+              "address": "1308 W Club Blvd, Durham, NC",
+              "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+              "cost": null,
+              "lat": 36.018264,
+              "lon": -78.91403399999999,
+              "ages": "0 - 4",
+              "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+              "indoor": true,
+              "area": "durham",
+              "source": "durham-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:24991",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler can watch model trains travel through different scenes at the Model Train Exhibit at North Regional Library. It is a free drop-in.",
+              "tips": [
+                "Let {them} watch one scene for a while before moving to the next.",
+                "Bring a snack for after, outside the exhibit."
+              ],
+              "interests": [
+                "vehicles"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-04T09:30:00-05:00",
+                "end": "2026-12-04T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-5",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-04",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Early Childhood Drop-In at Hideaway Woods has sensory play, songs and stories for little ones. Drop in and stay as long as your toddler likes.",
+              "tips": [
+                "Bring a snack for a break partway through.",
+                "Leave when {they} start{s} to slow down, before the nap."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-04T09:30:00",
+                "end": "2026-12-04T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "08:30",
+              "leave": "10:00",
+              "why": "A self-led StoryWalk at Beech Bluff County Park gives your child a gentle walk with story pages along the way. It is free and needs no sign-up.",
+              "tips": [
+                "Bring a water cup.",
+                "Let your child lead the way from page to page."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:method-community-park",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Your toddler plays at Method Community Park first, then looks at dinosaurs and prehistoric animals at Jurassic Quest at the fairgrounds, which starts at 3:00 pm.",
+              "tips": [
+                "Offer a snack at the park before the event.",
+                "Leave while {they} {is} still happy so the evening stays calm."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6a90c82c6fe7a99e3f89d330:2026-12-04T15:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                    "start": "2026-12-04T15:00:00",
+                    "end": "2026-12-04T18:00:00",
+                    "venue": "North Carolina State Fairgrounds",
+                    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                    "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                    "cost": null,
+                    "lat": 35.7955567,
+                    "lon": -78.7113889,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Method Community Park",
+                "address": "514 Method Rd, Raleigh, NC 27607",
+                "lat": 35.79273,
+                "lon": -78.69476,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                "amenities": [
+                  "community-center",
+                  "picnic-shelter",
+                  "courts",
+                  "fields",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Walltown Park Rec Ctr"
+            },
+            {
+              "start": "09:50",
+              "end": "11:10",
+              "kind": "outing",
+              "title": "Walltown Park Rec Ctr"
+            },
+            {
+              "start": "11:10",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:30",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Watch a short Polar Express and Grinch show",
+          "main": {
+            "ref": "event:wake:24769",
+            "arrive": "15:50",
+            "leave": "16:30",
+            "why": "Raleigh Charter High School Children's Theatre performs a short Polar Express and Grinch show at Oberlin Regional Library. A family needs to sign up.",
+            "tips": [
+              "Sit near the back so your child can wiggle or step out.",
+              "Bring a snack for after."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Raleigh Charter High School Children's Theater Performance",
+              "start": "2026-12-04T16:00:00-05:00",
+              "end": "2026-12-04T16:30:00-05:00",
+              "venue": "Oberlin Regional Library",
+              "address": "1930 Clark Ave., Raleigh, NC, 27605",
+              "url": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "cost": "Free",
+              "lat": 35.7898395688737,
+              "lon": -78.65822660779,
+              "ages": "All Ages",
+              "registration": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "indoor": true,
+              "area": "raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:durham-rec:19841:2026-12-04",
+              "arrive": "09:50",
+              "leave": "11:50",
+              "why": "Total Tot Time at Walltown Park Rec Ctr is gym play for parents and little ones, with a parachute and tunnels to crawl through. A family needs to sign up.",
+              "tips": [
+                "Join in on the floor so your child feels safe to explore.",
+                "Bring a snack for after the gym."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-04T10:00:00",
+                "end": "2026-12-04T12:00:00",
+                "venue": "Walltown Park Rec Ctr",
+                "address": "1308 W Club Blvd, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                "cost": null,
+                "lat": 36.018264,
+                "lon": -78.91403399999999,
+                "ages": "0 - 4",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-04",
+              "arrive": "09:40",
+              "leave": "11:30",
+              "why": "Early Childhood Drop-In at Hideaway Woods has sensory play, songs and stories for little ones. Drop in and stay as long as your toddler likes.",
+              "tips": [
+                "Bring a snack for a break partway through.",
+                "Leave when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-04T09:30:00",
+                "end": "2026-12-04T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:northwest-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Northwest Park has a playground and a greenway, so your toddler can climb and wander at {their} own pace.",
+              "tips": [
+                "Bring a snack to enjoy at the picnic shelter.",
+                "Leave while {they} {is} still happy."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Northwest Park",
+                "address": "998 Parkside Valley Drive",
+                "lat": 35.84166542349021,
+                "lon": -78.8734714486027,
+                "url": "https://www.morrisvillenc.gov/Things-To-Do/Parks-and-Greenways/Northwest-Park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-04",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "A self-led StoryWalk at Beech Bluff County Park lets your toddler stroll at {their} own speed from page to page. It is free and needs no sign-up.",
+              "tips": [
+                "Bring a water cup.",
+                "Let your child lead the way."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-04T08:00:00",
+                "end": "2026-12-04T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "15:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "travel",
+              "title": "Drive to Oberlin Regional Library"
+            },
+            {
+              "start": "15:50",
+              "end": "16:30",
+              "kind": "outing",
+              "title": "Oberlin Regional Library"
+            },
+            {
+              "start": "16:30",
+              "end": "16:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "plan": "two-naps",
+          "message": "Museum of Life and Science is outdoors and the forecast is now 68% chance of rain"
+        },
+        {
+          "plan": "late-nap",
+          "message": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds is outdoors and the forecast is now 68% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.392Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Friday",
+      "tempF": 71,
+      "precipProbability": 56,
+      "shortForecast": "Rain Showers Likely",
+      "windMph": 6,
+      "windFrom": "S",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 50,
+          "pop": 12,
+          "cloud": 81
+        },
+        {
+          "t": "06:00",
+          "tempF": 50,
+          "pop": 12,
+          "cloud": 79
+        },
+        {
+          "t": "07:00",
+          "tempF": 51,
+          "pop": 36,
+          "cloud": 78
+        },
+        {
+          "t": "08:00",
+          "tempF": 53,
+          "pop": 36,
+          "cloud": 78
+        },
+        {
+          "t": "09:00",
+          "tempF": 56,
+          "pop": 36,
+          "cloud": 79
+        },
+        {
+          "t": "10:00",
+          "tempF": 59,
+          "pop": 36,
+          "cloud": 79
+        },
+        {
+          "t": "11:00",
+          "tempF": 63,
+          "pop": 36,
+          "cloud": 80
+        },
+        {
+          "t": "12:00",
+          "tempF": 66,
+          "pop": 36,
+          "cloud": 82
+        },
+        {
+          "t": "13:00",
+          "tempF": 69,
+          "pop": 56,
+          "cloud": 83
+        },
+        {
+          "t": "14:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 82
+        },
+        {
+          "t": "15:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 81
+        },
+        {
+          "t": "16:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 80
+        },
+        {
+          "t": "17:00",
+          "tempF": 68,
+          "pop": 56,
+          "cloud": 84
+        },
+        {
+          "t": "18:00",
+          "tempF": 66,
+          "pop": 56,
+          "cloud": 89
+        },
+        {
+          "t": "19:00",
+          "tempF": 65,
+          "pop": 82,
+          "cloud": 93
+        },
+        {
+          "t": "20:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 92
+        },
+        {
+          "t": "21:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 90
+        },
+        {
+          "t": "22:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 89
+        },
+        {
+          "t": "23:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 90
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

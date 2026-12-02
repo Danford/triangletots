@@ -1,0 +1,932 @@
+{
+  "date": "2026-12-15",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-12-02T11:05:23.652Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Learn about trees, then play at the park",
+          "main": {
+            "ref": "event:wake:25138",
+            "arrive": "09:55",
+            "leave": "11:30",
+            "why": "Your child hears a tree story and tries hands-on games about how trees grow, at the 10:00 am program. A family needs to sign up. Then {they} burn{s} off energy at Leesville Community Park.",
+            "tips": [
+              "Bring a snack for the park and eat it after the program, not before.",
+              "Tell your child about the park before the program ends, so leaving the library feels like a treat.",
+              "Pick up a leaf or a pinecone at the park for {them} to look at closely."
+            ],
+            "interests": [
+              "nature",
+              "stories",
+              "science"
+            ],
+            "also": [
+              {
+                "ref": "place:leesville-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Leesville Community Park",
+                  "address": "5105 Country Trail, Raleigh, NC 27613",
+                  "lat": 35.88424,
+                  "lon": -78.71549,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                  "amenities": [
+                    "greenway",
+                    "playground",
+                    "garden"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Little Nature Explorers - Trees",
+              "start": "2026-12-15T10:00:00-05:00",
+              "end": "2026-12-15T10:45:00-05:00",
+              "venue": "Leesville Community Library",
+              "address": "5105 Country Trail, Raleigh, NC, 27613",
+              "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "cost": "Free",
+              "lat": 35.8853834071854,
+              "lon": -78.7152342620879,
+              "ages": "Young Children",
+              "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:rock-quarry-park",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your child runs at Rock Quarry Park first, then joins parent-and-child gym play at Total Tot Time, with a parachute and tunnels. A family needs to sign up for the gym program.",
+              "tips": [
+                "Let {them} play hard at the park, since the gym time is active too.",
+                "Bring water and a snack for after.",
+                "Say when it is time to head home a few minutes before noon."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19599:2026-12-15",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-15T10:00:00",
+                    "end": "2026-12-15T12:00:00",
+                    "venue": "Edison Johnson Rec Ctr",
+                    "address": "W Murray Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "cost": null,
+                    "lat": 36.0299,
+                    "lon": -78.9011,
+                    "ages": "0 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Rock Quarry Park",
+                "address": "701 Stadium Dr, Durham, NC",
+                "lat": 36.03166363636364,
+                "lon": -78.90176545454545,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child follows the trails through the forest behind the display gardens and looks for leaves, seeds and bark.",
+              "tips": [
+                "Give {them} a small bag to collect fallen leaves.",
+                "Let {them} lead on the trail and choose which way to go.",
+                "Pack a snack and eat it on a bench before you leave."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            },
+            {
+              "ref": "place:harris-lake-county-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child can climb on the playground, then explore the nature paths. It is a good open morning for a busy 4-year-old.",
+              "tips": [
+                "Start on the playground, then walk a short path.",
+                "Bring a snack and water.",
+                "Give a ten-minute warning before you leave."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:15",
+              "end": "09:35",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:35",
+              "end": "09:55",
+              "kind": "travel",
+              "title": "Drive to Leesville Community Library"
+            },
+            {
+              "start": "09:55",
+              "end": "10:45",
+              "kind": "outing",
+              "title": "Little Nature Explorers - Trees"
+            },
+            {
+              "start": "10:45",
+              "end": "10:55",
+              "kind": "travel",
+              "title": "Walk to Leesville Community Park"
+            },
+            {
+              "start": "10:55",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Leesville Community Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "See space on the big screen, then ride the carousel",
+          "main": {
+            "ref": "event:museum:marbles:47362",
+            "arrive": "10:05",
+            "leave": "11:50",
+            "why": "Your child watches a 45-minute 3D film about space at 10:15 am, then heads to John Chavis Memorial Park for the playground and carousel.",
+            "tips": [
+              "Talk about rockets and astronauts on the way so {they} know what to look for.",
+              "Bring a snack for the park and eat it there.",
+              "Let {them} choose the playground or the carousel first."
+            ],
+            "interests": [
+              "science",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:john-chavis-memorial-park",
+                "source": {
+                  "kind": "park",
+                  "title": "John Chavis Memorial Park",
+                  "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
+                  "lat": 35.7698,
+                  "lon": -78.63021,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park",
+                  "amenities": [
+                    "community-center",
+                    "playground",
+                    "carousel",
+                    "fields"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Journey to Space 3D",
+              "start": "2026-12-15T10:15:00",
+              "end": "2026-12-15T11:00:00",
+              "venue": "Marbles Kids Museum",
+              "address": "201 E Hargett St, Raleigh, NC 27601",
+              "url": "https://marbleskidsmuseum.org/event/48506/",
+              "cost": "IMAX documentary: $8 adults, $6 ages 1–11",
+              "lat": 35.7789,
+              "lon": -78.6361,
+              "ages": "IMAX film, 4 and up",
+              "registration": null,
+              "indoor": true,
+              "area": "raleigh",
+              "source": "museum",
+              "dropIn": false,
+              "film": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:rock-quarry-park",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your child runs at Rock Quarry Park first, then joins parent-and-child gym play at Total Tot Time, with a parachute and tunnels. A family needs to sign up for the gym program.",
+              "tips": [
+                "Let {them} play hard at the park before the gym.",
+                "Bring water and a snack for after.",
+                "Give a few minutes' warning before you leave."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19599:2026-12-15",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-15T10:00:00",
+                    "end": "2026-12-15T12:00:00",
+                    "venue": "Edison Johnson Rec Ctr",
+                    "address": "W Murray Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "cost": null,
+                    "lat": 36.0299,
+                    "lon": -78.9011,
+                    "ages": "0 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Rock Quarry Park",
+                "address": "701 Stadium Dr, Durham, NC",
+                "lat": 36.03166363636364,
+                "lon": -78.90176545454545,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                "amenities": [
+                  "playground",
+                  "splashpad",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:lake-crabtree-county-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child can play on the playground, then walk the greenway and look for birds and water by the lake.",
+              "tips": [
+                "Bring a snack for a picnic stop.",
+                "Let {them} pick which trail to take.",
+                "Head back to the car before {they} get{s} too tired."
+              ],
+              "interests": [
+                "nature",
+                "water"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Lake Crabtree County Park",
+                "address": "1400 Aviation Pkwy., Morrisville, NC  27560",
+                "lat": 35.845600151785014,
+                "lon": -78.80104927513673,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/lake-crabtree-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature",
+                  "garden",
+                  "boating"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child walks forest trails behind the display gardens and hunts for leaves, seeds and pinecones.",
+              "tips": [
+                "Bring a small bag for leaves.",
+                "Let {them} lead the way on the trail.",
+                "Plan a snack on a bench before you leave."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:25",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:25",
+              "end": "09:45",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:45",
+              "end": "10:05",
+              "kind": "travel",
+              "title": "Drive to Marbles Kids Museum"
+            },
+            {
+              "start": "10:05",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Journey to Space 3D"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to John Chavis Memorial Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "John Chavis Memorial Park"
+            },
+            {
+              "start": "11:50",
+              "end": "12:10",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:10",
+              "end": "12:40",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:40",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Run at the park, then tumble in the gym",
+          "main": {
+            "ref": "place:rock-quarry-park",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Your child runs and climbs at Rock Quarry Park, then joins the 10:00 am Total Tot Time gym play with a parachute and tunnels. A family needs to sign up for the gym program.",
+            "tips": [
+              "Let {them} burn off energy at the park first, so gym play is easier to enjoy.",
+              "Bring water and a snack for after the gym.",
+              "Tell {them} a few minutes ahead that it is almost time to go."
+            ],
+            "interests": [
+              "movement",
+              "music"
+            ],
+            "also": [
+              {
+                "ref": "event:durham-rec:19599:2026-12-15",
+                "source": {
+                  "kind": "event",
+                  "title": "Total Tot Time",
+                  "start": "2026-12-15T10:00:00",
+                  "end": "2026-12-15T12:00:00",
+                  "venue": "Edison Johnson Rec Ctr",
+                  "address": "W Murray Ave, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "cost": null,
+                  "lat": 36.0299,
+                  "lon": -78.9011,
+                  "ages": "0 - 6",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Rock Quarry Park",
+              "address": "701 Stadium Dr, Durham, NC",
+              "lat": 36.03166363636364,
+              "lon": -78.90176545454545,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+              "amenities": [
+                "playground",
+                "splashpad",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:25138",
+              "arrive": "09:55",
+              "leave": "11:30",
+              "why": "Your child hears a tree story and tries hands-on games about how trees grow, at the 10:00 am program. A family needs to sign up. Then {they} play{s} at Leesville Community Park.",
+              "tips": [
+                "Bring a snack for the park.",
+                "Look for different kinds of leaves on the way.",
+                "Give a warning before leaving the park."
+              ],
+              "interests": [
+                "nature",
+                "stories",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Trees",
+                "start": "2026-12-15T10:00:00-05:00",
+                "end": "2026-12-15T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:gipson-play-plaza",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child gets a big destination playground to climb, slide and run on, which suits an active 4-year-old.",
+              "tips": [
+                "Bring water and a snack for a break halfway.",
+                "Let {them} lead and try each part of the playground.",
+                "Give a ten-minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Gipson Play Plaza at Dix Park",
+                "address": "715 Biggs Dr, Raleigh, NC 27603",
+                "lat": 35.7667,
+                "lon": -78.6539,
+                "url": "https://dixpark.org/gipson-play-plaza",
+                "amenities": [
+                  "playground",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "sun": "8 a.m.–9 p.m.",
+                  "mon": "8 a.m.–9 p.m.",
+                  "tue": "8 a.m.–9 p.m.",
+                  "wed": "8 a.m.–9 p.m.",
+                  "thu": "8 a.m.–9 p.m.",
+                  "fri": "8 a.m.–9 p.m.",
+                  "sat": "8 a.m.–9 p.m."
+                },
+                "cost": "Free",
+                "note": "Free; free parking. Big destination playground on the south edge of Dix Park."
+              }
+            },
+            {
+              "ref": "place:harris-lake-county-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child can climb on the playground, then explore the nature paths.",
+              "tips": [
+                "Start on the playground, then walk a short path.",
+                "Bring a snack and water.",
+                "Give a ten-minute warning before you leave."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "13:30",
+              "leave": "15:30",
+              "why": "Your child follows the trails through the forest behind the display gardens and looks for leaves, seeds and bark.",
+              "tips": [
+                "Give {them} a small bag to collect fallen leaves.",
+                "Let {them} lead on the trail and choose which way to go.",
+                "Pack a snack and eat it on a bench before you leave."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Rock Quarry Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Rock Quarry Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Walk to Edison Johnson Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Total Tot Time"
+            },
+            {
+              "start": "11:30",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:30",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:30",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "retried": [
+        "[no-nap] main place:durham-central-park Xmas Celebration Around the World is for Elementary School, Pre-School, Toddler",
+        "[no-nap] main place:durham-central-park says to sign up, but the event says no sign-up is needed: \"Your child plays at Durham Central Park, then joins the 3:30 pm holiday celebration at the Main Library, with stories, music and crafts about how other countries mark the holiday. No sign-up needed.\""
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:05:23.652Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

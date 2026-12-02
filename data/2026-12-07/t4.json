@@ -1,0 +1,2077 @@
+{
+  "date": "2026-12-07",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-11-28T19:23:52.523Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Watch model trains roll, then run at the park",
+          "main": {
+            "ref": "event:wake:24997",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Your child watches model trains travel through little scenes at the North Regional Library exhibit, then runs off the excitement at Honeycutt Park.",
+            "tips": [
+              "Ask {them} to count the trains and spot the tiny details.",
+              "Come and go as {they} like{s}; a half hour is plenty.",
+              "Bring a snack for the park."
+            ],
+            "interests": [
+              "vehicles",
+              "science",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:honeycutt-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Honeycutt Park",
+                  "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                  "lat": 35.9023,
+                  "lon": -78.6259,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                  "amenities": [
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-07T09:30:00-05:00",
+              "end": "2026-12-07T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-11",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your child wanders through a free garden at {their} own pace, hunting for leaves, seeds and interesting plants.",
+              "tips": [
+                "Give {them} a small list to find, like something red or something prickly.",
+                "Bring a snack for a bench break."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a638ecf542aef12f49369f2:2026-12-07T09:00:00",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays at the drop-in Sensory Room, then heads to Whitley Park to run.",
+              "tips": [
+                "Let {them} lead the play.",
+                "Pack a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:whitley-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Whitley Park",
+                    "address": "601 N Wakefield St, Zebulon, NC",
+                    "lat": 35.82569396125069,
+                    "lon": -78.32121150306165,
+                    "url": null,
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Preschool Play 2026 (Sensory Room)",
+                "start": "2026-12-07T09:00:00",
+                "end": "2026-12-07T17:00:00",
+                "venue": "Sensory Room",
+                "address": "1003 N Arendell Ave, Zebulon, NC 27597",
+                "url": "https://zebulon.recdesk.com/Community/calendar",
+                "cost": null,
+                "lat": 35.831214,
+                "lon": -78.3204336,
+                "ages": "Preschool Play 2026 (Sensory Room)",
+                "registration": null,
+                "indoor": null,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "09:30",
+              "leave": "10:45",
+              "why": "Your child walks the self-guided StoryWalk and reads the story one page at a time along the loop.",
+              "tips": [
+                "Let your child be the one to find the next page.",
+                "Bring a snack for the end of the walk."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6aeb5beec70a39a04cf7b9ce:2026-12-07T15:00:00",
+              "arrive": "14:50",
+              "leave": "16:30",
+              "why": "After the nap, your child can bounce on trampolines, swim in the foam pit and try the arcade. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle and a snack for a break.",
+                "Let {them} pick what to try first."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nova Adventure Park - Indoor Family Fun!",
+                "start": "2026-12-07T15:00:00",
+                "end": "2026-12-07T20:00:00",
+                "venue": "Nova Adventure Park Durham",
+                "address": "3500 N Roxboro St, Durham, NC 27704",
+                "url": "https://www.novaparkdurham.com/",
+                "cost": null,
+                "lat": 36.037816,
+                "lon": -78.8927518,
+                "ages": null,
+                "registration": "https://www.novaparkdurham.com/",
+                "indoor": false,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Explore a free garden and hunt for treasures",
+          "main": {
+            "ref": "place:jc-raulston-arboretum",
+            "arrive": "09:30",
+            "leave": "11:45",
+            "why": "Your child explores NC State's free garden, looking for leaves, seeds and plants to notice along the way.",
+            "tips": [
+              "Make it a game: find something red, then something tiny.",
+              "Bring a snack for a rest on the way.",
+              "Head home in time for quiet time."
+            ],
+            "interests": [
+              "nature",
+              "science"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "garden",
+              "title": "JC Raulston Arboretum",
+              "address": "4415 Beryl Rd, Raleigh, NC 27606",
+              "lat": 35.794,
+              "lon": -78.6987,
+              "url": "https://jcra.ncsu.edu/",
+              "amenities": [
+                "garden",
+                "nature"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": {
+                "mon": "9 a.m.–4:30 p.m.",
+                "tue": "9 a.m.–4:30 p.m.",
+                "wed": "9 a.m.–4:30 p.m.",
+                "thu": "9 a.m.–4:30 p.m.",
+                "fri": "9 a.m.–4:30 p.m.",
+                "sat": "9 a.m.–5 p.m.",
+                "sun": "9 a.m.–5 p.m."
+              },
+              "cost": "Free",
+              "note": "Free. NC State’s garden; no pets."
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:24997",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through scenes at the library exhibit, then plays at Honeycutt Park.",
+              "tips": [
+                "Count the trains together.",
+                "Pack a snack for the park."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:honeycutt-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Honeycutt Park",
+                    "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                    "lat": 35.9023,
+                    "lon": -78.6259,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-07T09:30:00-05:00",
+                "end": "2026-12-07T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-11",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child follows the StoryWalk loop, reading the story page by page.",
+              "tips": [
+                "Let {them} lead the way to the next page.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6aeb5beec70a39a04cf7b9ce:2026-12-07T15:00:00",
+              "arrive": "14:50",
+              "leave": "16:30",
+              "why": "After quiet time, your child can bounce on trampolines, jump into the foam pit and try the arcade. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Let {them} pick what to try first."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nova Adventure Park - Indoor Family Fun!",
+                "start": "2026-12-07T15:00:00",
+                "end": "2026-12-07T20:00:00",
+                "venue": "Nova Adventure Park Durham",
+                "address": "3500 N Roxboro St, Durham, NC 27704",
+                "url": "https://www.novaparkdurham.com/",
+                "cost": null,
+                "lat": 36.037816,
+                "lon": -78.8927518,
+                "ages": null,
+                "registration": "https://www.novaparkdurham.com/",
+                "indoor": false,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to JC Raulston Arboretum"
+            },
+            {
+              "start": "09:30",
+              "end": "11:45",
+              "kind": "outing",
+              "title": "JC Raulston Arboretum"
+            },
+            {
+              "start": "11:45",
+              "end": "12:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:05",
+              "end": "12:35",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:35",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Play in the sensory room, then run at Whitley Park",
+          "main": {
+            "ref": "event:macaroni-kid:6a638ecf542aef12f49369f2:2026-12-07T09:00:00",
+            "arrive": "09:30",
+            "leave": "12:00",
+            "why": "Your child plays at the drop-in Sensory Room at {their} own pace, then runs and explores at Whitley Park.",
+            "tips": [
+              "Come and go as {they} like{s}.",
+              "Bring a snack for between stops.",
+              "Give a five-minute warning before leaving each place."
+            ],
+            "interests": [
+              "movement",
+              "science"
+            ],
+            "also": [
+              {
+                "ref": "place:whitley-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Whitley Park",
+                  "address": "601 N Wakefield St, Zebulon, NC",
+                  "lat": 35.82569396125069,
+                  "lon": -78.32121150306165,
+                  "url": null,
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter"
+                  ],
+                  "indoor": false,
+                  "area": "east-wake",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "east-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Preschool Play 2026 (Sensory Room)",
+              "start": "2026-12-07T09:00:00",
+              "end": "2026-12-07T17:00:00",
+              "venue": "Sensory Room",
+              "address": "1003 N Arendell Ave, Zebulon, NC 27597",
+              "url": "https://zebulon.recdesk.com/Community/calendar",
+              "cost": null,
+              "lat": 35.831214,
+              "lon": -78.3204336,
+              "ages": "Preschool Play 2026 (Sensory Room)",
+              "registration": null,
+              "indoor": null,
+              "area": "east-wake",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:durham-rec:19772:2026-12-07",
+              "arrive": "09:50",
+              "leave": "12:30",
+              "why": "Your child plays in the gym with a parachute and tunnels, then goes to Hillside Park. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Save a snack for the park."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:hillside-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Hillside Park",
+                    "address": "1301 S Roxboro St, Durham, NC",
+                    "lat": 35.98093222222222,
+                    "lon": -78.90178333333333,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "pool",
+                      "picnic-shelter",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-07T10:00:00",
+                "end": "2026-12-07T12:00:00",
+                "venue": "W.D. Hill Rec Ctr",
+                "address": "1308 Fayetteville St, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "cost": null,
+                "lat": 35.9797,
+                "lon": -78.8985,
+                "ages": "1 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake:24996",
+              "arrive": "13:30",
+              "leave": "15:30",
+              "why": "Your child watches model trains travel through little scenes at the library, then runs at Honeycutt Park.",
+              "tips": [
+                "Ask {them} to count the trains.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:honeycutt-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Honeycutt Park",
+                    "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                    "lat": 35.9023,
+                    "lon": -78.6259,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-07T13:30:00-05:00",
+                "end": "2026-12-07T16:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-10",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "13:00",
+              "leave": "15:00",
+              "why": "Your child wanders through a free garden, looking for leaves, seeds and interesting plants.",
+              "tips": [
+                "Make it a game: find something red.",
+                "Bring a snack for a rest."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child follows the self-guided StoryWalk loop and reads the story one page at a time.",
+              "tips": [
+                "Let {them} find the next page.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Sensory Room"
+            },
+            {
+              "start": "09:30",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Sensory Room"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T11:07:02.540Z",
+      "reason": "Silly Stories also takes babies and toddlers, so the no-nap day now starts with the model train exhibit at North Regional Library and a run at Honeycutt Park.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Monday",
+        "tempF": 69,
+        "precipProbability": 76,
+        "shortForecast": "Rain Showers",
+        "windMph": 15,
+        "windFrom": "SW",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 57,
+            "pop": 76,
+            "cloud": 86
+          },
+          {
+            "t": "06:00",
+            "tempF": 57,
+            "pop": 76,
+            "cloud": 86
+          },
+          {
+            "t": "07:00",
+            "tempF": 58,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "08:00",
+            "tempF": 59,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "09:00",
+            "tempF": 61,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "10:00",
+            "tempF": 63,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "11:00",
+            "tempF": 65,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "12:00",
+            "tempF": 66,
+            "pop": 61,
+            "cloud": 82
+          },
+          {
+            "t": "13:00",
+            "tempF": 67,
+            "pop": 30,
+            "cloud": 65
+          },
+          {
+            "t": "14:00",
+            "tempF": 68,
+            "pop": 30,
+            "cloud": 65
+          },
+          {
+            "t": "15:00",
+            "tempF": 68,
+            "pop": 30,
+            "cloud": 65
+          },
+          {
+            "t": "16:00",
+            "tempF": 68,
+            "pop": 30,
+            "cloud": 65
+          },
+          {
+            "t": "17:00",
+            "tempF": 66,
+            "pop": 30,
+            "cloud": 65
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Watch model trains roll, then run at the park",
+          "main": {
+            "ref": "event:wake:24997",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Your child watches model trains travel through little scenes at the North Regional Library exhibit, then runs off the excitement at Honeycutt Park.",
+            "tips": [
+              "Ask {them} to count the trains and spot the tiny details.",
+              "Come and go as {they} like{s}; a half hour is plenty.",
+              "Bring a snack for the park."
+            ],
+            "interests": [
+              "vehicles",
+              "science",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:honeycutt-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Honeycutt Park",
+                  "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                  "lat": 35.9023,
+                  "lon": -78.6259,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                  "amenities": [
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-07T09:30:00-05:00",
+              "end": "2026-12-07T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-11",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your child wanders through a free garden at {their} own pace, hunting for leaves, seeds and interesting plants.",
+              "tips": [
+                "Give {them} a small list to find, like something red or something prickly.",
+                "Bring a snack for a bench break."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a638ecf542aef12f49369f2:2026-12-07T09:00:00",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays at the drop-in Sensory Room, then heads to Whitley Park to run.",
+              "tips": [
+                "Let {them} lead the play.",
+                "Pack a snack for the park."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:whitley-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Whitley Park",
+                    "address": "601 N Wakefield St, Zebulon, NC",
+                    "lat": 35.82569396125069,
+                    "lon": -78.32121150306165,
+                    "url": null,
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Preschool Play 2026 (Sensory Room)",
+                "start": "2026-12-07T09:00:00",
+                "end": "2026-12-07T17:00:00",
+                "venue": "Sensory Room",
+                "address": "1003 N Arendell Ave, Zebulon, NC 27597",
+                "url": "https://zebulon.recdesk.com/Community/calendar",
+                "cost": null,
+                "lat": 35.831214,
+                "lon": -78.3204336,
+                "ages": "Preschool Play 2026 (Sensory Room)",
+                "registration": null,
+                "indoor": null,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "09:30",
+              "leave": "10:45",
+              "why": "Your child walks the self-guided StoryWalk and reads the story one page at a time along the loop.",
+              "tips": [
+                "Let your child be the one to find the next page.",
+                "Bring a snack for the end of the walk."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6aeb5beec70a39a04cf7b9ce:2026-12-07T15:00:00",
+              "arrive": "14:50",
+              "leave": "16:30",
+              "why": "After the nap, your child can bounce on trampolines, swim in the foam pit and try the arcade. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle and a snack for a break.",
+                "Let {them} pick what to try first."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nova Adventure Park - Indoor Family Fun!",
+                "start": "2026-12-07T15:00:00",
+                "end": "2026-12-07T20:00:00",
+                "venue": "Nova Adventure Park Durham",
+                "address": "3500 N Roxboro St, Durham, NC 27704",
+                "url": "https://www.novaparkdurham.com/",
+                "cost": null,
+                "lat": 36.037816,
+                "lon": -78.8927518,
+                "ages": null,
+                "registration": "https://www.novaparkdurham.com/",
+                "indoor": false,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Parachute and tunnel play in the gym",
+          "main": {
+            "ref": "event:durham-rec:19772:2026-12-07",
+            "arrive": "09:50",
+            "leave": "12:00",
+            "why": "Your child plays with a parachute and crawls through tunnels in the gym at Total Tot Time. A family needs to sign up.",
+            "tips": [
+              "Let {them} pick the tunnel or the parachute first.",
+              "Bring a water bottle and a snack for the ride home.",
+              "Give a five-minute warning before leaving so quiet time starts calm."
+            ],
+            "interests": [
+              "movement",
+              "music"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Total Tot Time",
+              "start": "2026-12-07T10:00:00",
+              "end": "2026-12-07T12:00:00",
+              "venue": "W.D. Hill Rec Ctr",
+              "address": "1308 Fayetteville St, Durham, NC",
+              "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+              "cost": null,
+              "lat": 35.9797,
+              "lon": -78.8985,
+              "ages": "1 - 6",
+              "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+              "indoor": true,
+              "area": "durham",
+              "source": "durham-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:24997",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through scenes at the library exhibit, then plays at Honeycutt Park.",
+              "tips": [
+                "Count the trains together.",
+                "Pack a snack for the park."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:honeycutt-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Honeycutt Park",
+                    "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                    "lat": 35.9023,
+                    "lon": -78.6259,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-07T09:30:00-05:00",
+                "end": "2026-12-07T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-11",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child explores NC State's free garden, looking for leaves, seeds and plants to notice along the way.",
+              "tips": [
+                "Make it a game: find something red, then something tiny.",
+                "Bring a snack for a rest on the way."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child follows the StoryWalk loop, reading the story page by page.",
+              "tips": [
+                "Let {them} lead the way to the next page.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6aeb5beec70a39a04cf7b9ce:2026-12-07T15:00:00",
+              "arrive": "14:50",
+              "leave": "16:30",
+              "why": "After quiet time, your child can bounce on trampolines, jump into the foam pit and try the arcade. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Let {them} pick what to try first."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nova Adventure Park - Indoor Family Fun!",
+                "start": "2026-12-07T15:00:00",
+                "end": "2026-12-07T20:00:00",
+                "venue": "Nova Adventure Park Durham",
+                "address": "3500 N Roxboro St, Durham, NC 27704",
+                "url": "https://www.novaparkdurham.com/",
+                "cost": null,
+                "lat": 36.037816,
+                "lon": -78.8927518,
+                "ages": null,
+                "registration": "https://www.novaparkdurham.com/",
+                "indoor": false,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to W.D. Hill Rec Ctr"
+            },
+            {
+              "start": "09:50",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "W.D. Hill Rec Ctr"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Watch model trains roll, then run at the park",
+          "main": {
+            "ref": "event:wake:24996",
+            "arrive": "13:30",
+            "leave": "15:30",
+            "why": "Your child watches model trains travel through little scenes at the North Regional Library exhibit, then runs off the excitement at Honeycutt Park.",
+            "tips": [
+              "Ask {them} to count the trains and spot the tiny details.",
+              "Come and go as {they} like{s}; half an hour is plenty.",
+              "Bring a snack for the park."
+            ],
+            "interests": [
+              "vehicles",
+              "science",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:honeycutt-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Honeycutt Park",
+                  "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                  "lat": 35.9023,
+                  "lon": -78.6259,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                  "amenities": [
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-07T13:30:00-05:00",
+              "end": "2026-12-07T16:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-10",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:durham-rec:19772:2026-12-07",
+              "arrive": "09:50",
+              "leave": "12:30",
+              "why": "Your child plays in the gym with a parachute and tunnels, then goes to Hillside Park. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Save a snack for the park."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:hillside-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Hillside Park",
+                    "address": "1301 S Roxboro St, Durham, NC",
+                    "lat": 35.98093222222222,
+                    "lon": -78.90178333333333,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Hillside-Park-32",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "pool",
+                      "picnic-shelter",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-07T10:00:00",
+                "end": "2026-12-07T12:00:00",
+                "venue": "W.D. Hill Rec Ctr",
+                "address": "1308 Fayetteville St, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "cost": null,
+                "lat": 35.9797,
+                "lon": -78.8985,
+                "ages": "1 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a638ecf542aef12f49369f2:2026-12-07T09:00:00",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your child plays at the drop-in Sensory Room at {their} own pace, then runs and explores at Whitley Park.",
+              "tips": [
+                "Come and go as {they} like{s}.",
+                "Bring a snack for between stops."
+              ],
+              "interests": [
+                "movement",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "place:whitley-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Whitley Park",
+                    "address": "601 N Wakefield St, Zebulon, NC",
+                    "lat": 35.82569396125069,
+                    "lon": -78.32121150306165,
+                    "url": null,
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Preschool Play 2026 (Sensory Room)",
+                "start": "2026-12-07T09:00:00",
+                "end": "2026-12-07T17:00:00",
+                "venue": "Sensory Room",
+                "address": "1003 N Arendell Ave, Zebulon, NC 27597",
+                "url": "https://zebulon.recdesk.com/Community/calendar",
+                "cost": null,
+                "lat": 35.831214,
+                "lon": -78.3204336,
+                "ages": "Preschool Play 2026 (Sensory Room)",
+                "registration": null,
+                "indoor": null,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "13:00",
+              "leave": "15:00",
+              "why": "Your child wanders through a free garden, looking for leaves, seeds and interesting plants.",
+              "tips": [
+                "Make it a game: find something red.",
+                "Bring a snack for a rest."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-07",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child follows the self-guided StoryWalk loop and reads the story one page at a time.",
+              "tips": [
+                "Let {them} find the next page.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-07T08:00:00",
+                "end": "2026-12-07T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "12:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:50",
+              "end": "13:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "13:10",
+              "end": "13:30",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "13:30",
+              "end": "15:30",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "15:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "retried": [
+        "[no-nap] main event:libcal:durham-county-library:15558960 Silly Stories with Ms. Olivia is for Baby, Elementary School, Kindergarten, Pre-School, Toddler"
+      ],
+      "changes": [
+        {
+          "plan": "quiet",
+          "message": "JC Raulston Arboretum is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "no-nap",
+          "message": "Preschool Play 2026 (Sensory Room) is outdoors and the forecast is now 76% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.476Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Monday",
+      "tempF": 74,
+      "precipProbability": 88,
+      "shortForecast": "Rain Showers",
+      "windMph": 17,
+      "windFrom": "SW",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 61,
+          "pop": 88,
+          "cloud": 92
+        },
+        {
+          "t": "06:00",
+          "tempF": 62,
+          "pop": 88,
+          "cloud": 92
+        },
+        {
+          "t": "07:00",
+          "tempF": 63,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "08:00",
+          "tempF": 65,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "09:00",
+          "tempF": 66,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "10:00",
+          "tempF": 68,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "11:00",
+          "tempF": 69,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "12:00",
+          "tempF": 70,
+          "pop": 69,
+          "cloud": 85
+        },
+        {
+          "t": "13:00",
+          "tempF": 71,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "14:00",
+          "tempF": 72,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "15:00",
+          "tempF": 73,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "16:00",
+          "tempF": 72,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "17:00",
+          "tempF": 70,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "18:00",
+          "tempF": 66,
+          "pop": 42,
+          "cloud": 61
+        },
+        {
+          "t": "19:00",
+          "tempF": 63,
+          "pop": 11,
+          "cloud": 35
+        },
+        {
+          "t": "20:00",
+          "tempF": 60,
+          "pop": 11,
+          "cloud": 35
+        },
+        {
+          "t": "21:00",
+          "tempF": 58,
+          "pop": 11,
+          "cloud": 35
+        },
+        {
+          "t": "22:00",
+          "tempF": 56,
+          "pop": 11,
+          "cloud": 35
+        },
+        {
+          "t": "23:00",
+          "tempF": 54,
+          "pop": 11,
+          "cloud": 35
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

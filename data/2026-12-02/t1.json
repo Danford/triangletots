@@ -1,0 +1,1260 @@
+{
+  "date": "2026-12-02",
+  "band": "t1",
+  "versions": [
+    {
+      "at": "2026-11-28T19:16:15.169Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Wednesday",
+        "tempF": 58,
+        "precipProbability": 0,
+        "shortForecast": "Sunny",
+        "windMph": 1,
+        "windFrom": "W",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 32,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "06:00",
+            "tempF": 32,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "07:00",
+            "tempF": 33,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "08:00",
+            "tempF": 37,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "09:00",
+            "tempF": 43,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "10:00",
+            "tempF": 48,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "11:00",
+            "tempF": 52,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "12:00",
+            "tempF": 54,
+            "pop": 0,
+            "cloud": 15
+          },
+          {
+            "t": "13:00",
+            "tempF": 56,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "14:00",
+            "tempF": 57,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "15:00",
+            "tempF": 58,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "16:00",
+            "tempF": 57,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "17:00",
+            "tempF": 55,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "18:00",
+            "tempF": 51,
+            "pop": 0,
+            "cloud": 7
+          },
+          {
+            "t": "19:00",
+            "tempF": 48,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "20:00",
+            "tempF": 46,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "21:00",
+            "tempF": 45,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "22:00",
+            "tempF": 44,
+            "pop": 0,
+            "cloud": 10
+          },
+          {
+            "t": "23:00",
+            "tempF": 43,
+            "pop": 0,
+            "cloud": 10
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "two-naps",
+          "napLabel": "Two naps",
+          "headline": "Play at the park, then a baby playdate at the library",
+          "main": {
+            "ref": "place:leesville-community-park",
+            "arrive": "11:00",
+            "leave": "12:30",
+            "why": "Your toddler warms up on the playground at Leesville Community Park, then joins the Baby Playdate at Leesville Community Library at 11:30 am to explore and play with other little ones.",
+            "tips": [
+              "Offer a snack at the park so {they} can play freely inside.",
+              "Let {them} run first, then walk over together before 11:30 am.",
+              "Leave when {they} start{s} to slow down so lunch goes smoothly."
+            ],
+            "interests": [
+              "movement",
+              "nature"
+            ],
+            "also": [
+              {
+                "ref": "event:wake:24943",
+                "source": {
+                  "kind": "event",
+                  "title": "Baby Playdate",
+                  "start": "2026-12-02T11:30:00-05:00",
+                  "end": "2026-12-02T12:30:00-05:00",
+                  "venue": "Leesville Community Library",
+                  "address": "5105 Country Trail, Raleigh, NC",
+                  "url": "https://www.wake.gov/events/baby-playdate-63",
+                  "cost": "Free",
+                  "lat": 35.8853834071854,
+                  "lon": -78.7152342620879,
+                  "ages": "Young Children",
+                  "registration": null,
+                  "indoor": true,
+                  "area": "north-raleigh",
+                  "source": "wake-county",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Leesville Community Park",
+              "address": "5105 Country Trail, Raleigh, NC 27613",
+              "lat": 35.88424,
+              "lon": -78.71549,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+              "amenities": [
+                "greenway",
+                "playground",
+                "garden"
+              ],
+              "indoor": false,
+              "area": "north-raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:museum-of-life-and-science",
+              "arrive": "11:00",
+              "leave": "12:00",
+              "why": "Explore Hideaway Woods, then hear a story with themed activities from a museum educator at 11:30 am. It is a drop-in and needs no sign-up.",
+              "tips": [
+                "Story time runs 15 to 30 minutes, so keep the visit short.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "event:weekly:mols-storytime:2026-12-02",
+                  "source": {
+                    "kind": "event",
+                    "title": "Storytime in Hideaway Woods",
+                    "start": "2026-12-02T11:30:00",
+                    "end": "2026-12-02T12:00:00",
+                    "venue": "Hideaway Woods, Museum of Life and Science",
+                    "address": "433 W Murray Ave, Durham, NC 27704",
+                    "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                    "cost": "Included with museum admission",
+                    "lat": 36.0294,
+                    "lon": -78.8993,
+                    "ages": null,
+                    "registration": false,
+                    "indoor": false,
+                    "area": "durham",
+                    "source": "weekly",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "museum",
+                "title": "Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "url": "https://www.lifeandscience.org/visit/",
+                "amenities": [
+                  "nature",
+                  "animals",
+                  "train",
+                  "playground",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "cost": "$24 adults, $19 ages 3–15, under 3 free",
+                "note": "Tickets: $24 adults, $19 ages 3–15, under 3 free. Hideaway Woods treehouses and creek, farmyard, train ride and Dinosaur Trail are outside."
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae0a467cad0416284ae20f3:2026-12-02T11:15:00",
+              "arrive": "11:05",
+              "leave": "12:45",
+              "why": "Knock Knock is a 30-minute show for very young children at Raleigh Little Theatre. Then your toddler can ride the carousel or the train at Pullen Park Amusements.",
+              "tips": [
+                "Sit where you can slip out if your child gets wiggly.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "music",
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:pullen-park-amusements",
+                  "source": {
+                    "kind": "park",
+                    "title": "Pullen Park Amusements",
+                    "address": "410 Park Ave, Raleigh, NC 27606",
+                    "lat": 35.7806,
+                    "lon": -78.66396,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                    "amenities": [
+                      "carousel",
+                      "boating",
+                      "train",
+                      "amusements",
+                      "courts",
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "mon": "10 a.m.–6 p.m.",
+                      "tue": "10 a.m.–6 p.m.",
+                      "wed": "10 a.m.–6 p.m.",
+                      "thu": "10 a.m.–6 p.m.",
+                      "fri": "10 a.m.–6 p.m.",
+                      "sat": "10 a.m.–6 p.m.",
+                      "sun": "10 a.m.–6 p.m."
+                    },
+                    "cost": "Free to get in; rides $2 a ticket"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-02T11:15:00",
+                "end": "2026-12-02T11:45:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240630880800",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:marla-dorrel-park",
+              "arrive": "11:15",
+              "leave": "12:45",
+              "why": "A playground and a greenway at Marla Dorrel Park give your toddler room to climb and wander at {their} own pace.",
+              "tips": [
+                "Bring a snack to enjoy at the picnic shelter.",
+                "Leave while {they} {is} still happy."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Marla Dorrel Park",
+                "address": "111 Thurston Drive, Cary, NC",
+                "lat": 35.74652368501479,
+                "lon": -78.76244117163957,
+                "url": "http://www.kidstogethercary.org/",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:30",
+              "end": "10:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "10:30",
+              "end": "10:40",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "10:40",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to Leesville Community Park"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Leesville Community Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "11:20",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Walk to Leesville Community Library"
+            },
+            {
+              "start": "11:30",
+              "end": "12:30",
+              "kind": "outing",
+              "title": "Baby Playdate"
+            },
+            {
+              "start": "12:30",
+              "end": "12:40",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "12:40",
+              "end": "13:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "14:30",
+              "end": "15:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:50",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Snuggle the cows and a donkey at the farm",
+          "main": {
+            "ref": "event:macaroni-kid:6b02ecae988c677d827d70d0:2026-12-02T09:00:00",
+            "arrive": "08:55",
+            "leave": "10:00",
+            "why": "Your toddler spends an hour up close with the cows and Abe the donkey at The Feathered Farm. It is a small group, with 7 guests at a time.",
+            "tips": [
+              "Let your child watch from a few steps back before moving closer.",
+              "Bring a snack for the car ride home.",
+              "Leave after the hour while {they} {is} still happy."
+            ],
+            "interests": [
+              "animals",
+              "nature"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Cow and Donkey Snuggles",
+              "start": "2026-12-02T09:00:00",
+              "end": null,
+              "venue": "The Feathered Farm",
+              "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+              "url": "https://www.facebook.com/events/1500262658635149",
+              "cost": null,
+              "lat": 35.8764053,
+              "lon": -78.3027077,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6a70fff58f76bc6c1599d316:2026-12-02T10:15:00",
+              "arrive": "10:10",
+              "leave": "11:15",
+              "why": "Your toddler listens to a story outside at Haven Farm, with a different subject each Wednesday. All ages are welcome.",
+              "tips": [
+                "Sit near the edge so {they} can wander if {they} need{s} to.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-02T10:15:00",
+                "end": "2026-12-02T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764452459577",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:marla-dorrel-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Play at Marla Dorrel Park, then join Winter Wonders at Hemlock Bluffs at 10:00 am, a slow nature stroll for ages 1 to 3. A family needs to sign up.",
+              "tips": [
+                "Let {them} touch leaves and bark along the way.",
+                "Offer a snack at the park first."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:cary-rec:ENVI0043-030",
+                  "source": {
+                    "kind": "event",
+                    "title": "Winter Wonders",
+                    "start": "2026-12-02T10:00:00",
+                    "end": "2026-12-02T11:00:00",
+                    "venue": "Hemlock Bluffs Nature Preserve",
+                    "address": "2616 Kildaire Farm Road, Cary, NC",
+                    "url": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                    "cost": "$8.00 resident / $10.00 non-resident",
+                    "lat": 35.72308620195308,
+                    "lon": -78.7831641933086,
+                    "ages": "1-3",
+                    "registration": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "source": "cary-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Marla Dorrel Park",
+                "address": "111 Thurston Drive, Cary, NC",
+                "lat": 35.74652368501479,
+                "lon": -78.76244117163957,
+                "url": "http://www.kidstogethercary.org/",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake:24987",
+              "arrive": "14:30",
+              "leave": "16:15",
+              "why": "Your toddler watches model trains travel through different scenes at North Regional Library, then runs off energy at Honeycutt Park.",
+              "tips": [
+                "Stay at the trains about 45 minutes, then head to the park.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:honeycutt-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Honeycutt Park",
+                    "address": "1032 Clear Creek Farm Road, Raleigh, NC 27615",
+                    "lat": 35.9023,
+                    "lon": -78.6259,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/honeycutt-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-02T13:30:00-05:00",
+                "end": "2026-12-02T16:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-1",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:durham-rec:19772:2026-12-02",
+              "arrive": "09:50",
+              "leave": "11:15",
+              "why": "Total Tot Time at W.D. Hill Rec Ctr is gym play with a parachute and tunnels to crawl through. A family needs to sign up.",
+              "tips": [
+                "Dress your child in clothes that are easy to crawl in.",
+                "Let {them} pick what to try first."
+              ],
+              "interests": [
+                "movement",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Total Tot Time",
+                "start": "2026-12-02T10:00:00",
+                "end": "2026-12-02T12:00:00",
+                "venue": "W.D. Hill Rec Ctr",
+                "address": "1308 Fayetteville St, Durham, NC",
+                "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "cost": null,
+                "lat": 35.9797,
+                "lon": -78.8985,
+                "ages": "1 - 6",
+                "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19772?locale=en-US",
+                "indoor": true,
+                "area": "durham",
+                "source": "durham-rec",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:15",
+              "end": "08:35",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:35",
+              "end": "08:55",
+              "kind": "travel",
+              "title": "Drive to The Feathered Farm"
+            },
+            {
+              "start": "08:55",
+              "end": "10:00",
+              "kind": "outing",
+              "title": "The Feathered Farm"
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "10:20",
+              "end": "11:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:15",
+              "end": "11:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:45",
+              "end": "12:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "17:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "17:30",
+              "end": "18:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:15",
+              "end": "19:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Take a nature stroll, then play at the park",
+          "main": {
+            "ref": "event:cary-rec:ENVI0043-030",
+            "arrive": "09:55",
+            "leave": "11:50",
+            "why": "Winter Wonders at Hemlock Bluffs is a slow nature stroll for ages 1 to 3, with shapes, colors and textures to find. A family needs to sign up. Then your toddler plays at Marla Dorrel Park.",
+            "tips": [
+              "Let {them} touch and look at whatever catches {their} eye.",
+              "Keep a snack for the park afterward.",
+              "Head home while {they} {is} still happy."
+            ],
+            "interests": [
+              "nature",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:marla-dorrel-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Marla Dorrel Park",
+                  "address": "111 Thurston Drive, Cary, NC",
+                  "lat": 35.74652368501479,
+                  "lon": -78.76244117163957,
+                  "url": "http://www.kidstogethercary.org/",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Winter Wonders",
+              "start": "2026-12-02T10:00:00",
+              "end": "2026-12-02T11:00:00",
+              "venue": "Hemlock Bluffs Nature Preserve",
+              "address": "2616 Kildaire Farm Road, Cary, NC",
+              "url": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+              "cost": "$8.00 resident / $10.00 non-resident",
+              "lat": 35.72308620195308,
+              "lon": -78.7831641933086,
+              "ages": "1-3",
+              "registration": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+              "indoor": false,
+              "area": "cary-apex",
+              "source": "cary-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6a70fff58f76bc6c1599d316:2026-12-02T10:15:00",
+              "arrive": "10:10",
+              "leave": "11:15",
+              "why": "Your toddler listens to a story outside at Haven Farm, with a different subject each Wednesday. All ages are welcome.",
+              "tips": [
+                "Sit near the edge so {they} can wander if {they} need{s} to.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-02T10:15:00",
+                "end": "2026-12-02T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764452459577",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6b02ecae988c677d827d70d0:2026-12-02T09:00:00",
+              "arrive": "08:55",
+              "leave": "10:00",
+              "why": "Your toddler spends an hour up close with the cows and Abe the donkey at The Feathered Farm. It is a small group, with 7 guests at a time.",
+              "tips": [
+                "Let your child watch from a few steps back first.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "animals",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Cow and Donkey Snuggles",
+                "start": "2026-12-02T09:00:00",
+                "end": null,
+                "venue": "The Feathered Farm",
+                "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+                "url": "https://www.facebook.com/events/1500262658635149",
+                "cost": null,
+                "lat": 35.8764053,
+                "lon": -78.3027077,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "north-raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae0a466f0a69d067e61e04f:2026-12-02T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Knock Knock is a 30-minute show for very young children at Raleigh Little Theatre. Then your toddler can ride the carousel or the train at Pullen Park Amusements.",
+              "tips": [
+                "Sit where you can slip out if your child gets wiggly.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "music",
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:pullen-park-amusements",
+                  "source": {
+                    "kind": "park",
+                    "title": "Pullen Park Amusements",
+                    "address": "410 Park Ave, Raleigh, NC 27606",
+                    "lat": 35.7806,
+                    "lon": -78.66396,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                    "amenities": [
+                      "carousel",
+                      "boating",
+                      "train",
+                      "amusements",
+                      "courts",
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "mon": "10 a.m.–6 p.m.",
+                      "tue": "10 a.m.–6 p.m.",
+                      "wed": "10 a.m.–6 p.m.",
+                      "thu": "10 a.m.–6 p.m.",
+                      "fri": "10 a.m.–6 p.m.",
+                      "sat": "10 a.m.–6 p.m.",
+                      "sun": "10 a.m.–6 p.m."
+                    },
+                    "cost": "Free to get in; rides $2 a ticket"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-02T10:00:00",
+                "end": "2026-12-02T10:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240640880799",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:museum-of-life-and-science",
+              "arrive": "11:00",
+              "leave": "12:00",
+              "why": "Explore Hideaway Woods, then hear a story with themed activities from a museum educator at 11:30 am. It is a drop-in and needs no sign-up.",
+              "tips": [
+                "Story time runs 15 to 30 minutes, so keep the visit short.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "event:weekly:mols-storytime:2026-12-02",
+                  "source": {
+                    "kind": "event",
+                    "title": "Storytime in Hideaway Woods",
+                    "start": "2026-12-02T11:30:00",
+                    "end": "2026-12-02T12:00:00",
+                    "venue": "Hideaway Woods, Museum of Life and Science",
+                    "address": "433 W Murray Ave, Durham, NC 27704",
+                    "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                    "cost": "Included with museum admission",
+                    "lat": 36.0294,
+                    "lon": -78.8993,
+                    "ages": null,
+                    "registration": false,
+                    "indoor": false,
+                    "area": "durham",
+                    "source": "weekly",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "museum",
+                "title": "Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "url": "https://www.lifeandscience.org/visit/",
+                "amenities": [
+                  "nature",
+                  "animals",
+                  "train",
+                  "playground",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "cost": "$24 adults, $19 ages 3–15, under 3 free",
+                "note": "Tickets: $24 adults, $19 ages 3–15, under 3 free. Hideaway Woods treehouses and creek, farmyard, train ride and Dinosaur Trail are outside."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:15",
+              "end": "09:35",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:35",
+              "end": "09:55",
+              "kind": "travel",
+              "title": "Drive to Hemlock Bluffs Nature Preserve"
+            },
+            {
+              "start": "09:55",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Winter Wonders"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Marla Dorrel Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "Marla Dorrel Park"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.351Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Wednesday",
+      "tempF": 60,
+      "precipProbability": 0,
+      "shortForecast": "Sunny",
+      "windMph": 1,
+      "windFrom": "NW",
+      "hours": [
+        {
+          "t": "06:00",
+          "tempF": 34,
+          "pop": 0,
+          "cloud": 8
+        },
+        {
+          "t": "07:00",
+          "tempF": 34,
+          "pop": 0,
+          "cloud": 11
+        },
+        {
+          "t": "08:00",
+          "tempF": 36,
+          "pop": 0,
+          "cloud": 7
+        },
+        {
+          "t": "09:00",
+          "tempF": 41,
+          "pop": 0,
+          "cloud": 5
+        },
+        {
+          "t": "10:00",
+          "tempF": 48,
+          "pop": 0,
+          "cloud": 4
+        },
+        {
+          "t": "11:00",
+          "tempF": 52,
+          "pop": 0,
+          "cloud": 2
+        },
+        {
+          "t": "12:00",
+          "tempF": 56,
+          "pop": 0,
+          "cloud": 1
+        },
+        {
+          "t": "13:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 2
+        },
+        {
+          "t": "14:00",
+          "tempF": 59,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "15:00",
+          "tempF": 59,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "16:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 3
+        },
+        {
+          "t": "17:00",
+          "tempF": 54,
+          "pop": 0,
+          "cloud": 4
+        },
+        {
+          "t": "18:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 6
+        },
+        {
+          "t": "19:00",
+          "tempF": 48,
+          "pop": 0,
+          "cloud": 7
+        },
+        {
+          "t": "20:00",
+          "tempF": 46,
+          "pop": 0,
+          "cloud": 9
+        },
+        {
+          "t": "21:00",
+          "tempF": 43,
+          "pop": 0,
+          "cloud": 10
+        },
+        {
+          "t": "22:00",
+          "tempF": 43,
+          "pop": 0,
+          "cloud": 12
+        },
+        {
+          "t": "23:00",
+          "tempF": 42,
+          "pop": 0,
+          "cloud": 25
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

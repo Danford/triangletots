@@ -1,0 +1,896 @@
+{
+  "date": "2026-12-12",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-11-29T11:06:07.836Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Make a raccoon mask, then walk a story",
+          "main": {
+            "ref": "event:wake-parks:8492",
+            "arrive": "09:50",
+            "leave": "11:30",
+            "why": "Your child makes a raccoon mask and hears a raccoon story at the Raccoon Roundup, which needs a family sign-up. Then follow the self-guided StoryWalk at the same park.",
+            "tips": [
+              "Sign up ahead of time and look for the Canopy Room when you arrive.",
+              "Bring a snack for after the craft, before the StoryWalk.",
+              "Let {them} lead the StoryWalk and stop at each page so it ends on a calm note."
+            ],
+            "interests": [
+              "animals",
+              "art",
+              "stories"
+            ],
+            "also": [
+              {
+                "ref": "event:wake-parks:8358:2026-12-12",
+                "source": {
+                  "kind": "event",
+                  "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                  "start": "2026-12-12T08:00:00",
+                  "end": "2026-12-12T17:30:00",
+                  "venue": "Beech Bluff County Park",
+                  "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                  "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                  "cost": "Free",
+                  "lat": 35.58537279715877,
+                  "lon": -78.6793341971644,
+                  "ages": null,
+                  "registration": false,
+                  "indoor": false,
+                  "area": "south-wake",
+                  "source": "wake-parks",
+                  "dropIn": true
+                }
+              }
+            ],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Beech Bluff Explorers: Raccoon Roundup",
+              "start": "2026-12-12T10:00:00",
+              "end": "2026-12-12T11:00:00",
+              "venue": "Beech Bluff County Park",
+              "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+              "cost": "Free",
+              "lat": 35.58537279715877,
+              "lon": -78.6793341971644,
+              "ages": "At least 3 but less than 6",
+              "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+              "indoor": false,
+              "area": "south-wake",
+              "source": "wake-parks",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:50",
+              "why": "Santa's Workshop is a drop-in, so {they} can visit for as long as {they} like{s}. Then {they} run off energy at Rose Street Park.",
+              "tips": [
+                "Tell {them} the plan: Santa first, then the playground.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:rose-street-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rose Street Park",
+                    "address": "110 Rose Street, Cary, NC",
+                    "lat": 35.773203528525656,
+                    "lon": -78.78420690015864,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/rose-street-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa’s Workshop",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T13:30:00",
+                "venue": "DCP Academy Pavilion and Plaza",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+                "cost": "This event is free and open to the public",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "After the nap, {they} can ride the carousel and the train and play on the playground.",
+              "tips": [
+                "Let {them} pick the first ride and plan the second one together.",
+                "Bring a snack and a water bottle."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:sarah-p-duke-gardens",
+              "arrive": "08:30",
+              "leave": "10:30",
+              "why": "Wander the garden paths and look for treasures in the Charlotte Brody Discovery Garden.",
+              "tips": [
+                "Arrive early, since parking is paid and often fills before 10 am.",
+                "Give {them} a small job, like finding five different leaves."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "Sarah P. Duke Gardens",
+                "address": "420 Anderson St, Durham, NC 27708",
+                "lat": 36.0024,
+                "lon": -78.9328,
+                "url": "https://gardens.duke.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": {
+                  "sun": "8 a.m. to sunset",
+                  "mon": "8 a.m. to sunset",
+                  "tue": "8 a.m. to sunset",
+                  "wed": "8 a.m. to sunset",
+                  "thu": "8 a.m. to sunset",
+                  "fri": "8 a.m. to sunset",
+                  "sat": "8 a.m. to sunset"
+                },
+                "cost": "Free",
+                "note": "Free; paid parking that often fills before 10 a.m. on nice days. Five miles of paths, and the Charlotte Brody Discovery Garden."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Beech Bluff County Park"
+            },
+            {
+              "start": "09:50",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Beech Bluff Explorers: Raccoon Roundup"
+            },
+            {
+              "start": "11:00",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Ride the carousel and the train at Pullen Park",
+          "main": {
+            "ref": "place:pullen-park-amusements",
+            "arrive": "10:00",
+            "leave": "12:00",
+            "why": "Your child can ride the carousel and the train, try the boating and play on the playground. It is a full morning before quiet time.",
+            "tips": [
+              "Let {them} choose which ride comes first.",
+              "Bring a snack and eat it before the last ride.",
+              "Say goodbye with one more look at the carousel, then head home for quiet time."
+            ],
+            "interests": [
+              "vehicles",
+              "movement",
+              "water"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Pullen Park Amusements",
+              "address": "410 Park Ave, Raleigh, NC 27606",
+              "lat": 35.7806,
+              "lon": -78.66396,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+              "amenities": [
+                "carousel",
+                "boating",
+                "train",
+                "amusements",
+                "courts",
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": {
+                "mon": "10 a.m.–6 p.m.",
+                "tue": "10 a.m.–6 p.m.",
+                "wed": "10 a.m.–6 p.m.",
+                "thu": "10 a.m.–6 p.m.",
+                "fri": "10 a.m.–6 p.m.",
+                "sat": "10 a.m.–6 p.m.",
+                "sun": "10 a.m.–6 p.m."
+              },
+              "cost": "Free to get in; rides $2 a ticket"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:8492",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "{They} make{s} a raccoon mask and hear{s} a raccoon story at the Raccoon Roundup, which needs a family sign-up. Then follow the self-guided StoryWalk at the same park.",
+              "tips": [
+                "Sign up ahead of time and look for the Canopy Room.",
+                "Bring a snack for after the craft."
+              ],
+              "interests": [
+                "animals",
+                "art",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:8358:2026-12-12",
+                  "source": {
+                    "kind": "event",
+                    "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                    "start": "2026-12-12T08:00:00",
+                    "end": "2026-12-12T17:30:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": null,
+                    "registration": false,
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff Explorers: Raccoon Roundup",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T11:00:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": "At least 3 but less than 6",
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:50",
+              "why": "Santa's Workshop is a drop-in, so {they} can visit for as long as {they} like{s}. Then {they} play at Rose Street Park.",
+              "tips": [
+                "Tell {them} the plan: Santa first, then the playground.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:rose-street-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rose Street Park",
+                    "address": "110 Rose Street, Cary, NC",
+                    "lat": 35.773203528525656,
+                    "lon": -78.78420690015864,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/rose-street-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa’s Workshop",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T13:30:00",
+                "venue": "DCP Academy Pavilion and Plaza",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+                "cost": "This event is free and open to the public",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Walk the display gardens, then take the nature trails into the forest behind them.",
+              "tips": [
+                "Bring a small bag for leaves and pinecones.",
+                "Pack a snack for a rest on the trail."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Pullen Park Amusements"
+            },
+            {
+              "start": "10:00",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Pullen Park Amusements"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Meet Santa and a farm friend named Milkshake",
+          "main": {
+            "ref": "event:macaroni-kid:6aa7810c5fd514fb1b921996:2026-12-12T12:00:00",
+            "arrive": "12:20",
+            "leave": "14:20",
+            "why": "The Feathered Farm is a drop-in, with photos with Santa and with Milkshake, the farm friend, from 12:30 to 2:00 pm. Your child can spend the afternoon on the farm.",
+            "tips": [
+              "Eat lunch before you go and arrive in time for Milkshake's photo.",
+              "Let your child tell Santa a wish and say hello to the farm friends.",
+              "Plan a calm leave with a promise to look at the photos at home."
+            ],
+            "interests": [
+              "animals",
+              "stories"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Photos with Santa and Milkshake",
+              "start": "2026-12-12T12:00:00",
+              "end": "2026-12-12T15:00:00",
+              "venue": "The Feathered Farm",
+              "address": "3620 Rosinburg Rd, Zebulon, NC 27597",
+              "url": "https://www.facebook.com/events/925222840661875",
+              "cost": "Want to get creative? Check out our ornament painting station! Each guest receives a free ornament to personalize and take home",
+              "lat": 35.8764053,
+              "lon": -78.3027077,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:8492",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "{They} make{s} a raccoon mask and hear{s} a raccoon story at the Raccoon Roundup, which needs a family sign-up. Then follow the self-guided StoryWalk.",
+              "tips": [
+                "Sign up ahead of time and look for the Canopy Room.",
+                "Bring a snack for after the craft."
+              ],
+              "interests": [
+                "animals",
+                "art",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:8358:2026-12-12",
+                  "source": {
+                    "kind": "event",
+                    "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                    "start": "2026-12-12T08:00:00",
+                    "end": "2026-12-12T17:30:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": null,
+                    "registration": false,
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff Explorers: Raccoon Roundup",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T11:00:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": "At least 3 but less than 6",
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-explorers-raccoon-roundup/8492?locale=en-US",
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3723b5f3fe4875052b:2026-12-12T10:00:00",
+              "arrive": "10:00",
+              "leave": "11:50",
+              "why": "Santa's Workshop is a drop-in, so {they} can visit for as long as {they} like{s}. Then {they} run off energy at Rose Street Park.",
+              "tips": [
+                "Tell {them} the plan: Santa first, then the playground.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:rose-street-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rose Street Park",
+                    "address": "110 Rose Street, Cary, NC",
+                    "lat": 35.773203528525656,
+                    "lon": -78.78420690015864,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/rose-street-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa’s Workshop",
+                "start": "2026-12-12T10:00:00",
+                "end": "2026-12-12T13:30:00",
+                "venue": "DCP Academy Pavilion and Plaza",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_santas-workshop-2",
+                "cost": "This event is free and open to the public",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "{They} can ride the carousel and the train, then play on the playground.",
+              "tips": [
+                "Let {them} pick the first ride.",
+                "Bring a snack and a water bottle."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Walk the display gardens, then take the nature trails into the forest behind them.",
+              "tips": [
+                "Bring a small bag for leaves and pinecones.",
+                "Pack a snack for a rest on the trail."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:40",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive to The Feathered Farm"
+            },
+            {
+              "start": "12:20",
+              "end": "14:20",
+              "kind": "outing",
+              "title": "The Feathered Farm",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "14:20",
+              "end": "14:40",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "14:40",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.560Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

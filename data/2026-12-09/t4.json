@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-09",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-11-28T19:26:04.570Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Sing, dance and shake instruments, then run at the park",
+          "main": {
+            "ref": "event:wake:25116",
+            "arrive": "10:05",
+            "leave": "11:40",
+            "why": "Your child sings, dances and plays instruments at Sproutsongs Music Together at East Regional Library, then runs at Knightdale Station Park.",
+            "tips": [
+              "Join in the silly parts so {they} feel{s} safe to be loud.",
+              "Bring a snack for the park.",
+              "Give a five-minute warning before leaving the slide or swings."
+            ],
+            "interests": [
+              "music",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:knightdale-station-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Knightdale Station Park",
+                  "address": "810 North First Avenue, Knightdale, NC",
+                  "lat": 35.795776739559024,
+                  "lon": -78.47584503817626,
+                  "url": "https://www.knightdalenc.gov/knightdalestationpark",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "east-wake",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "east-wake",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Sproutsongs Music Together!",
+              "start": "2026-12-09T10:15:00-05:00",
+              "end": "2026-12-09T11:00:00-05:00",
+              "venue": "East Regional Library",
+              "address": "946 Steeple Square Court, Knightdale, NC",
+              "url": "https://www.wake.gov/events/sproutsongs-music-together-2",
+              "cost": "Free",
+              "lat": 35.8028243321954,
+              "lon": -78.487155767495,
+              "ages": "Young Children",
+              "registration": null,
+              "indoor": true,
+              "area": "east-wake",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:elmira-avenue-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child plays at Elmira Avenue Park first, then crawls through tunnels and plays with a parachute at Total Tot Time at the I.R. Holmes gym. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Let {them} pick the first thing to try in the gym."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:20088:2026-12-09",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-09T10:00:00",
+                    "end": "2026-12-09T12:00:00",
+                    "venue": "I.R. Holmes, Sr. Rec Ctr",
+                    "address": "2000 S Alston Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                    "cost": null,
+                    "lat": 35.9619,
+                    "lon": -78.8908,
+                    "ages": "1 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Elmira Avenue Park",
+                "address": "540 Elmira Ave, Durham, NC",
+                "lat": 35.963235,
+                "lon": -78.90350166666666,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Elmira-Avenue-Park-23",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:levelle-moton-park",
+              "arrive": "09:40",
+              "leave": "11:00",
+              "why": "Your child plays at Levelle Moton Park, then settles in for Cities of the Future 3D, a short film for ages 4 and up at Marbles.",
+              "tips": [
+                "Let {them} run first so sitting still is easier.",
+                "Ask {them} what {they} would build in a city."
+              ],
+              "interests": [
+                "science",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:marbles:49040",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cities of the Future 3D",
+                    "start": "2026-12-09T10:15:00",
+                    "end": "2026-12-09T11:00:00",
+                    "venue": "Marbles Kids Museum",
+                    "address": "201 E Hargett St, Raleigh, NC 27601",
+                    "url": "https://marbleskidsmuseum.org/event/49150/",
+                    "cost": "IMAX documentary: $8 adults, $6 ages 1–11",
+                    "lat": 35.7789,
+                    "lon": -78.6361,
+                    "ages": "IMAX film, 4 and up",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "raleigh",
+                    "source": "museum",
+                    "dropIn": false,
+                    "film": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "LeVelle Moton Park",
+                "address": "920 E. Lane Street, Raleigh, NC 27601",
+                "lat": 35.78316,
+                "lon": -78.62606,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/levelle-moton-park",
+                "amenities": [
+                  "picnic-shelter",
+                  "courts",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a70fff69fe2c003f8c6e424:2026-12-09T10:15:00",
+              "arrive": "10:10",
+              "leave": "11:15",
+              "why": "Your child listens to a story at the Haven Shoppe on the farm. The story changes every week.",
+              "tips": [
+                "Bring a little spending money only if you want a treat after.",
+                "Let {them} pick a seat near the reader."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-09T10:15:00",
+                "end": "2026-12-09T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764455792910",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:25",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:25",
+              "end": "09:45",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:45",
+              "end": "10:05",
+              "kind": "travel",
+              "title": "Drive to East Regional Library"
+            },
+            {
+              "start": "10:05",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Sproutsongs Music Together!"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Knightdale Station Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:40",
+              "kind": "outing",
+              "title": "Knightdale Station Park"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Draw what you find on a nature journaling walk",
+          "main": {
+            "ref": "event:wake-parks:9476",
+            "arrive": "14:00",
+            "leave": "15:00",
+            "why": "After quiet time, your child looks closely at the park and sketches what {they} find{s} in a nature journal. A family needs to sign up.",
+            "tips": [
+              "Bring a snack for before the program starts.",
+              "Let your child draw what catches {their} eye.",
+              "Keep the drawing as a keepsake."
+            ],
+            "interests": [
+              "nature",
+              "art"
+            ],
+            "also": [],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Nature Journaling for Kids",
+              "start": "2026-12-09T14:00:00",
+              "end": "2026-12-09T15:00:00",
+              "venue": "Crowder County Park",
+              "address": "4709 Ten Ten Road",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/nature-journaling-for-kids/9476?locale=en-US",
+              "cost": "Free",
+              "lat": 35.69174392711247,
+              "lon": -78.76585678897689,
+              "ages": null,
+              "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/nature-journaling-for-kids/9476?locale=en-US",
+              "indoor": false,
+              "area": "cary-apex",
+              "source": "wake-parks",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:25116",
+              "arrive": "10:05",
+              "leave": "11:40",
+              "why": "Your child sings, dances and plays instruments at Sproutsongs, then runs at Knightdale Station Park.",
+              "tips": [
+                "Join in the silly parts.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:knightdale-station-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Knightdale Station Park",
+                    "address": "810 North First Avenue, Knightdale, NC",
+                    "lat": 35.795776739559024,
+                    "lon": -78.47584503817626,
+                    "url": "https://www.knightdalenc.gov/knightdalestationpark",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "east-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Sproutsongs Music Together!",
+                "start": "2026-12-09T10:15:00-05:00",
+                "end": "2026-12-09T11:00:00-05:00",
+                "venue": "East Regional Library",
+                "address": "946 Steeple Square Court, Knightdale, NC",
+                "url": "https://www.wake.gov/events/sproutsongs-music-together-2",
+                "cost": "Free",
+                "lat": 35.8028243321954,
+                "lon": -78.487155767495,
+                "ages": "Young Children",
+                "registration": null,
+                "indoor": true,
+                "area": "east-wake",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:museum:ncma:6575",
+              "arrive": "10:20",
+              "leave": "12:00",
+              "why": "Your child joins Artful Story Time at the NC Museum of Art, then plays in the museum park.",
+              "tips": [
+                "Ask {them} to find a favorite shape in the art.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "art",
+                "stories",
+                "nature"
+              ],
+              "also": [
+                {
+                  "ref": "place:ncma-museum-park",
+                  "source": {
+                    "kind": "garden",
+                    "title": "NC Museum of Art Museum Park",
+                    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                    "lat": 35.8105,
+                    "lon": -78.7022,
+                    "url": "https://ncartmuseum.org/museum-park/",
+                    "amenities": [
+                      "garden",
+                      "nature",
+                      "greenway",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "sun": "dawn to dusk",
+                      "mon": "dawn to dusk",
+                      "tue": "dawn to dusk",
+                      "wed": "dawn to dusk",
+                      "thu": "dawn to dusk",
+                      "fri": "dawn to dusk",
+                      "sat": "dawn to dusk"
+                    },
+                    "cost": "Free",
+                    "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Artful Story Time: Happy Hanukkah!",
+                "start": "2026-12-09T10:30:00",
+                "end": "2026-12-09T11:00:00",
+                "venue": "NC Museum of Art",
+                "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                "url": "https://ncartmuseum.org/event/artful-story-time-happy-hanukkah/",
+                "cost": "Museum and park admission is free",
+                "lat": 35.8105,
+                "lon": -78.7022,
+                "ages": "Families",
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "museum",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a70fff69fe2c003f8c6e424:2026-12-09T10:15:00",
+              "arrive": "10:10",
+              "leave": "11:15",
+              "why": "Your child listens to a story at the Haven Shoppe on the farm. The story changes every week.",
+              "tips": [
+                "Let {them} pick a seat near the reader.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Storytime in the Haven Shoppe",
+                "start": "2026-12-09T10:15:00",
+                "end": "2026-12-09T11:15:00",
+                "venue": "Haven Farm",
+                "address": "8521 Buffaloe Rd, Knightdale, NC 27545",
+                "url": "https://www.facebook.com/events/1718764375792918/1718764455792910",
+                "cost": "Kids Storytime in the Haven Shoppe Join us every Wednesday morning at the Haven Shoppe for our free Kids Storytime! Kiddos of all ages are welcome and our story subjects change up every week",
+                "lat": 35.8364583,
+                "lon": -78.4743383,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "east-wake",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:40",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:40",
+              "end": "14:00",
+              "kind": "travel",
+              "title": "Drive to Crowder County Park"
+            },
+            {
+              "start": "14:00",
+              "end": "15:00",
+              "kind": "outing",
+              "title": "Crowder County Park"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "15:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Story time at the art museum, then play outside",
+          "main": {
+            "ref": "event:museum:ncma:6575",
+            "arrive": "10:20",
+            "leave": "12:00",
+            "why": "Your child joins Artful Story Time at the NC Museum of Art, then plays and explores in the museum park.",
+            "tips": [
+              "Ask {them} to spot a favorite color in the art.",
+              "Bring a snack for the park.",
+              "Let {them} pick where to wander first."
+            ],
+            "interests": [
+              "art",
+              "stories",
+              "nature"
+            ],
+            "also": [
+              {
+                "ref": "place:ncma-museum-park",
+                "source": {
+                  "kind": "garden",
+                  "title": "NC Museum of Art Museum Park",
+                  "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                  "lat": 35.8105,
+                  "lon": -78.7022,
+                  "url": "https://ncartmuseum.org/museum-park/",
+                  "amenities": [
+                    "garden",
+                    "nature",
+                    "greenway",
+                    "restroom"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": {
+                    "sun": "dawn to dusk",
+                    "mon": "dawn to dusk",
+                    "tue": "dawn to dusk",
+                    "wed": "dawn to dusk",
+                    "thu": "dawn to dusk",
+                    "fri": "dawn to dusk",
+                    "sat": "dawn to dusk"
+                  },
+                  "cost": "Free",
+                  "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Artful Story Time: Happy Hanukkah!",
+              "start": "2026-12-09T10:30:00",
+              "end": "2026-12-09T11:00:00",
+              "venue": "NC Museum of Art",
+              "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+              "url": "https://ncartmuseum.org/event/artful-story-time-happy-hanukkah/",
+              "cost": "Museum and park admission is free",
+              "lat": 35.8105,
+              "lon": -78.7022,
+              "ages": "Families",
+              "registration": null,
+              "indoor": true,
+              "area": "raleigh",
+              "source": "museum",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9476",
+              "arrive": "14:00",
+              "leave": "15:00",
+              "why": "Your child looks closely at the park and sketches what {they} find{s} in a nature journal. A family needs to sign up.",
+              "tips": [
+                "Bring a snack.",
+                "Let {them} draw what catches {their} eye."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Journaling for Kids",
+                "start": "2026-12-09T14:00:00",
+                "end": "2026-12-09T15:00:00",
+                "venue": "Crowder County Park",
+                "address": "4709 Ten Ten Road",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/nature-journaling-for-kids/9476?locale=en-US",
+                "cost": "Free",
+                "lat": 35.69174392711247,
+                "lon": -78.76585678897689,
+                "ages": null,
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/nature-journaling-for-kids/9476?locale=en-US",
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:elmira-avenue-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child plays at Elmira Avenue Park first, then crawls through tunnels and plays with a parachute at Total Tot Time at the I.R. Holmes gym. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Let {them} pick the first thing to try."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:20088:2026-12-09",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-09T10:00:00",
+                    "end": "2026-12-09T12:00:00",
+                    "venue": "I.R. Holmes, Sr. Rec Ctr",
+                    "address": "2000 S Alston Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                    "cost": null,
+                    "lat": 35.9619,
+                    "lon": -78.8908,
+                    "ages": "1 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/20088?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Elmira Avenue Park",
+                "address": "540 Elmira Ave, Durham, NC",
+                "lat": 35.963235,
+                "lon": -78.90350166666666,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Elmira-Avenue-Park-23",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake:25116",
+              "arrive": "10:05",
+              "leave": "11:40",
+              "why": "Your child sings, dances and plays instruments at Sproutsongs, then runs at Knightdale Station Park.",
+              "tips": [
+                "Join in the silly parts.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:knightdale-station-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Knightdale Station Park",
+                    "address": "810 North First Avenue, Knightdale, NC",
+                    "lat": 35.795776739559024,
+                    "lon": -78.47584503817626,
+                    "url": "https://www.knightdalenc.gov/knightdalestationpark",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "east-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "east-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Sproutsongs Music Together!",
+                "start": "2026-12-09T10:15:00-05:00",
+                "end": "2026-12-09T11:00:00-05:00",
+                "venue": "East Regional Library",
+                "address": "946 Steeple Square Court, Knightdale, NC",
+                "url": "https://www.wake.gov/events/sproutsongs-music-together-2",
+                "cost": "Free",
+                "lat": 35.8028243321954,
+                "lon": -78.487155767495,
+                "ages": "Young Children",
+                "registration": null,
+                "indoor": true,
+                "area": "east-wake",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:40",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "travel",
+              "title": "Drive to NC Museum of Art"
+            },
+            {
+              "start": "10:20",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Artful Story Time: Happy Hanukkah!"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Walk to NC Museum of Art Museum Park"
+            },
+            {
+              "start": "11:10",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "NC Museum of Art Museum Park"
+            },
+            {
+              "start": "12:00",
+              "end": "12:10",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "12:10",
+              "end": "12:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:30",
+              "end": "13:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "13:00",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.512Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

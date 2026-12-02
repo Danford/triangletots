@@ -1,0 +1,963 @@
+{
+  "date": "2026-12-08",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-11-28T19:25:16.436Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Run at the park, then crawl and tumble in the gym",
+          "main": {
+            "ref": "place:northgate-park",
+            "arrive": "09:30",
+            "leave": "11:45",
+            "why": "Your child runs at Northgate Park first, then plays in the gym with a parachute and tunnels at Total Tot Time. A family needs to sign up.",
+            "tips": [
+              "Bring a water bottle and a small snack for after the park.",
+              "Let {them} pick the first thing to try in the gym.",
+              "Give a five-minute warning before the last turn on the parachute."
+            ],
+            "interests": [
+              "movement",
+              "nature"
+            ],
+            "also": [
+              {
+                "ref": "event:durham-rec:19599:2026-12-08",
+                "source": {
+                  "kind": "event",
+                  "title": "Total Tot Time",
+                  "start": "2026-12-08T10:00:00",
+                  "end": "2026-12-08T12:00:00",
+                  "venue": "Edison Johnson Rec Ctr",
+                  "address": "W Murray Ave, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "cost": null,
+                  "lat": 36.0299,
+                  "lon": -78.9011,
+                  "ages": "0 - 6",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Northgate Park",
+              "address": "300 W Club Blvd, Durham, NC",
+              "lat": 36.02113714285714,
+              "lon": -78.89581,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:25082",
+              "arrive": "09:50",
+              "leave": "11:40",
+              "why": "Your child joins a read-aloud of The Polar Express with train activities, then plays at Library Park.",
+              "tips": [
+                "Ask {them} to listen for the train whistle.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:library-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Library Park",
+                    "address": "116 South Aiken Street, Fuquay-Varina, NC",
+                    "lat": 35.583119998491554,
+                    "lon": -78.79818382147192,
+                    "url": "https://www.fuquay-varina.org/Facilities/Facility/Details/20",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "south-wake",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "The Polar Express",
+                "start": "2026-12-08T10:00:00-05:00",
+                "end": "2026-12-08T11:00:00-05:00",
+                "venue": "Fuquay-Varina Community Library",
+                "address": "271 Bramblehill Drive, Fuquay-Varina, NC",
+                "url": "https://www.wake.gov/events/polar-express-1",
+                "cost": "Free",
+                "lat": 35.5850617253451,
+                "lon": -78.7802518504044,
+                "ages": "All Ages",
+                "registration": null,
+                "indoor": true,
+                "area": "south-wake",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:north-cary-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your child has a free morning of playing at North Cary Park, with room to run and climb.",
+              "tips": [
+                "Bring a snack and a water bottle.",
+                "Let {them} choose where to play first."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "North Cary Park",
+                "address": "1100 Norwell Boulevard, Cary, NC",
+                "lat": 35.82069209264168,
+                "lon": -78.78920258410102,
+                "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/north-cary-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:rocky-creek-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your child plays on the playground at Rocky Creek Park in Durham and runs off morning energy before lunch and the nap.",
+              "tips": [
+                "Bring a snack for a bench break.",
+                "Give a five-minute warning before you go."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Rocky Creek Park",
+                "address": "1014 N Elizabeth St, Durham, NC",
+                "lat": 36.0026175,
+                "lon": -78.8900025,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rocky-Creek-Park-62",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Northgate Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Northgate Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Edison Johnson Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "11:45",
+              "kind": "outing",
+              "title": "Total Tot Time"
+            },
+            {
+              "start": "11:45",
+              "end": "12:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:05",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Ride the Polar Express story, then play at the park",
+          "main": {
+            "ref": "event:wake:25082",
+            "arrive": "09:50",
+            "leave": "11:40",
+            "why": "Your child joins a read-aloud of The Polar Express with train activities, then runs and plays at Library Park before quiet time.",
+            "tips": [
+              "Ask {them} to listen for the train whistle.",
+              "Bring a snack for the park.",
+              "Leave while {they} {is} still having fun."
+            ],
+            "interests": [
+              "stories",
+              "vehicles",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:library-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Library Park",
+                  "address": "116 South Aiken Street, Fuquay-Varina, NC",
+                  "lat": 35.583119998491554,
+                  "lon": -78.79818382147192,
+                  "url": "https://www.fuquay-varina.org/Facilities/Facility/Details/20",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter"
+                  ],
+                  "indoor": false,
+                  "area": "south-wake",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "south-wake",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "The Polar Express",
+              "start": "2026-12-08T10:00:00-05:00",
+              "end": "2026-12-08T11:00:00-05:00",
+              "venue": "Fuquay-Varina Community Library",
+              "address": "271 Bramblehill Drive, Fuquay-Varina, NC",
+              "url": "https://www.wake.gov/events/polar-express-1",
+              "cost": "Free",
+              "lat": 35.5850617253451,
+              "lon": -78.7802518504044,
+              "ages": "All Ages",
+              "registration": null,
+              "indoor": true,
+              "area": "south-wake",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:state-parks:54551620479611:54551620481660",
+              "arrive": "14:00",
+              "leave": "15:00",
+              "why": "After quiet time, your child colors pages of plants and animals from Eno River State Park, or draws on a blank sheet. A family needs to sign up.",
+              "tips": [
+                "Bring a snack for afterward.",
+                "Let {them} pick which animal to color first."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Coloring with Crayons",
+                "start": "2026-12-08T14:00:00-05:00",
+                "end": "2026-12-08T15:00:00-05:00",
+                "venue": "Eno River State Park - Fews Ford Access & Visitor Center",
+                "address": "6101 Cole Mill Road, Durham, NC",
+                "url": "https://events.dncr.nc.gov/event/coloring-with-crayons",
+                "cost": null,
+                "lat": 36.078519,
+                "lon": -79.005129,
+                "ages": null,
+                "registration": "https://events.dncr.nc.gov/event/coloring-with-crayons",
+                "indoor": false,
+                "area": "chapel-hill",
+                "source": "state-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:northgate-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child runs at Northgate Park, then plays in the gym with a parachute and tunnels at Total Tot Time. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Give a five-minute warning before leaving."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19599:2026-12-08",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-08T10:00:00",
+                    "end": "2026-12-08T12:00:00",
+                    "venue": "Edison Johnson Rec Ctr",
+                    "address": "W Murray Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "cost": null,
+                    "lat": 36.0299,
+                    "lon": -78.9011,
+                    "ages": "0 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Northgate Park",
+                "address": "300 W Club Blvd, Durham, NC",
+                "lat": 36.02113714285714,
+                "lon": -78.89581,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:north-cary-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your child has a free morning of playing at North Cary Park, with room to run and climb.",
+              "tips": [
+                "Bring a snack and a water bottle.",
+                "Let {them} choose where to play first."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "North Cary Park",
+                "address": "1100 Norwell Boulevard, Cary, NC",
+                "lat": 35.82069209264168,
+                "lon": -78.78920258410102,
+                "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/north-cary-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Fuquay-Varina Community Library"
+            },
+            {
+              "start": "09:50",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "The Polar Express"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Library Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:40",
+              "kind": "outing",
+              "title": "Library Park"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:30",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:30",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Play at the park, then make art at the Art Cart",
+          "main": {
+            "ref": "place:heater-park",
+            "arrive": "11:30",
+            "leave": "14:00",
+            "why": "Your child plays at Heater Park, then drops in at the Art Cart to make something with the free art supplies.",
+            "tips": [
+              "Let your child choose what to make and how long to stay.",
+              "Take the creation home as a keepsake."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6ae6db3bf8b8c308e54f0264:2026-12-08T12:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Art Cart",
+                  "start": "2026-12-08T12:00:00",
+                  "end": "2026-12-08T15:00:00",
+                  "venue": "DCP Academy Pavilion",
+                  "address": "327 S Academy St, Cary, NC 27511",
+                  "url": "https://downtowncarypark.com/things-to-do/calendar/w_art-cart-263",
+                  "cost": "Art Cart Events Art Cart Dec 8, 2026 12:00 pm - 3:00 pm DCP Academy Pavilion Plan Your Visit Follow Us on Social Media: Let your creativity bloom with our Art Cart in the Park! Explore a world of artistic possibilities with our free offerings",
+                  "lat": 35.7837385,
+                  "lon": -78.7809406,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": true
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Heater Park",
+              "address": "400 S West Street, Cary, NC",
+              "lat": 35.782741238152695,
+              "lon": -78.78762242839083,
+              "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+              "amenities": [
+                "playground"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:state-parks:54551620479611:54551620481660",
+              "arrive": "14:00",
+              "leave": "15:00",
+              "why": "Your child colors pages of plants and animals from Eno River State Park, or draws on a blank sheet. A family needs to sign up.",
+              "tips": [
+                "Bring a snack.",
+                "Let {them} pick which animal to color first."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Coloring with Crayons",
+                "start": "2026-12-08T14:00:00-05:00",
+                "end": "2026-12-08T15:00:00-05:00",
+                "venue": "Eno River State Park - Fews Ford Access & Visitor Center",
+                "address": "6101 Cole Mill Road, Durham, NC",
+                "url": "https://events.dncr.nc.gov/event/coloring-with-crayons",
+                "cost": null,
+                "lat": 36.078519,
+                "lon": -79.005129,
+                "ages": null,
+                "registration": "https://events.dncr.nc.gov/event/coloring-with-crayons",
+                "indoor": false,
+                "area": "chapel-hill",
+                "source": "state-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:levelle-moton-park",
+              "arrive": "11:45",
+              "leave": "13:00",
+              "why": "Your child plays at Levelle Moton Park, then watches Backyard Wilderness 3D, a short film for ages 4 and up at Marbles.",
+              "tips": [
+                "Let {them} run before the film.",
+                "Bring a snack for afterward."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:marbles:48198",
+                  "source": {
+                    "kind": "event",
+                    "title": "Backyard Wilderness 3D",
+                    "start": "2026-12-08T12:15:00",
+                    "end": "2026-12-08T13:00:00",
+                    "venue": "Marbles Kids Museum",
+                    "address": "201 E Hargett St, Raleigh, NC 27601",
+                    "url": "https://marbleskidsmuseum.org/event/48870/",
+                    "cost": "IMAX documentary: $8 adults, $6 ages 1–11",
+                    "lat": 35.7789,
+                    "lon": -78.6361,
+                    "ages": "IMAX film, 4 and up",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "raleigh",
+                    "source": "museum",
+                    "dropIn": false,
+                    "film": true
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "LeVelle Moton Park",
+                "address": "920 E. Lane Street, Raleigh, NC 27601",
+                "lat": 35.78316,
+                "lon": -78.62606,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/levelle-moton-park",
+                "amenities": [
+                  "picnic-shelter",
+                  "courts",
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:northgate-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your child runs at Northgate Park, then plays in the gym with a parachute and tunnels at Total Tot Time. A family needs to sign up.",
+              "tips": [
+                "Bring a water bottle.",
+                "Give a five-minute warning before leaving."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19599:2026-12-08",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-08T10:00:00",
+                    "end": "2026-12-08T12:00:00",
+                    "venue": "Edison Johnson Rec Ctr",
+                    "address": "W Murray Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "cost": null,
+                    "lat": 36.0299,
+                    "lon": -78.9011,
+                    "ages": "0 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Northgate Park",
+                "address": "300 W Club Blvd, Durham, NC",
+                "lat": 36.02113714285714,
+                "lon": -78.89581,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "10:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "10:50",
+              "end": "11:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "11:10",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Drive to Heater Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "Heater Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive to DCP Academy Pavilion"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "outing",
+              "title": "Art Cart"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[no-nap] place:heater-park tip: \"{they} focus\" needs its ending as a placeholder (like{s}, {is}, {has}): \"Eat a snack before the Art Cart so {they} can focus.\""
+      ],
+      "retried": [
+        "[quiet] main place:levelle-moton-park mentions the weather: \"Your child plays at Levelle Moton Park, then watches Extreme Weather 3D, a short film for ages 4 and up at Marbles.\"",
+        "[quiet] headline mentions the weather: \"Run at the park, then watch a 3D film on weather\"",
+        "[no-nap] main place:heater-park: also event:macaroni-kid:6ae6db392a1822b4e02f0913:2026-12-08T12:00:00 is not another candidate event"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.494Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Tuesday",
+      "tempF": 57,
+      "precipProbability": 2,
+      "shortForecast": "Mostly Sunny",
+      "windMph": 8,
+      "windFrom": "N",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 47,
+          "pop": 2,
+          "cloud": 24
+        },
+        {
+          "t": "06:00",
+          "tempF": 46,
+          "pop": 2,
+          "cloud": 24
+        },
+        {
+          "t": "07:00",
+          "tempF": 46,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "08:00",
+          "tempF": 47,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "09:00",
+          "tempF": 50,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "10:00",
+          "tempF": 52,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "11:00",
+          "tempF": 54,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "12:00",
+          "tempF": 55,
+          "pop": 2,
+          "cloud": 30
+        },
+        {
+          "t": "13:00",
+          "tempF": 56,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "14:00",
+          "tempF": 57,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "15:00",
+          "tempF": 57,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "16:00",
+          "tempF": 56,
+          "pop": 1,
+          "cloud": 34
+        },
+        {
+          "t": "17:00",
+          "tempF": 54,
+          "pop": 1,
+          "cloud": 34
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

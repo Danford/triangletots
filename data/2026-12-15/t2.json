@@ -1,0 +1,1032 @@
+{
+  "date": "2026-12-15",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-12-02T11:04:56.812Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Hear a tree story, then play at the park",
+          "main": {
+            "ref": "event:wake:25138",
+            "arrive": "09:50",
+            "leave": "11:20",
+            "why": "Little Nature Explorers reads The Busy Tree and tries tree games and hands-on activities with your toddler. A family needs to sign up. Then {they} can burn off energy at Leesville Community Park.",
+            "tips": [
+              "Sign up ahead so the spot is held.",
+              "Bring a small snack for the walk to the playground after the program.",
+              "Tell your child ahead that the playground comes next, so leaving the library goes smoothly."
+            ],
+            "interests": [
+              "nature",
+              "stories"
+            ],
+            "also": [
+              {
+                "ref": "place:leesville-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Leesville Community Park",
+                  "address": "5105 Country Trail, Raleigh, NC 27613",
+                  "lat": 35.88424,
+                  "lon": -78.71549,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                  "amenities": [
+                    "greenway",
+                    "playground",
+                    "garden"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Little Nature Explorers - Trees",
+              "start": "2026-12-15T10:00:00-05:00",
+              "end": "2026-12-15T10:45:00-05:00",
+              "venue": "Leesville Community Library",
+              "address": "5105 Country Trail, Raleigh, NC, 27613",
+              "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "cost": "Free",
+              "lat": 35.8853834071854,
+              "lon": -78.7152342620879,
+              "ages": "Young Children",
+              "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:page-walker-arts-history-center",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Start with a little playground time, then settle in for the Toddler Tuesday Paint Party, where your child paints winter ceramic figures.",
+              "tips": [
+                "Let {them} play first so sitting down to paint feels easy.",
+                "Bring a wet wipe for paint hands."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6b0f8bc87530a9b8f4810ca0:2026-12-15T10:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Toddler Tuesday: Paint Party",
+                    "start": "2026-12-15T10:00:00",
+                    "end": "2026-12-15T11:00:00",
+                    "venue": "Downtown Cary Park: DCP Academy Pavilion",
+                    "address": "327 S Academy St, Cary, NC 27511",
+                    "url": "https://downtowncarypark.com/things-to-do/calendar/r_EDUC0062_067",
+                    "cost": null,
+                    "lat": 35.7837385,
+                    "lon": -78.7809406,
+                    "ages": "Toddler Tuesday: Paint Party",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Page-Walker Arts & History Center",
+                "address": "316 North Academy Street, Cary, NC",
+                "lat": 35.78876628362803,
+                "lon": -78.78076107600754,
+                "url": "https://www.carync.gov/recreation-enjoyment/facilities/page-walker-arts-and-history-center-1440",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:middle-creek-school-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Play at the playground first, then join Fake Bakes Playtime, a pretend baking play session at the library.",
+              "tips": [
+                "Bring a snack for after the pretend baking.",
+                "Give a five-minute warning before leaving each spot."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25150",
+                  "source": {
+                    "kind": "event",
+                    "title": "Fake Bakes Playtime",
+                    "start": "2026-12-15T10:00:00-05:00",
+                    "end": "2026-12-15T11:30:00-05:00",
+                    "venue": "Middle Creek Community Library",
+                    "address": "111 Middle Creek Park Avenue, Apex, NC",
+                    "url": "https://www.wake.gov/events/fake-bakes-playtime",
+                    "cost": "Free",
+                    "lat": 35.6682418176122,
+                    "lon": -78.7587045638366,
+                    "ages": "Young Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "south-wake",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Middle Creek School Park",
+                "address": "151 Middle Creek Park Avenue, Cary, NC",
+                "lat": 35.662513193321765,
+                "lon": -78.7643852913516,
+                "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/middle-creek-school-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:ncma-museum-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Wander the lawns and trails and find big outdoor art. Let your toddler lead and stop wherever {they} like{s}.",
+              "tips": [
+                "Bring a snack for a mid-walk break.",
+                "Pick one or two art pieces to visit rather than seeing everything."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Museum of Art Museum Park",
+                "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                "lat": 35.8105,
+                "lon": -78.7022,
+                "url": "https://ncartmuseum.org/museum-park/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "greenway",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "sun": "dawn to dusk",
+                  "mon": "dawn to dusk",
+                  "tue": "dawn to dusk",
+                  "wed": "dawn to dusk",
+                  "thu": "dawn to dusk",
+                  "fri": "dawn to dusk",
+                  "sat": "dawn to dusk"
+                },
+                "cost": "Free",
+                "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Leesville Community Library"
+            },
+            {
+              "start": "09:50",
+              "end": "10:45",
+              "kind": "outing",
+              "title": "Little Nature Explorers - Trees",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "10:45",
+              "end": "10:55",
+              "kind": "travel",
+              "title": "Walk to Leesville Community Park"
+            },
+            {
+              "start": "10:55",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Leesville Community Park"
+            },
+            {
+              "start": "11:20",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Paint winter figures, then run at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6b0f8bc87530a9b8f4810ca0:2026-12-15T10:00:00",
+            "arrive": "09:50",
+            "leave": "11:40",
+            "why": "At the Toddler Tuesday Paint Party, your child picks three winter ceramic figures and paints them. Then {they} can play at Heater Park.",
+            "tips": [
+              "Bring a wet wipe for paint hands.",
+              "Let {them} choose the figures, and talk about the colors together.",
+              "Say the playground comes next to make leaving the pavilion easy."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:heater-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Heater Park",
+                  "address": "400 S West Street, Cary, NC",
+                  "lat": 35.782741238152695,
+                  "lon": -78.78762242839083,
+                  "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                  "amenities": [
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Toddler Tuesday: Paint Party",
+              "start": "2026-12-15T10:00:00",
+              "end": "2026-12-15T11:00:00",
+              "venue": "Downtown Cary Park: DCP Academy Pavilion",
+              "address": "327 S Academy St, Cary, NC 27511",
+              "url": "https://downtowncarypark.com/things-to-do/calendar/r_EDUC0062_067",
+              "cost": null,
+              "lat": 35.7837385,
+              "lon": -78.7809406,
+              "ages": "Toddler Tuesday: Paint Party",
+              "registration": null,
+              "indoor": false,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:25138",
+              "arrive": "09:50",
+              "leave": "11:20",
+              "why": "Little Nature Explorers reads a tree story and tries hands-on tree activities. A family needs to sign up. Then {they} can play at Leesville Community Park.",
+              "tips": [
+                "Sign up ahead so the spot is held.",
+                "Bring a snack for the playground."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Trees",
+                "start": "2026-12-15T10:00:00-05:00",
+                "end": "2026-12-15T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:middle-creek-school-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Play at the playground first, then join Fake Bakes Playtime, a pretend baking play session at the library.",
+              "tips": [
+                "Bring a snack for after the pretend baking.",
+                "Give a five-minute warning before leaving each spot."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25150",
+                  "source": {
+                    "kind": "event",
+                    "title": "Fake Bakes Playtime",
+                    "start": "2026-12-15T10:00:00-05:00",
+                    "end": "2026-12-15T11:30:00-05:00",
+                    "venue": "Middle Creek Community Library",
+                    "address": "111 Middle Creek Park Avenue, Apex, NC",
+                    "url": "https://www.wake.gov/events/fake-bakes-playtime",
+                    "cost": "Free",
+                    "lat": 35.6682418176122,
+                    "lon": -78.7587045638366,
+                    "ages": "Young Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "south-wake",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Middle Creek School Park",
+                "address": "151 Middle Creek Park Avenue, Cary, NC",
+                "lat": 35.662513193321765,
+                "lon": -78.7643852913516,
+                "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/middle-creek-school-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:ncma-museum-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Wander the lawns and trails and find big outdoor art. Let your toddler lead and stop wherever {they} like{s}.",
+              "tips": [
+                "Bring a snack for a mid-walk break.",
+                "Pick one or two art pieces to visit rather than seeing everything."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Museum of Art Museum Park",
+                "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+                "lat": 35.8105,
+                "lon": -78.7022,
+                "url": "https://ncartmuseum.org/museum-park/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "greenway",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "sun": "dawn to dusk",
+                  "mon": "dawn to dusk",
+                  "tue": "dawn to dusk",
+                  "wed": "dawn to dusk",
+                  "thu": "dawn to dusk",
+                  "fri": "dawn to dusk",
+                  "sat": "dawn to dusk"
+                },
+                "cost": "Free",
+                "note": "Free. 164 acres of trails, lawns and big outdoor art; the Capital Area Greenway runs through."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Downtown Cary Park: DCP Academy Pavilion"
+            },
+            {
+              "start": "09:50",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Toddler Tuesday: Paint Party"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Heater Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:40",
+              "kind": "outing",
+              "title": "Heater Park"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:00",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Play at the park, then a parachute and tunnels",
+          "main": {
+            "ref": "place:rock-quarry-park",
+            "arrive": "09:30",
+            "leave": "11:45",
+            "why": "Start at the playground, then join Total Tot Time in the gym for a parachute and tunnels to crawl through. A family needs to sign up.",
+            "tips": [
+              "Sign up ahead of time.",
+              "Bring a snack and water for after the gym.",
+              "Wear socks or shoes that are easy to take off for gym play."
+            ],
+            "interests": [
+              "movement",
+              "nature"
+            ],
+            "also": [
+              {
+                "ref": "event:durham-rec:19599:2026-12-15",
+                "source": {
+                  "kind": "event",
+                  "title": "Total Tot Time",
+                  "start": "2026-12-15T10:00:00",
+                  "end": "2026-12-15T12:00:00",
+                  "venue": "Edison Johnson Rec Ctr",
+                  "address": "W Murray Ave, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "cost": null,
+                  "lat": 36.0299,
+                  "lon": -78.9011,
+                  "ages": "0 - 6",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Rock Quarry Park",
+              "address": "701 Stadium Dr, Durham, NC",
+              "lat": 36.03166363636364,
+              "lon": -78.90176545454545,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+              "amenities": [
+                "playground",
+                "splashpad",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:page-walker-arts-history-center",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Start with a little playground time, then settle in for the Toddler Tuesday Paint Party, where your child paints winter ceramic figures.",
+              "tips": [
+                "Let {them} play first so sitting down to paint feels easy.",
+                "Bring a wet wipe for paint hands."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6b0f8bc87530a9b8f4810ca0:2026-12-15T10:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Toddler Tuesday: Paint Party",
+                    "start": "2026-12-15T10:00:00",
+                    "end": "2026-12-15T11:00:00",
+                    "venue": "Downtown Cary Park: DCP Academy Pavilion",
+                    "address": "327 S Academy St, Cary, NC 27511",
+                    "url": "https://downtowncarypark.com/things-to-do/calendar/r_EDUC0062_067",
+                    "cost": null,
+                    "lat": 35.7837385,
+                    "lon": -78.7809406,
+                    "ages": "Toddler Tuesday: Paint Party",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Page-Walker Arts & History Center",
+                "address": "316 North Academy Street, Cary, NC",
+                "lat": 35.78876628362803,
+                "lon": -78.78076107600754,
+                "url": "https://www.carync.gov/recreation-enjoyment/facilities/page-walker-arts-and-history-center-1440",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake:25138",
+              "arrive": "09:50",
+              "leave": "11:20",
+              "why": "Little Nature Explorers reads a tree story and tries hands-on tree activities. A family needs to sign up. Then {they} can play at Leesville Community Park.",
+              "tips": [
+                "Sign up ahead so the spot is held.",
+                "Bring a snack for the playground."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:leesville-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Leesville Community Park",
+                    "address": "5105 Country Trail, Raleigh, NC 27613",
+                    "lat": 35.88424,
+                    "lon": -78.71549,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/leesville-community-park",
+                    "amenities": [
+                      "greenway",
+                      "playground",
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Little Nature Explorers - Trees",
+                "start": "2026-12-15T10:00:00-05:00",
+                "end": "2026-12-15T10:45:00-05:00",
+                "venue": "Leesville Community Library",
+                "address": "5105 Country Trail, Raleigh, NC, 27613",
+                "url": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "cost": "Free",
+                "lat": 35.8853834071854,
+                "lon": -78.7152342620879,
+                "ages": "Young Children",
+                "registration": "https://www.eventbrite.com/e/little-nature-explorers-trees-tickets-2004894899615",
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "A relaxed garden stroll where your toddler can look at plants and wander the paths at {their} own pace.",
+              "tips": [
+                "Bring a snack to enjoy on a bench.",
+                "Let {them} choose which way to turn at each path."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            },
+            {
+              "ref": "place:middle-creek-school-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Play at the playground first, then join Fake Bakes Playtime, a pretend baking play session at the library.",
+              "tips": [
+                "Bring a snack for after the pretend baking.",
+                "Give a five-minute warning before leaving each spot."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25150",
+                  "source": {
+                    "kind": "event",
+                    "title": "Fake Bakes Playtime",
+                    "start": "2026-12-15T10:00:00-05:00",
+                    "end": "2026-12-15T11:30:00-05:00",
+                    "venue": "Middle Creek Community Library",
+                    "address": "111 Middle Creek Park Avenue, Apex, NC",
+                    "url": "https://www.wake.gov/events/fake-bakes-playtime",
+                    "cost": "Free",
+                    "lat": 35.6682418176122,
+                    "lon": -78.7587045638366,
+                    "ages": "Young Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "south-wake",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Middle Creek School Park",
+                "address": "151 Middle Creek Park Avenue, Cary, NC",
+                "lat": 35.662513193321765,
+                "lon": -78.7643852913516,
+                "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/middle-creek-school-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Rock Quarry Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Rock Quarry Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Walk to Edison Johnson Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "11:45",
+              "kind": "outing",
+              "title": "Total Tot Time"
+            },
+            {
+              "start": "11:45",
+              "end": "11:55",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:55",
+              "end": "12:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[early-nap] alternative place:durham-central-park says to sign up, but the event says no sign-up is needed: \"Play at the park, then head to the Main Library for Xmas Celebration Around the World, with stories, music and crafts. No sign-up is needed.\"",
+        "[late-nap] alternative event:libcal:durham-county-library:17996918: 15:20–17:00 runs into sleep 13:00–15:00"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:04:56.812Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

@@ -1,0 +1,2110 @@
+{
+  "date": "2026-12-05",
+  "band": "t4",
+  "versions": [
+    {
+      "at": "2026-11-28T19:20:33.502Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Skate on the outdoor rink, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+            "arrive": "09:50",
+            "leave": "11:35",
+            "why": "Your child glides around the outdoor rink at Little Fentonian Skate the Square, a session just for kids under 7 and a grown-up. Then {they} run{s} at Lion's Park.",
+            "tips": [
+              "Tickets must be bought in person to get the kids' event rate.",
+              "Tell {them} the playground comes next, so stepping off the ice is easier.",
+              "Bring a snack for the park, then head home for lunch before the nap."
+            ],
+            "interests": [
+              "movement",
+              "water"
+            ],
+            "also": [
+              {
+                "ref": "place:lion-s-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Lion's Park",
+                  "address": "815 Tanglewood Drive, Cary, NC",
+                  "lat": 35.77424041224595,
+                  "lon": -78.76884109221454,
+                  "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                  "amenities": [
+                    "playground",
+                    "restroom"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Little Fentonian Skate the Square",
+              "start": "2026-12-05T10:00:00",
+              "end": "2026-12-05T11:00:00",
+              "venue": "Skate the Square",
+              "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+              "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+              "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+              "lat": 35.7799271,
+              "lon": -78.75655429999999,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child meets Santa inside the historic gristmill and can make a holiday craft while at the park.",
+              "tips": [
+                "Bring a phone or camera for the photo.",
+                "Let {them} walk the park a bit before you head home."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so come and go as {they} like{s}.",
+              "tips": [
+                "Let {them} choose which activity to stay with.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child explores the display gardens and the forest trails behind them, then makes ornaments at the 10:00 am Natural Ornaments family workshop.",
+              "tips": [
+                "Bring a small snack for a bench break.",
+                "Let {them} gather a leaf or two to look at closely."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:nc-botanical-garden:29806",
+                  "source": {
+                    "kind": "event",
+                    "title": "Natural Ornaments – Family Workshop",
+                    "start": "2026-12-05T10:00:00",
+                    "end": "2026-12-05T11:30:00",
+                    "venue": "NC Botanical Garden",
+                    "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                    "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                    "cost": "$14 – $16",
+                    "lat": 35.901081,
+                    "lon": -79.031939,
+                    "ages": "Special Events",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "chapel-hill",
+                    "source": "museum",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Skate the Square"
+            },
+            {
+              "start": "09:50",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Little Fentonian Skate the Square"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Lion's Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:35",
+              "kind": "outing",
+              "title": "Lion's Park"
+            },
+            {
+              "start": "11:35",
+              "end": "11:55",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:55",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Wander the garden, then make a natural ornament",
+          "main": {
+            "ref": "place:nc-botanical-garden",
+            "arrive": "09:30",
+            "leave": "11:30",
+            "why": "Your child explores the display gardens and forest trails, then makes an ornament from natural materials at the 10:00 am Natural Ornaments family workshop.",
+            "tips": [
+              "Look for leaves, seeds and pinecones on the walk in, so {they} {has} ideas for the ornament.",
+              "Bring a snack to eat before the workshop starts.",
+              "Head home right after so quiet time starts calmly."
+            ],
+            "interests": [
+              "nature",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:museum:nc-botanical-garden:29806",
+                "source": {
+                  "kind": "event",
+                  "title": "Natural Ornaments – Family Workshop",
+                  "start": "2026-12-05T10:00:00",
+                  "end": "2026-12-05T11:30:00",
+                  "venue": "NC Botanical Garden",
+                  "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                  "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                  "cost": "$14 – $16",
+                  "lat": 35.901081,
+                  "lon": -79.031939,
+                  "ages": "Special Events",
+                  "registration": null,
+                  "indoor": false,
+                  "area": "chapel-hill",
+                  "source": "museum",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "chapel-hill",
+            "outdoor": true,
+            "source": {
+              "kind": "garden",
+              "title": "NC Botanical Garden",
+              "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+              "lat": 35.9011,
+              "lon": -79.0319,
+              "url": "https://ncbg.unc.edu/visit/",
+              "amenities": [
+                "garden",
+                "nature",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "chapel-hill",
+              "cost": "Free",
+              "note": "Free. Display gardens, and nature trails through the forest behind them."
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:35",
+              "why": "Your child skates on the outdoor rink at Little Fentonian Skate the Square, made for kids under 7, then plays at Lion's Park.",
+              "tips": [
+                "Tickets must be bought in person to get the kids' event rate.",
+                "Tell {them} the playground comes next."
+              ],
+              "interests": [
+                "movement",
+                "water"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child meets Santa inside the historic gristmill and can make a holiday craft while at the park.",
+              "tips": [
+                "Bring a phone or camera for the photo.",
+                "Take a short walk in the park before you head home."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so stay as long as {they} like{s}.",
+              "tips": [
+                "Let {them} lead the play.",
+                "Bring a snack for the car ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child walks the garden paths looking for interesting leaves, seeds and trees.",
+              "tips": [
+                "Give {them} a small hunt, like three different leaf shapes.",
+                "Leave pets at home, since none are allowed."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to NC Botanical Garden"
+            },
+            {
+              "start": "09:30",
+              "end": "10:00",
+              "kind": "outing",
+              "title": "NC Botanical Garden"
+            },
+            {
+              "start": "10:00",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Natural Ornaments – Family Workshop"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:20",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:20",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Ride the Garner Express train and play at the park",
+          "main": {
+            "ref": "place:rand-mill-park",
+            "arrive": "13:30",
+            "leave": "16:30",
+            "why": "Your child plays at Rand Mill Park, then rides the Garner Express train on the outdoor walking trail at the 2:00 pm Holiday Block Party, with crafts, games and music.",
+            "tips": [
+              "Let {them} run first so waiting for the train feels easier.",
+              "Bring a snack for the park and a jacket for the late afternoon.",
+              "Leave while {they} {is} still happy, well before the light fades."
+            ],
+            "interests": [
+              "vehicles",
+              "movement",
+              "music"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6af4067adbe3d2ad02385e01:2026-12-05T14:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Holiday Block Party",
+                  "start": "2026-12-05T14:00:00",
+                  "end": "2026-12-05T16:30:00",
+                  "venue": "207 W Main St",
+                  "address": "207 W Main St, Garner, NC 27529",
+                  "url": "https://www.facebook.com/events/2300533334114900",
+                  "cost": "Holiday Block Party This free family-friendly event will feature holiday kids’ crafts, food trucks, games, music, and more",
+                  "lat": 35.7071787,
+                  "lon": -78.6068808,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": null,
+                  "area": "raleigh",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Rand Mill Park",
+              "address": "508 Rand Mill Road, Garner NC, 27529",
+              "lat": 35.70008318575531,
+              "lon": -78.6053138574207,
+              "url": "https://www.garnernc.gov/departments/parks-recreation-and-cultural-resources/garner-parks/jackie-johns-sr-community-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:page-walker-arts-history-center",
+              "arrive": "13:30",
+              "leave": "15:30",
+              "why": "Your child plays at the Page-Walker playground, then explores the historic hotel in holiday decor and hears carolers at the drop-in Victorian Christmas.",
+              "tips": [
+                "Let {them} run first so the quiet look around feels easy.",
+                "Bring a snack for the playground."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6b00b9e1a99e45469766db65:2026-12-05T14:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Victorian Christmas at the Page-Walker",
+                    "start": "2026-12-05T14:00:00",
+                    "end": "2026-12-05T17:00:00",
+                    "venue": "Friends of the Page-Walker",
+                    "address": "119 Ambassador Loop, Cary, NC 27513",
+                    "url": "https://www.facebook.com/events/1687257786523058",
+                    "cost": null,
+                    "lat": 35.788772,
+                    "lon": -78.7794104,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "cary-apex",
+                    "source": "macaroni-kid",
+                    "dropIn": true
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Page-Walker Arts & History Center",
+                "address": "316 North Academy Street, Cary, NC",
+                "lat": 35.78876628362803,
+                "lon": -78.78076107600754,
+                "url": "https://www.carync.gov/recreation-enjoyment/facilities/page-walker-arts-and-history-center-1440",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so come and go as {they} like{s}.",
+              "tips": [
+                "Let {them} choose which activity to stay with.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:35",
+              "why": "Your child skates on the outdoor rink at Little Fentonian Skate the Square, made for kids under 7, then plays at Lion's Park.",
+              "tips": [
+                "Tickets must be bought in person to get the kids' event rate.",
+                "Tell {them} the playground comes next."
+              ],
+              "interests": [
+                "movement",
+                "water"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your child walks the garden paths looking for interesting leaves, seeds and trees at {their} own pace.",
+              "tips": [
+                "Give {them} a small hunt, like three different leaf shapes.",
+                "Leave pets at home, since none are allowed."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "12:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:50",
+              "end": "13:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "13:10",
+              "end": "13:30",
+              "kind": "travel",
+              "title": "Drive to Rand Mill Park"
+            },
+            {
+              "start": "13:30",
+              "end": "13:50",
+              "kind": "outing",
+              "title": "Rand Mill Park"
+            },
+            {
+              "start": "13:50",
+              "end": "14:00",
+              "kind": "travel",
+              "title": "Drive to 207 W Main St"
+            },
+            {
+              "start": "14:00",
+              "end": "16:30",
+              "kind": "outing",
+              "title": "Holiday Block Party"
+            },
+            {
+              "start": "16:30",
+              "end": "16:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T11:04:53.328Z",
+      "reason": "Rain is likely on Saturday, so each plan's main outing is now an indoor library visit, and the outdoor favorites you had moved to the alternatives.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Saturday",
+        "tempF": 71,
+        "precipProbability": 76,
+        "shortForecast": "Rain Showers",
+        "windMph": 12,
+        "windFrom": "W",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "06:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "07:00",
+            "tempF": 63,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "08:00",
+            "tempF": 64,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "09:00",
+            "tempF": 65,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "10:00",
+            "tempF": 66,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "11:00",
+            "tempF": 67,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "12:00",
+            "tempF": 68,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "13:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "14:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "15:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "17:00",
+            "tempF": 66,
+            "pop": 10,
+            "cloud": 41
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Browse picture books at the Cary library",
+          "main": {
+            "ref": "place:cary-regional-library",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your child explores the children's area and picks out books to look at together. It is an easy, cozy morning before the nap.",
+            "tips": [
+              "Let {them} choose a few books and sit with you to read.",
+              "Bring a snack for the car ride home.",
+              "Say when it is almost time to go so leaving feels easy."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "cary-apex",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "Cary Regional Library",
+              "address": "315 Kildaire Farm Road, Cary, NC",
+              "lat": 35.7829780174653,
+              "lon": -78.780241332586,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "cary-apex",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:35",
+              "why": "Your child glides around the outdoor rink at Little Fentonian Skate the Square, a session just for kids under 7 and a grown-up. Then {they} run{s} at Lion's Park.",
+              "tips": [
+                "Tickets must be bought in person to get the kids' event rate.",
+                "Tell {them} the playground comes next, so stepping off the ice is easier.",
+                "Bring a snack for the park, then head home for lunch before the nap."
+              ],
+              "interests": [
+                "movement",
+                "water"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child meets Santa inside the historic gristmill and can make a holiday craft while at the park.",
+              "tips": [
+                "Bring a phone or camera for the photo.",
+                "Let {them} walk the park a bit before you head home."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so come and go as {they} like{s}.",
+              "tips": [
+                "Let {them} choose which activity to stay with.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child explores the display gardens and the forest trails behind them, then makes ornaments at the 10:00 am Natural Ornaments family workshop.",
+              "tips": [
+                "Bring a small snack for a bench break.",
+                "Let {them} gather a leaf or two to look at closely."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:nc-botanical-garden:29806",
+                  "source": {
+                    "kind": "event",
+                    "title": "Natural Ornaments – Family Workshop",
+                    "start": "2026-12-05T10:00:00",
+                    "end": "2026-12-05T11:30:00",
+                    "venue": "NC Botanical Garden",
+                    "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                    "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                    "cost": "$14 – $16",
+                    "lat": 35.901081,
+                    "lon": -79.031939,
+                    "ages": "Special Events",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "chapel-hill",
+                    "source": "museum",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Cary Regional Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Cary Regional Library"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time",
+          "headline": "Settle in with books at the Oberlin library",
+          "main": {
+            "ref": "place:oberlin-regional-library",
+            "arrive": "10:00",
+            "leave": "11:30",
+            "why": "Your child explores the children's area and finds books to share with you. It is a calm morning before quiet time at home.",
+            "tips": [
+              "Let {them} pick one book to carry to a cozy spot.",
+              "Bring a snack for the ride home.",
+              "Head home right after so quiet time starts calmly."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "Oberlin Regional Library",
+              "address": "1930 Clark Avenue, Raleigh, NC",
+              "lat": 35.7898395688737,
+              "lon": -78.65822660779,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "raleigh",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:nc-botanical-garden",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child explores the display gardens and forest trails, then makes an ornament from natural materials at the 10:00 am Natural Ornaments family workshop.",
+              "tips": [
+                "Look for leaves, seeds and pinecones on the walk in, so {they} {has} ideas for the ornament.",
+                "Bring a snack to eat before the workshop starts.",
+                "Head home right after so quiet time starts calmly."
+              ],
+              "interests": [
+                "nature",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:museum:nc-botanical-garden:29806",
+                  "source": {
+                    "kind": "event",
+                    "title": "Natural Ornaments – Family Workshop",
+                    "start": "2026-12-05T10:00:00",
+                    "end": "2026-12-05T11:30:00",
+                    "venue": "NC Botanical Garden",
+                    "address": "100 Old Mason Farm Road, Chapel Hill, NC, 27517",
+                    "url": "https://ncbg.unc.edu/event/natural-ornaments-family-workshop/",
+                    "cost": "$14 – $16",
+                    "lat": 35.901081,
+                    "lon": -79.031939,
+                    "ages": "Special Events",
+                    "registration": null,
+                    "indoor": false,
+                    "area": "chapel-hill",
+                    "source": "museum",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "chapel-hill",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "NC Botanical Garden",
+                "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+                "lat": 35.9011,
+                "lon": -79.0319,
+                "url": "https://ncbg.unc.edu/visit/",
+                "amenities": [
+                  "garden",
+                  "nature",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "chapel-hill",
+                "cost": "Free",
+                "note": "Free. Display gardens, and nature trails through the forest behind them."
+              }
+            },
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your child meets Santa inside the historic gristmill and can make a holiday craft while at the park.",
+              "tips": [
+                "Bring a phone or camera for the photo.",
+                "Take a short walk in the park before you head home."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so stay as long as {they} like{s}.",
+              "tips": [
+                "Let {them} lead the play.",
+                "Bring a snack for the car ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child walks the garden paths looking for interesting leaves, seeds and trees.",
+              "tips": [
+                "Give {them} a small hunt, like three different leaf shapes.",
+                "Leave pets at home, since none are allowed."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Oberlin Regional Library"
+            },
+            {
+              "start": "10:00",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Oberlin Regional Library"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:20",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:20",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Read and explore at the North Regional library",
+          "main": {
+            "ref": "place:north-regional-library",
+            "arrive": "13:30",
+            "leave": "15:30",
+            "why": "Your child explores the children's area and chooses books to look at and share. It is a relaxed afternoon with lots of room to wander.",
+            "tips": [
+              "Let {them} lead and pick the books.",
+              "Bring a snack for the ride home.",
+              "Give a heads-up before you leave so goodbyes go smoothly."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "north-raleigh",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:rand-mill-park",
+              "arrive": "13:30",
+              "leave": "16:30",
+              "why": "Your child plays at Rand Mill Park, then rides the Garner Express train on the outdoor walking trail at the 2:00 pm Holiday Block Party, with crafts, games and music.",
+              "tips": [
+                "Let {them} run first so waiting for the train feels easier.",
+                "Bring a snack for the park and a jacket for the late afternoon.",
+                "Leave while {they} {is} still happy, well before the light fades."
+              ],
+              "interests": [
+                "vehicles",
+                "movement",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6af4067adbe3d2ad02385e01:2026-12-05T14:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Holiday Block Party",
+                    "start": "2026-12-05T14:00:00",
+                    "end": "2026-12-05T16:30:00",
+                    "venue": "207 W Main St",
+                    "address": "207 W Main St, Garner, NC 27529",
+                    "url": "https://www.facebook.com/events/2300533334114900",
+                    "cost": "Holiday Block Party This free family-friendly event will feature holiday kids’ crafts, food trucks, games, music, and more",
+                    "lat": 35.7071787,
+                    "lon": -78.6068808,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": null,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Rand Mill Park",
+                "address": "508 Rand Mill Road, Garner NC, 27529",
+                "lat": 35.70008318575531,
+                "lon": -78.6053138574207,
+                "url": "https://www.garnernc.gov/departments/parks-recreation-and-cultural-resources/garner-parks/jackie-johns-sr-community-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays in Hideaway Woods with sensory activities, songs and stories. It is a drop-in, so come and go as {they} like{s}.",
+              "tips": [
+                "Let {them} choose which activity to stay with.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "nature",
+                "music"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:35",
+              "why": "Your child skates on the outdoor rink at Little Fentonian Skate the Square, made for kids under 7, then plays at Lion's Park.",
+              "tips": [
+                "Tickets must be bought in person to get the kids' event rate.",
+                "Tell {them} the playground comes next."
+              ],
+              "interests": [
+                "movement",
+                "water"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:jc-raulston-arboretum",
+              "arrive": "09:30",
+              "leave": "12:00",
+              "why": "Your child walks the garden paths looking for interesting leaves, seeds and trees at {their} own pace.",
+              "tips": [
+                "Give {them} a small hunt, like three different leaf shapes.",
+                "Leave pets at home, since none are allowed."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "garden",
+                "title": "JC Raulston Arboretum",
+                "address": "4415 Beryl Rd, Raleigh, NC 27606",
+                "lat": 35.794,
+                "lon": -78.6987,
+                "url": "https://jcra.ncsu.edu/",
+                "amenities": [
+                  "garden",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "9 a.m.–4:30 p.m.",
+                  "tue": "9 a.m.–4:30 p.m.",
+                  "wed": "9 a.m.–4:30 p.m.",
+                  "thu": "9 a.m.–4:30 p.m.",
+                  "fri": "9 a.m.–4:30 p.m.",
+                  "sat": "9 a.m.–5 p.m.",
+                  "sun": "9 a.m.–5 p.m."
+                },
+                "cost": "Free",
+                "note": "Free. NC State’s garden; no pets."
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "12:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:50",
+              "end": "13:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "13:10",
+              "end": "13:30",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "13:30",
+              "end": "15:30",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "15:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "plan": "short-nap",
+          "message": "Little Fentonian Skate the Square is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "quiet",
+          "message": "NC Botanical Garden is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "no-nap",
+          "message": "Rand Mill Park is outdoors and the forecast is now 76% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.435Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Saturday",
+      "tempF": 75,
+      "precipProbability": 78,
+      "shortForecast": "Showers And Thunderstorms then Partly Sunny",
+      "windMph": 6,
+      "windFrom": "W",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "06:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "07:00",
+          "tempF": 63,
+          "pop": 6,
+          "cloud": 76
+        },
+        {
+          "t": "08:00",
+          "tempF": 64,
+          "pop": 6,
+          "cloud": 71
+        },
+        {
+          "t": "09:00",
+          "tempF": 65,
+          "pop": 6,
+          "cloud": 65
+        },
+        {
+          "t": "10:00",
+          "tempF": 67,
+          "pop": 6,
+          "cloud": 60
+        },
+        {
+          "t": "11:00",
+          "tempF": 69,
+          "pop": 6,
+          "cloud": 57
+        },
+        {
+          "t": "12:00",
+          "tempF": 72,
+          "pop": 6,
+          "cloud": 55
+        },
+        {
+          "t": "13:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "14:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "15:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "16:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "17:00",
+          "tempF": 69,
+          "pop": 3,
+          "cloud": 54
+        },
+        {
+          "t": "18:00",
+          "tempF": 65,
+          "pop": 3,
+          "cloud": 56
+        },
+        {
+          "t": "19:00",
+          "tempF": 62,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "20:00",
+          "tempF": 61,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "21:00",
+          "tempF": 60,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "22:00",
+          "tempF": 59,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "23:00",
+          "tempF": 58,
+          "pop": 1,
+          "cloud": 59
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

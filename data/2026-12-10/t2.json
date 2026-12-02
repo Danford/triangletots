@@ -1,0 +1,896 @@
+{
+  "date": "2026-12-10",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-28T19:25:25.944Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Play at the park, then nature stories in the amphitheater",
+          "main": {
+            "ref": "place:laurel-hills-park",
+            "arrive": "10:00",
+            "leave": "11:20",
+            "why": "Your toddler plays at Laurel Hills Park first, then listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation.",
+            "tips": [
+              "Let {them} run first so sitting for the story is easier.",
+              "Bring a snack and eat it before the car ride home.",
+              "Tell {them} the story is next when it is time to go."
+            ],
+            "interests": [
+              "nature",
+              "stories",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Nature Stories",
+                  "start": "2026-12-10T10:30:00",
+                  "end": "2026-12-10T11:30:00",
+                  "venue": "Prairie Ridge Ecostation",
+                  "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                  "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+                  "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                  "lat": 35.8121965,
+                  "lon": -78.7145517,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": false,
+                  "area": "raleigh",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Laurel Hills Park",
+              "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+              "lat": 35.82986,
+              "lon": -78.69733,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+              "amenities": [
+                "community-center",
+                "playground",
+                "picnic-shelter",
+                "courts",
+                "fields"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:campus-hills-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Campus Hills Park, then meets Santa at Cookies with Santa at I.R. Holmes Rec Center, with cookies and a holiday art project. A family needs to sign up.",
+              "tips": [
+                "Let {them} run first so waiting is easier.",
+                "Tell {them} cookies come next."
+              ],
+              "interests": [
+                "movement",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19673",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cookies with Santa",
+                    "start": "2026-12-10T10:00:00",
+                    "end": "2026-12-10T11:00:00",
+                    "venue": "I.R. Holmes, Sr. Rec Ctr",
+                    "address": "2000 S Alston Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                    "cost": "$1.50 for Durham residents, $6.50 for others",
+                    "lat": 35.9619,
+                    "lon": -78.8908,
+                    "ages": "0 - 5",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Campus Hills Park",
+                "address": "2000 S Alston Ave, Durham, NC",
+                "lat": 35.962475999999995,
+                "lon": -78.891791,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Campus-Hills-Park-10",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-10",
+              "arrive": "09:00",
+              "leave": "10:45",
+              "why": "Your toddler walks the StoryWalk loop at Beech Bluff County Park and reads the story page by page.",
+              "tips": [
+                "Let {them} run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-10T08:00:00",
+                "end": "2026-12-10T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Laurel Hills Park"
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "outing",
+              "title": "Laurel Hills Park"
+            },
+            {
+              "start": "10:20",
+              "end": "10:30",
+              "kind": "travel",
+              "title": "Drive to Prairie Ridge Ecostation"
+            },
+            {
+              "start": "10:30",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Nature Stories"
+            },
+            {
+              "start": "11:20",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:40",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Hunt for winter signs on a nature scavenger hunt",
+          "main": {
+            "ref": "place:harris-lake-county-park",
+            "arrive": "10:30",
+            "leave": "12:00",
+            "why": "Your toddler explores Harris Lake County Park, then joins Kids Discover Nature: When Winter Comes at Cypress Shelter, with a story and a nature scavenger hunt. A family needs to sign up.",
+            "tips": [
+              "Let {them} look at sticks and leaves before the program.",
+              "Bring a snack to eat after the scavenger hunt.",
+              "Hold the story book up so {they} can see the pictures."
+            ],
+            "interests": [
+              "nature",
+              "stories"
+            ],
+            "also": [
+              {
+                "ref": "event:wake-parks:9303",
+                "source": {
+                  "kind": "event",
+                  "title": "Kids Discover Nature: When Winter Comes",
+                  "start": "2026-12-10T11:00:00",
+                  "end": "2026-12-10T12:00:00",
+                  "venue": "Harris Lake County Park",
+                  "address": "2112 County Park Dr., New Hill, NC  27562",
+                  "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                  "cost": "Free",
+                  "lat": 35.63024208800726,
+                  "lon": -78.91757987745865,
+                  "ages": "At least 2 but less than 6",
+                  "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                  "indoor": false,
+                  "area": "south-wake",
+                  "source": "wake-parks",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Harris Lake County Park",
+              "address": "2112 County Park Dr., New Hill, NC  27562",
+              "lat": 35.63024208800726,
+              "lon": -78.91757987745865,
+              "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "nature"
+              ],
+              "indoor": false,
+              "area": "south-wake",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:laurel-hills-park",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler plays at Laurel Hills Park first, then listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation.",
+              "tips": [
+                "Let {them} run first so sitting is easier.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "nature",
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Nature Stories",
+                    "start": "2026-12-10T10:30:00",
+                    "end": "2026-12-10T11:30:00",
+                    "venue": "Prairie Ridge Ecostation",
+                    "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                    "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+                    "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                    "lat": 35.8121965,
+                    "lon": -78.7145517,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": false,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Laurel Hills Park",
+                "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                "lat": 35.82986,
+                "lon": -78.69733,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "picnic-shelter",
+                  "courts",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:campus-hills-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Campus Hills Park, then meets Santa at Cookies with Santa at I.R. Holmes Rec Center, with cookies and a holiday art project. A family needs to sign up.",
+              "tips": [
+                "Let {them} run first so waiting is easier.",
+                "Tell {them} cookies come next."
+              ],
+              "interests": [
+                "movement",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19673",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cookies with Santa",
+                    "start": "2026-12-10T10:00:00",
+                    "end": "2026-12-10T11:00:00",
+                    "venue": "I.R. Holmes, Sr. Rec Ctr",
+                    "address": "2000 S Alston Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                    "cost": "$1.50 for Durham residents, $6.50 for others",
+                    "lat": 35.9619,
+                    "lon": -78.8908,
+                    "ages": "0 - 5",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Campus Hills Park",
+                "address": "2000 S Alston Ave, Durham, NC",
+                "lat": 35.962475999999995,
+                "lon": -78.891791,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Campus-Hills-Park-10",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-10",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your toddler walks the StoryWalk loop at Beech Bluff County Park and reads the story page by page.",
+              "tips": [
+                "Let {them} run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-10T08:00:00",
+                "end": "2026-12-10T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:50",
+              "end": "10:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:10",
+              "end": "10:30",
+              "kind": "travel",
+              "title": "Drive to Harris Lake County Park"
+            },
+            {
+              "start": "10:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Harris Lake County Park"
+            },
+            {
+              "start": "11:00",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Kids Discover Nature: When Winter Comes"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Play outside, then meet Santa and decorate cookies",
+          "main": {
+            "ref": "place:campus-hills-park",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your toddler plays at Campus Hills Park, then meets Santa at Cookies with Santa at I.R. Holmes Rec Center, with cookies, milk and a holiday art project. A family needs to sign up.",
+            "tips": [
+              "Let {them} run first so waiting for Santa is easier.",
+              "Tell {them} cookies come next when it is time to leave the park.",
+              "Bring a wipe for sticky hands."
+            ],
+            "interests": [
+              "movement",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:durham-rec:19673",
+                "source": {
+                  "kind": "event",
+                  "title": "Cookies with Santa",
+                  "start": "2026-12-10T10:00:00",
+                  "end": "2026-12-10T11:00:00",
+                  "venue": "I.R. Holmes, Sr. Rec Ctr",
+                  "address": "2000 S Alston Ave, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                  "cost": "$1.50 for Durham residents, $6.50 for others",
+                  "lat": 35.9619,
+                  "lon": -78.8908,
+                  "ages": "0 - 5",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Campus Hills Park",
+              "address": "2000 S Alston Ave, Durham, NC",
+              "lat": 35.962475999999995,
+              "lon": -78.891791,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Campus-Hills-Park-10",
+              "amenities": [
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:laurel-hills-park",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler plays at Laurel Hills Park first, then listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation.",
+              "tips": [
+                "Let {them} run first so sitting is easier.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "nature",
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Nature Stories",
+                    "start": "2026-12-10T10:30:00",
+                    "end": "2026-12-10T11:30:00",
+                    "venue": "Prairie Ridge Ecostation",
+                    "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                    "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+                    "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                    "lat": 35.8121965,
+                    "lon": -78.7145517,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": false,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Laurel Hills Park",
+                "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                "lat": 35.82986,
+                "lon": -78.69733,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "picnic-shelter",
+                  "courts",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:harris-lake-county-park",
+              "arrive": "10:30",
+              "leave": "12:00",
+              "why": "Your toddler explores Harris Lake County Park, then joins Kids Discover Nature: When Winter Comes at Cypress Shelter, with a story and a scavenger hunt. A family needs to sign up.",
+              "tips": [
+                "Let {them} look at sticks and leaves first.",
+                "Bring a snack for after."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9303",
+                  "source": {
+                    "kind": "event",
+                    "title": "Kids Discover Nature: When Winter Comes",
+                    "start": "2026-12-10T11:00:00",
+                    "end": "2026-12-10T12:00:00",
+                    "venue": "Harris Lake County Park",
+                    "address": "2112 County Park Dr., New Hill, NC  27562",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.63024208800726,
+                    "lon": -78.91757987745865,
+                    "ages": "At least 2 but less than 6",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "url": "https://www.wakegov.com/departments-government/parks-recreation-and-open-space/all-parks-trails/harris-lake-county-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway",
+                  "nature"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-10",
+              "arrive": "14:30",
+              "leave": "16:15",
+              "why": "Your toddler walks the StoryWalk loop at Beech Bluff County Park and reads the story page by page.",
+              "tips": [
+                "Let {them} run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-10T08:00:00",
+                "end": "2026-12-10T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Campus Hills Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Campus Hills Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Walk to I.R. Holmes, Sr. Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Cookies with Santa"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:10",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[early-nap] alternative place:museum-of-life-and-science: arrives 09:00, it opens 10:00"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.536Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

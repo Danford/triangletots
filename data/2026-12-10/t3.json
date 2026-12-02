@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-10",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:26:54.360Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Hunt for signs of winter at Harris Lake",
+          "main": {
+            "ref": "event:wake-parks:9303",
+            "arrive": "10:50",
+            "leave": "12:00",
+            "why": "Your 3-year-old hears the story When Winter Comes, then goes on a nature scavenger hunt at Kids Discover Nature at Harris Lake County Park. A family needs to sign up.",
+            "tips": [
+              "Meet at Cypress Shelter, and bring a snack for after the hunt.",
+              "Let {them} lead the scavenger hunt and point out what {they} find{s}.",
+              "Give a short warning before leaving so the walk to the car goes smoothly."
+            ],
+            "interests": [
+              "nature",
+              "stories"
+            ],
+            "also": [],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Kids Discover Nature: When Winter Comes",
+              "start": "2026-12-10T11:00:00",
+              "end": "2026-12-10T12:00:00",
+              "venue": "Harris Lake County Park",
+              "address": "2112 County Park Dr., New Hill, NC  27562",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+              "cost": "Free",
+              "lat": 35.63024208800726,
+              "lon": -78.91757987745865,
+              "ages": "At least 2 but less than 6",
+              "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+              "indoor": false,
+              "area": "south-wake",
+              "source": "wake-parks",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-10",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "also": [
+                {
+                  "ref": "place:northgate-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Northgate Park",
+                    "address": "300 W Club Blvd, Durham, NC",
+                    "lat": 36.02113714285714,
+                    "lon": -78.89581,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old tries sensory play, songs and stories at the Early Childhood Drop-In in Hideaway Woods, then runs at Northgate Park.",
+              "tips": [
+                "Drop in and stay as long as {they} like{s}, then head to the park.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "science",
+                "nature",
+                "music"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-10T09:30:00",
+                "end": "2026-12-10T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:cary-rec:ENVI0044-031",
+              "arrive": "09:50",
+              "leave": "11:00",
+              "why": "Your 3-year-old explores logs and the woods with a guide in Log Life at Hemlock Bluffs, a Little Naturalists class for ages 3 to 5 with a grown-up. A family needs to sign up.",
+              "tips": [
+                "Stay close so you can share what {they} discover.",
+                "Bring a snack for the drive home."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Log Life",
+                "start": "2026-12-10T10:00:00",
+                "end": "2026-12-10T11:00:00",
+                "venue": "Hemlock Bluffs Nature Preserve",
+                "address": "2616 Kildaire Farm Road, Cary, NC",
+                "url": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                "cost": "$8.00 resident / $10.00 non-resident",
+                "lat": 35.72308620195308,
+                "lon": -78.7831641933086,
+                "ages": "3-5 w/guardian",
+                "registration": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "cary-rec",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+              "arrive": "10:20",
+              "leave": "12:00",
+              "also": [
+                {
+                  "ref": "place:laurel-hills-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Laurel Hills Park",
+                    "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                    "lat": 35.82986,
+                    "lon": -78.69733,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "picnic-shelter",
+                      "courts",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old listens to Nature Stories at Prairie Ridge Ecostation, then plays at Laurel Hills Park before lunch.",
+              "tips": [
+                "Sit near the front so {they} can see the book.",
+                "Save a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Stories",
+                "start": "2026-12-10T10:30:00",
+                "end": "2026-12-10T11:30:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+                "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                "lat": 35.8121965,
+                "lon": -78.7145517,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "10:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "10:10",
+              "end": "10:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:30",
+              "end": "10:50",
+              "kind": "travel",
+              "title": "Drive to Harris Lake County Park"
+            },
+            {
+              "start": "10:50",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Harris Lake County Park"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Cookies and a photo with Santa, then the park",
+          "main": {
+            "ref": "event:durham-rec:19673",
+            "arrive": "09:50",
+            "leave": "11:50",
+            "also": [
+              {
+                "ref": "place:campus-hills-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Campus Hills Park",
+                  "address": "2000 S Alston Ave, Durham, NC",
+                  "lat": 35.962475999999995,
+                  "lon": -78.891791,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Campus-Hills-Park-10",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter"
+                  ],
+                  "indoor": false,
+                  "area": "durham",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your 3-year-old has cookies and milk, a photo with Santa and a holiday art project at Cookies with Santa, then plays at Campus Hills Park. A family needs to sign up.",
+            "tips": [
+              "Talk about meeting Santa on the way so {they} know what to expect.",
+              "Bring a snack for the park.",
+              "Head home after the park so there is time for lunch before quiet time."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Cookies with Santa",
+              "start": "2026-12-10T10:00:00",
+              "end": "2026-12-10T11:00:00",
+              "venue": "I.R. Holmes, Sr. Rec Ctr",
+              "address": "2000 S Alston Ave, Durham, NC",
+              "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+              "cost": "$1.50 for Durham residents, $6.50 for others",
+              "lat": 35.9619,
+              "lon": -78.8908,
+              "ages": "0 - 5",
+              "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/cookies-with-santa/19673?locale=en-US",
+              "indoor": true,
+              "area": "durham",
+              "source": "durham-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9303",
+              "arrive": "10:50",
+              "leave": "12:00",
+              "why": "Your 3-year-old hears When Winter Comes and goes on a nature scavenger hunt at Kids Discover Nature at Harris Lake County Park. A family needs to sign up.",
+              "tips": [
+                "Meet at Cypress Shelter.",
+                "Bring a snack for after the hunt."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Discover Nature: When Winter Comes",
+                "start": "2026-12-10T11:00:00",
+                "end": "2026-12-10T12:00:00",
+                "venue": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                "cost": "Free",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "ages": "At least 2 but less than 6",
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+              "arrive": "10:20",
+              "leave": "12:00",
+              "also": [
+                {
+                  "ref": "place:laurel-hills-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Laurel Hills Park",
+                    "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                    "lat": 35.82986,
+                    "lon": -78.69733,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "picnic-shelter",
+                      "courts",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old listens to Nature Stories at Prairie Ridge Ecostation, then plays at Laurel Hills Park.",
+              "tips": [
+                "Sit near the front so {they} can see the book.",
+                "Save a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Stories",
+                "start": "2026-12-10T10:30:00",
+                "end": "2026-12-10T11:30:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+                "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                "lat": 35.8121965,
+                "lon": -78.7145517,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-10",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "also": [
+                {
+                  "ref": "place:northgate-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Northgate Park",
+                    "address": "300 W Club Blvd, Durham, NC",
+                    "lat": 36.02113714285714,
+                    "lon": -78.89581,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old tries sensory play, songs and stories at the Early Childhood Drop-In in Hideaway Woods, then runs at Northgate Park.",
+              "tips": [
+                "Stay as long as {they} like{s}, then go to the park.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "science",
+                "nature",
+                "music"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-10T09:30:00",
+                "end": "2026-12-10T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to I.R. Holmes, Sr. Rec Ctr"
+            },
+            {
+              "start": "09:50",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Cookies with Santa"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Walk to Campus Hills Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "Campus Hills Park"
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Hear nature stories outside, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:69a33905ae3655795c3e64c2:2026-12-10T10:30:00",
+            "arrive": "10:20",
+            "leave": "12:15",
+            "also": [
+              {
+                "ref": "place:laurel-hills-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Laurel Hills Park",
+                  "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                  "lat": 35.82986,
+                  "lon": -78.69733,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                  "amenities": [
+                    "community-center",
+                    "playground",
+                    "picnic-shelter",
+                    "courts",
+                    "fields"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your 3-year-old listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation, then runs and climbs at Laurel Hills Park.",
+            "tips": [
+              "Sit near the front so {they} can see the pictures.",
+              "Bring a snack to eat at the park.",
+              "Tell {them} the park comes right after the story."
+            ],
+            "interests": [
+              "stories",
+              "nature",
+              "movement"
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Nature Stories",
+              "start": "2026-12-10T10:30:00",
+              "end": "2026-12-10T11:30:00",
+              "venue": "Prairie Ridge Ecostation",
+              "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+              "url": "https://www.facebook.com/events/4192474794346328/4192474854346322",
+              "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+              "lat": 35.8121965,
+              "lon": -78.7145517,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "raleigh",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9303",
+              "arrive": "10:50",
+              "leave": "12:00",
+              "why": "Your 3-year-old hears When Winter Comes and goes on a nature scavenger hunt at Kids Discover Nature at Harris Lake County Park. A family needs to sign up.",
+              "tips": [
+                "Meet at Cypress Shelter.",
+                "Bring a snack for after the hunt."
+              ],
+              "interests": [
+                "nature",
+                "stories"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Kids Discover Nature: When Winter Comes",
+                "start": "2026-12-10T11:00:00",
+                "end": "2026-12-10T12:00:00",
+                "venue": "Harris Lake County Park",
+                "address": "2112 County Park Dr., New Hill, NC  27562",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                "cost": "Free",
+                "lat": 35.63024208800726,
+                "lon": -78.91757987745865,
+                "ages": "At least 2 but less than 6",
+                "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/kids-discover-nature-when-winter-comes/9303?locale=en-US",
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-10",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "also": [
+                {
+                  "ref": "place:northgate-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Northgate Park",
+                    "address": "300 W Club Blvd, Durham, NC",
+                    "lat": 36.02113714285714,
+                    "lon": -78.89581,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old tries sensory play, songs and stories at the Early Childhood Drop-In in Hideaway Woods, then runs at Northgate Park.",
+              "tips": [
+                "Stay as long as {they} like{s}, then go to the park.",
+                "Bring a snack."
+              ],
+              "interests": [
+                "science",
+                "nature",
+                "music"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-10T09:30:00",
+                "end": "2026-12-10T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:cary-rec:ENVI0044-031",
+              "arrive": "09:50",
+              "leave": "11:00",
+              "why": "Your 3-year-old explores logs and the woods with a guide in Log Life at Hemlock Bluffs, a Little Naturalists class for ages 3 to 5 with a grown-up. A family needs to sign up.",
+              "tips": [
+                "Stay close so you can share what {they} discover.",
+                "Bring a snack for the drive home."
+              ],
+              "interests": [
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Log Life",
+                "start": "2026-12-10T10:00:00",
+                "end": "2026-12-10T11:00:00",
+                "venue": "Hemlock Bluffs Nature Preserve",
+                "address": "2616 Kildaire Farm Road, Cary, NC",
+                "url": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                "cost": "$8.00 resident / $10.00 non-resident",
+                "lat": 35.72308620195308,
+                "lon": -78.7831641933086,
+                "ages": "3-5 w/guardian",
+                "registration": "https://nccaryweb.myvscloud.com/webtrac/web/search.html?module=AR",
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "cary-rec",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:40",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "travel",
+              "title": "Drive to Prairie Ridge Ecostation"
+            },
+            {
+              "start": "10:20",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Nature Stories",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "11:30",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive to Laurel Hills Park"
+            },
+            {
+              "start": "11:40",
+              "end": "12:15",
+              "kind": "outing",
+              "title": "Laurel Hills Park"
+            },
+            {
+              "start": "12:15",
+              "end": "12:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:35",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.524Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

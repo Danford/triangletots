@@ -1,0 +1,1153 @@
+{
+  "date": "2026-12-03",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:18:04.502Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Thursday",
+        "tempF": 64,
+        "precipProbability": 1,
+        "shortForecast": "Mostly Sunny",
+        "windMph": 3,
+        "windFrom": "SW",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 38,
+            "pop": 0,
+            "cloud": 36
+          },
+          {
+            "t": "06:00",
+            "tempF": 38,
+            "pop": 0,
+            "cloud": 36
+          },
+          {
+            "t": "07:00",
+            "tempF": 39,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "08:00",
+            "tempF": 43,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "09:00",
+            "tempF": 48,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "10:00",
+            "tempF": 53,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "11:00",
+            "tempF": 57,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "12:00",
+            "tempF": 60,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "13:00",
+            "tempF": 62,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "14:00",
+            "tempF": 63,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "15:00",
+            "tempF": 64,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "16:00",
+            "tempF": 63,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "17:00",
+            "tempF": 61,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "18:00",
+            "tempF": 58,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "19:00",
+            "tempF": 55,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "20:00",
+            "tempF": 53,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "21:00",
+            "tempF": 52,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "22:00",
+            "tempF": 51,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "23:00",
+            "tempF": 51,
+            "pop": 3,
+            "cloud": 73
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Hear a nature story outside, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:69a33904ae3655795c3e64c0:2026-12-03T10:30:00",
+            "arrive": "10:20",
+            "leave": "12:05",
+            "why": "Your child listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation, then plays at Method Community Park before lunch and nap.",
+            "tips": [
+              "Sit near the front so {they} can see the pictures.",
+              "Bring a snack for the park, then head home for lunch.",
+              "Tell {them} the playground is next so leaving the story feels easy."
+            ],
+            "interests": [
+              "stories",
+              "nature",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:method-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Method Community Park",
+                  "address": "514 Method Rd, Raleigh, NC 27607",
+                  "lat": 35.79273,
+                  "lon": -78.69476,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                  "amenities": [
+                    "community-center",
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Nature Stories",
+              "start": "2026-12-03T10:30:00",
+              "end": "2026-12-03T11:30:00",
+              "venue": "Prairie Ridge Ecostation",
+              "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+              "url": "https://www.facebook.com/events/4192474794346328/4192474874346320",
+              "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+              "lat": 35.8121965,
+              "lon": -78.7145517,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "raleigh",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake:24990",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child watches model trains travel through little scenes at the Model Train Exhibit at North Regional Library, then runs at Optimist Park.",
+              "tips": [
+                "Ask {them} to count the trains and pick a favorite.",
+                "Say the playground is next when {they} start{s} to slow down."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:optimist-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Optimist Park",
+                    "address": "5900 Whittier Dr, Raleigh, NC 27609",
+                    "lat": 35.86353,
+                    "lon": -78.64661,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/optimist-park",
+                    "amenities": [
+                      "community-center",
+                      "pool",
+                      "nature",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-03T09:30:00-05:00",
+                "end": "2026-12-03T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-4",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae0a467b1229155796f811c:2026-12-03T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:30",
+              "why": "Your child watches Knock Knock, a 30-minute play for the very young at Raleigh Little Theatre, then plays at Chamberlain Park.",
+              "tips": [
+                "Talk about doors and delivery boxes on the way so {they} know{s} what to look for.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:chamberlain-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Chamberlain Park",
+                    "address": "500 Chamberlain Street, Raleigh, NC 27607",
+                    "lat": 35.79206,
+                    "lon": -78.66462,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/chamberlain-park",
+                    "amenities": [
+                      "playground",
+                      "courts"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-03T10:00:00",
+                "end": "2026-12-03T10:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240634214133",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:salem-pond-park",
+              "arrive": "09:30",
+              "leave": "11:30",
+              "why": "Your child plays on the playground and walks the greenway at Salem Pond Park.",
+              "tips": [
+                "Bring a snack for the picnic shelter.",
+                "Let {them} choose which way to walk."
+              ],
+              "interests": [
+                "nature",
+                "movement"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Salem Pond Park",
+                "address": "6112 Old Jenks Rd, Apex, NC",
+                "lat": 35.75470224386389,
+                "lon": -78.84939720223291,
+                "url": "https://www.apexnc.org/1251/Salem-Pond-Park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:40",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "travel",
+              "title": "Drive to Prairie Ridge Ecostation"
+            },
+            {
+              "start": "10:20",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Nature Stories",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "11:30",
+              "end": "11:40",
+              "kind": "travel",
+              "title": "Drive to Method Community Park"
+            },
+            {
+              "start": "11:40",
+              "end": "12:05",
+              "kind": "outing",
+              "title": "Method Community Park"
+            },
+            {
+              "start": "12:05",
+              "end": "12:25",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:25",
+              "end": "12:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Play at the park, then join the Cookiemobile",
+          "main": {
+            "ref": "place:plummer-park",
+            "arrive": "15:30",
+            "leave": "17:00",
+            "why": "Your child plays at Plummer Park first, then joins the Cookiemobile at Northeast Regional Library for crafts, games and fun outside the library.",
+            "tips": [
+              "Let {them} run first so {they} can enjoy the crafts calmly.",
+              "Bring a snack and a warm layer for the late afternoon.",
+              "Give a five-minute warning before leaving the Cookiemobile."
+            ],
+            "interests": [
+              "movement",
+              "art"
+            ],
+            "also": [
+              {
+                "ref": "event:wake:25056",
+                "source": {
+                  "kind": "event",
+                  "title": "Cookiemobile!",
+                  "start": "2026-12-03T16:00:00-05:00",
+                  "end": "2026-12-03T18:00:00-05:00",
+                  "venue": "Northeast Regional Library",
+                  "address": "14401 Green Elm Lane, Raleigh, NC",
+                  "url": "https://www.wake.gov/events/cookiemobile-0",
+                  "cost": "Free",
+                  "lat": 35.9541926372282,
+                  "lon": -78.5438512128256,
+                  "ages": "Young Children School-Age Children",
+                  "registration": null,
+                  "indoor": true,
+                  "area": "north-raleigh",
+                  "source": "wake-county",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Plummer Park",
+              "address": "965 Jones Wynd, Wake Forest, NC",
+              "lat": 35.96978706226675,
+              "lon": -78.5486469005171,
+              "url": "https://www.wakeforestnc.gov/parks-recreation-cultural-resources/parks-facilities/plummer-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "north-raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:69a33904ae3655795c3e64c0:2026-12-03T10:30:00",
+              "arrive": "10:20",
+              "leave": "12:00",
+              "why": "Your child listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation, then plays at Laurel Hills Park.",
+              "tips": [
+                "Sit near the front so {they} can see the pictures.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:laurel-hills-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Laurel Hills Park",
+                    "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                    "lat": 35.82986,
+                    "lon": -78.69733,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "picnic-shelter",
+                      "courts",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Stories",
+                "start": "2026-12-03T10:30:00",
+                "end": "2026-12-03T11:30:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/4192474794346328/4192474874346320",
+                "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                "lat": 35.8121965,
+                "lon": -78.7145517,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae6db3589ba89905540bd0f:2026-12-03T12:00:00",
+              "arrive": "14:00",
+              "leave": "15:30",
+              "why": "After quiet time, your child makes art at the free Art Cart at DCP Academy Pavilion, then plays at Heater Park.",
+              "tips": [
+                "Wear clothes that can get messy.",
+                "Let {them} choose the supplies and take {their} time."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:heater-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Heater Park",
+                    "address": "400 S West Street, Cary, NC",
+                    "lat": 35.782741238152695,
+                    "lon": -78.78762242839083,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Art Cart",
+                "start": "2026-12-03T12:00:00",
+                "end": "2026-12-03T15:00:00",
+                "venue": "DCP Academy Pavilion",
+                "address": "327 S Academy St, Cary, NC 27511",
+                "url": "https://downtowncarypark.com/things-to-do/calendar/w_art-cart-262",
+                "cost": "Art Cart Events Art Cart Dec 3, 2026 12:00 pm - 3:00 pm DCP Academy Pavilion Plan Your Visit Follow Us on Social Media: Let your creativity bloom with our Art Cart in the Park! Explore a world of artistic possibilities with our free offerings",
+                "lat": 35.7837385,
+                "lon": -78.7809406,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae0a4650905dfa0c0ed3ec3:2026-12-03T11:15:00",
+              "arrive": "11:05",
+              "leave": "12:15",
+              "why": "Your child watches Knock Knock, a 30-minute play for the very young at Raleigh Little Theatre, then plays at Chamberlain Park before lunch.",
+              "tips": [
+                "Visit the bathroom before the show starts.",
+                "Give a five-minute warning at the park, then head home."
+              ],
+              "interests": [
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:chamberlain-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Chamberlain Park",
+                    "address": "500 Chamberlain Street, Raleigh, NC 27607",
+                    "lat": 35.79206,
+                    "lon": -78.66462,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/chamberlain-park",
+                    "amenities": [
+                      "playground",
+                      "courts"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-03T11:15:00",
+                "end": "2026-12-03T11:45:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240654214131",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "14:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "14:50",
+              "end": "15:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "15:10",
+              "end": "15:30",
+              "kind": "travel",
+              "title": "Drive to Plummer Park"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "outing",
+              "title": "Plummer Park"
+            },
+            {
+              "start": "15:50",
+              "end": "16:00",
+              "kind": "travel",
+              "title": "Drive to Northeast Regional Library"
+            },
+            {
+              "start": "16:00",
+              "end": "17:00",
+              "kind": "outing",
+              "title": "Cookiemobile!"
+            },
+            {
+              "start": "17:00",
+              "end": "17:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Play at the park, then make art outside",
+          "main": {
+            "ref": "place:heater-park",
+            "arrive": "11:30",
+            "leave": "13:30",
+            "why": "Your child plays on the playground at Heater Park, then makes art at the free Art Cart at DCP Academy Pavilion.",
+            "tips": [
+              "Wear clothes that can get messy.",
+              "Let {them} choose the supplies and take {their} time.",
+              "Bring a snack and eat it before the walk back to the car."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6ae6db3589ba89905540bd0f:2026-12-03T12:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Art Cart",
+                  "start": "2026-12-03T12:00:00",
+                  "end": "2026-12-03T15:00:00",
+                  "venue": "DCP Academy Pavilion",
+                  "address": "327 S Academy St, Cary, NC 27511",
+                  "url": "https://downtowncarypark.com/things-to-do/calendar/w_art-cart-262",
+                  "cost": "Art Cart Events Art Cart Dec 3, 2026 12:00 pm - 3:00 pm DCP Academy Pavilion Plan Your Visit Follow Us on Social Media: Let your creativity bloom with our Art Cart in the Park! Explore a world of artistic possibilities with our free offerings",
+                  "lat": 35.7837385,
+                  "lon": -78.7809406,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": true
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Heater Park",
+              "address": "400 S West Street, Cary, NC",
+              "lat": 35.782741238152695,
+              "lon": -78.78762242839083,
+              "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/heater-park",
+              "amenities": [
+                "playground"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:69a33904ae3655795c3e64c0:2026-12-03T10:30:00",
+              "arrive": "10:20",
+              "leave": "12:00",
+              "why": "Your child listens to Nature Stories in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation, then plays at Laurel Hills Park.",
+              "tips": [
+                "Sit near the front so {they} can see the pictures.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "stories",
+                "nature",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:laurel-hills-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Laurel Hills Park",
+                    "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                    "lat": 35.82986,
+                    "lon": -78.69733,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                    "amenities": [
+                      "community-center",
+                      "playground",
+                      "picnic-shelter",
+                      "courts",
+                      "fields"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Stories",
+                "start": "2026-12-03T10:30:00",
+                "end": "2026-12-03T11:30:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/4192474794346328/4192474874346320",
+                "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                "lat": 35.8121965,
+                "lon": -78.7145517,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:plummer-park",
+              "arrive": "15:30",
+              "leave": "17:00",
+              "why": "Your child plays at Plummer Park first, then joins the Cookiemobile at Northeast Regional Library for crafts, games and fun outside the library.",
+              "tips": [
+                "Let {them} run first so {they} can enjoy the crafts calmly.",
+                "Bring a snack and a warm layer for the late afternoon."
+              ],
+              "interests": [
+                "movement",
+                "art"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25056",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cookiemobile!",
+                    "start": "2026-12-03T16:00:00-05:00",
+                    "end": "2026-12-03T18:00:00-05:00",
+                    "venue": "Northeast Regional Library",
+                    "address": "14401 Green Elm Lane, Raleigh, NC",
+                    "url": "https://www.wake.gov/events/cookiemobile-0",
+                    "cost": "Free",
+                    "lat": 35.9541926372282,
+                    "lon": -78.5438512128256,
+                    "ages": "Young Children School-Age Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "north-raleigh",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Plummer Park",
+                "address": "965 Jones Wynd, Wake Forest, NC",
+                "lat": 35.96978706226675,
+                "lon": -78.5486469005171,
+                "url": "https://www.wakeforestnc.gov/parks-recreation-cultural-resources/parks-facilities/plummer-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "10:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "10:50",
+              "end": "11:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "11:10",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Drive to Heater Park"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "outing",
+              "title": "Heater Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "travel",
+              "title": "Drive to DCP Academy Pavilion"
+            },
+            {
+              "start": "12:00",
+              "end": "13:30",
+              "kind": "outing",
+              "title": "Art Cart"
+            },
+            {
+              "start": "13:30",
+              "end": "13:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "13:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[no-nap] alternative event:weekly:mols-early-childhood:2026-12-03: leaves 12:00, event ends 11:30"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.383Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Thursday",
+      "tempF": 64,
+      "precipProbability": 0,
+      "shortForecast": "Partly Sunny",
+      "windMph": 2,
+      "windFrom": "SW",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 39,
+          "pop": 0,
+          "cloud": 51
+        },
+        {
+          "t": "06:00",
+          "tempF": 38,
+          "pop": 0,
+          "cloud": 52
+        },
+        {
+          "t": "07:00",
+          "tempF": 38,
+          "pop": 0,
+          "cloud": 53
+        },
+        {
+          "t": "08:00",
+          "tempF": 39,
+          "pop": 0,
+          "cloud": 36
+        },
+        {
+          "t": "09:00",
+          "tempF": 45,
+          "pop": 0,
+          "cloud": 28
+        },
+        {
+          "t": "10:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 21
+        },
+        {
+          "t": "11:00",
+          "tempF": 56,
+          "pop": 0,
+          "cloud": 21
+        },
+        {
+          "t": "12:00",
+          "tempF": 61,
+          "pop": 0,
+          "cloud": 34
+        },
+        {
+          "t": "13:00",
+          "tempF": 62,
+          "pop": 0,
+          "cloud": 49
+        },
+        {
+          "t": "14:00",
+          "tempF": 63,
+          "pop": 0,
+          "cloud": 62
+        },
+        {
+          "t": "15:00",
+          "tempF": 64,
+          "pop": 0,
+          "cloud": 63
+        },
+        {
+          "t": "16:00",
+          "tempF": 63,
+          "pop": 0,
+          "cloud": 82
+        },
+        {
+          "t": "17:00",
+          "tempF": 60,
+          "pop": 0,
+          "cloud": 88
+        },
+        {
+          "t": "18:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 92
+        },
+        {
+          "t": "19:00",
+          "tempF": 53,
+          "pop": 0,
+          "cloud": 96
+        },
+        {
+          "t": "20:00",
+          "tempF": 53,
+          "pop": 0,
+          "cloud": 92
+        },
+        {
+          "t": "21:00",
+          "tempF": 52,
+          "pop": 0,
+          "cloud": 85
+        },
+        {
+          "t": "22:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 78
+        },
+        {
+          "t": "23:00",
+          "tempF": 50,
+          "pop": 0,
+          "cloud": 79
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

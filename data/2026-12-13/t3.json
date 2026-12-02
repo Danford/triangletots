@@ -1,0 +1,875 @@
+{
+  "date": "2026-12-13",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-30T11:05:24.508Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Run at the park, then paint a picture",
+          "main": {
+            "ref": "place:sears-farm-road-park",
+            "arrive": "10:00",
+            "leave": "12:20",
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6ad35145d2303854f188fc0f:2026-12-13T11:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "start": "2026-12-13T11:00:00",
+                  "end": "2026-12-13T13:00:00",
+                  "venue": "2773 NC-55",
+                  "address": "2773 NC-55, Cary, NC 27519",
+                  "url": "https://www.facebook.com/events/2238235413761559/2238235443761556",
+                  "cost": null,
+                  "lat": 35.7860518,
+                  "lon": -78.87316539999999,
+                  "ages": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "why": "Your child runs and climbs at Sears Farm Road Park first. Then {they} pick{s} a painting to make at the Cheers N Paint open studio, which starts at 11:00 am.",
+            "tips": [
+              "Bring a snack for the park so painting time starts calm.",
+              "Dress your child in clothes that can get messy.",
+              "Head home by 12:20 pm so there is time for lunch before nap."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Sears Farm Road Park",
+              "address": "5077 Sears Farm Road, Cary, NC",
+              "lat": 35.79772786523622,
+              "lon": -78.88310988522716,
+              "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:8358:2026-12-13",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "also": [],
+              "why": "Walk the self-led StoryWalk loop and read the story one page at a time. {They} can stop as long as {they} like{s} at each page.",
+              "tips": [
+                "Let your child run ahead to find the next page.",
+                "Bring a snack for the playground after the walk."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-13T08:00:00",
+                "end": "2026-12-13T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:raleigh:moore-square-winterfaire-2",
+              "arrive": "10:00",
+              "leave": "11:40",
+              "also": [
+                {
+                  "ref": "place:davie-street-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Davie Street Park",
+                    "address": "910 E. Davie Street, Raleigh, NC 27601",
+                    "lat": 35.77497,
+                    "lon": -78.62437,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/davie-street-park",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "courts"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Wander the Moore Square Winterfaire for a little while. Then burn off energy on the playground at Davie Street Park.",
+              "tips": [
+                "Hold hands in the crowd and let your child pick what to look at.",
+                "Save the snack for the playground."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Moore Square Winterfaire",
+                "start": "2026-12-13T10:00:00",
+                "end": "2026-12-13T17:00:00",
+                "venue": "Moore Square",
+                "address": "201 South Blount St, Raleigh, NC 27601",
+                "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-2",
+                "cost": null,
+                "lat": 35.77749,
+                "lon": -78.6358,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "raleigh",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6af41b7ef36b03d8a831b986:2026-12-13T15:00:00",
+              "arrive": "15:00",
+              "leave": "17:00",
+              "also": [
+                {
+                  "ref": "place:raleigh-rose-garden",
+                  "source": {
+                    "kind": "garden",
+                    "title": "Raleigh Rose Garden",
+                    "address": "301 Pogue St, Raleigh, NC 27607",
+                    "lat": 35.7913,
+                    "lon": -78.6689,
+                    "url": "https://raleighlittletheatre.org/visit/rose-garden/",
+                    "amenities": [
+                      "garden"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "sun": "dawn to dusk",
+                      "mon": "dawn to dusk",
+                      "tue": "dawn to dusk",
+                      "wed": "dawn to dusk",
+                      "thu": "dawn to dusk",
+                      "fri": "dawn to dusk",
+                      "sat": "dawn to dusk"
+                    },
+                    "cost": "Free",
+                    "note": "Free. A small terraced rose garden behind Raleigh Little Theatre, good for a short walk; no public restrooms, parking on Pogue Street."
+                  }
+                }
+              ],
+              "why": "Watch the Cinderella musical at Raleigh Little Theatre at 3:00 pm, with music and costumes. Then take a short walk in the Raleigh Rose Garden.",
+              "tips": [
+                "Visit the restroom before the show.",
+                "The rose garden has no public restrooms, so stop before you walk over."
+              ],
+              "interests": [
+                "stories",
+                "music",
+                "nature"
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Cinderella",
+                "start": "2026-12-13T15:00:00",
+                "end": "2026-12-13T16:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1824361065279078/1824361098612408",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Sears Farm Road Park"
+            },
+            {
+              "start": "10:00",
+              "end": "10:50",
+              "kind": "outing",
+              "title": "Sears Farm Road Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "10:50",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to 2773 NC-55"
+            },
+            {
+              "start": "11:00",
+              "end": "12:20",
+              "kind": "outing",
+              "title": "Open Paint- Pick your Own Painting: Great for all ages"
+            },
+            {
+              "start": "12:20",
+              "end": "12:45",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Playground and a lakeside walk",
+          "main": {
+            "ref": "place:lake-benson-park",
+            "arrive": "09:30",
+            "leave": "12:00",
+            "also": [],
+            "why": "Your child climbs and slides on the playground at Lake Benson Park. Then {they} stroll the greenway toward the water at {their} own pace.",
+            "tips": [
+              "Bring a snack to eat at the picnic shelter.",
+              "Hold hands near the water.",
+              "Give a five-minute warning before leaving, then end with one last walk to the car."
+            ],
+            "interests": [
+              "nature",
+              "water",
+              "movement"
+            ],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Lake Benson Park",
+              "address": "921 Buffaloe Road, Garner NC, 27529",
+              "lat": 35.67509092685942,
+              "lon": -78.62824702555534,
+              "url": "https://www.garnernc.gov/departments/parks-recreation-and-cultural-resources/garner-parks/lake-benson-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway",
+                "boating"
+              ],
+              "indoor": false,
+              "area": "south-wake",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "also": [],
+              "why": "Pullen Park has a carousel and a train. Let {them} pick which to ride first, then try the playground.",
+              "tips": [
+                "Pick the last ride before you arrive so leaving feels planned.",
+                "Bring a snack for the picnic shelter."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6afb100abfee176c318de8d6:2026-12-13T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:30",
+              "also": [
+                {
+                  "ref": "place:crest-street-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Crest Street Park",
+                    "address": "2503 Crest St, Durham, NC",
+                    "lat": 36.012374,
+                    "lon": -78.937552,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Crest-Street-Park-14",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Santa's Sweet Playdate is a sensory-friendly holiday morning with creative activities and sensory play. Then {they} run on the playground at Crest Street Park.",
+              "tips": [
+                "Let your child try the stations in any order.",
+                "Bring a snack for the park afterward."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Santa's Sweet Playdate (Sensory-Friendly Celebration)",
+                "start": "2026-12-13T10:00:00",
+                "end": "2026-12-13T12:00:00",
+                "venue": "We Rock the Spectrum - Durham",
+                "address": "3409 Hillsborough Rd Ste J3, Durham, NC 27705",
+                "url": "https://werockthespectrumdurham.com/",
+                "cost": "Letters to Santa $34",
+                "lat": 36.0182489,
+                "lon": -78.94676299999999,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake:25635",
+              "arrive": "14:00",
+              "leave": "16:40",
+              "also": [
+                {
+                  "ref": "place:roberts-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Roberts Park",
+                    "address": "1300 E. Martin St., Raleigh, NC 27610",
+                    "lat": 35.77553,
+                    "lon": -78.6183,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/roberts-park",
+                    "amenities": [
+                      "community-center",
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Make a few holiday ornaments at the Ornament Extravaganza at Richard B. Harrison Community Library. Then play at Roberts Park.",
+              "tips": [
+                "Bring a small bag for the ornaments to take home.",
+                "Offer a snack before the park to ease the move."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Ornament Extravaganza",
+                "start": "2026-12-13T14:00:00-05:00",
+                "end": "2026-12-13T16:00:00-05:00",
+                "venue": "Richard B. Harrison Community Library",
+                "address": "1313 New Bern Avenue, Raleigh, NC",
+                "url": "https://www.wake.gov/events/ornament-extravaganza-0",
+                "cost": "Free",
+                "lat": 35.7802238894367,
+                "lon": -78.6182815035049,
+                "ages": "All Ages",
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "wake-county",
+                "dropIn": false
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Lake Benson Park"
+            },
+            {
+              "start": "09:30",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Lake Benson Park"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Explore garden paths and forest trails",
+          "main": {
+            "ref": "place:nc-botanical-garden",
+            "arrive": "09:30",
+            "leave": "12:00",
+            "also": [],
+            "why": "Your child explores the display gardens, then follows the nature trails into the forest behind them. {They} can stop to look at leaves, seeds and bugs.",
+            "tips": [
+              "Bring water and a snack for a break on the trail.",
+              "Let your child choose which path to take at each turn.",
+              "Give a warning before leaving and pick one last thing to find on the way out."
+            ],
+            "interests": [
+              "nature",
+              "science"
+            ],
+            "area": "chapel-hill",
+            "outdoor": true,
+            "source": {
+              "kind": "garden",
+              "title": "NC Botanical Garden",
+              "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+              "lat": 35.9011,
+              "lon": -79.0319,
+              "url": "https://ncbg.unc.edu/visit/",
+              "amenities": [
+                "garden",
+                "nature",
+                "restroom"
+              ],
+              "indoor": false,
+              "area": "chapel-hill",
+              "cost": "Free",
+              "note": "Free. Display gardens, and nature trails through the forest behind them."
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:30",
+              "leave": "13:00",
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6af41b7ef2c1c203756c96e4:2026-12-13T11:30:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cinderella",
+                    "start": "2026-12-13T11:30:00",
+                    "end": "2026-12-13T13:00:00",
+                    "venue": "Raleigh Little Theatre",
+                    "address": "301 Pogue St, Raleigh, NC 27607",
+                    "url": "https://www.facebook.com/events/1824361065279078/1824361095279075",
+                    "cost": null,
+                    "lat": 35.791719,
+                    "lon": -78.6688599,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": true,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "why": "Start with the carousel, train and playground at Pullen Park. Then watch the Cinderella musical at Raleigh Little Theatre at 11:30 am.",
+              "tips": [
+                "Snack at the park before the show.",
+                "Visit the restroom before the show begins."
+              ],
+              "interests": [
+                "vehicles",
+                "stories",
+                "music"
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:maplewood-park",
+              "arrive": "12:30",
+              "leave": "15:00",
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:6a90c40cb189817c0e8641a5:2026-12-13T13:00:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Second Sundays: Open Studio",
+                    "start": "2026-12-13T13:00:00",
+                    "end": "2026-12-13T15:00:00",
+                    "venue": "Nasher Museum of Art at Duke University",
+                    "address": "2001 Campus Dr, Durham, NC 27705",
+                    "url": "https://nasher.duke.edu/event/open-studio-dec-13/",
+                    "cost": null,
+                    "lat": 35.998994,
+                    "lon": -78.929035,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "why": "Play at Maplewood Park, then make art at Second Sundays: Open Studio at the Nasher Museum at 1:00 pm.",
+              "tips": [
+                "Eat lunch before you go.",
+                "Let your child choose a project and work at {their} own pace."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Maplewood Park",
+                "address": "1530 Chapel Hill Rd, Durham, NC",
+                "lat": 35.9938175,
+                "lon": -78.9220225,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Maplewood-Park-45",
+                "amenities": [
+                  "playground"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-13",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "also": [],
+              "why": "Walk the self-led StoryWalk loop and read the story one page at a time. {They} can stop as long as {they} like{s} at each page.",
+              "tips": [
+                "Let your child run ahead to find the next page.",
+                "Bring a snack for the playground afterward."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-13T08:00:00",
+                "end": "2026-12-13T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to NC Botanical Garden"
+            },
+            {
+              "start": "09:30",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "NC Botanical Garden"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.576Z",
+    "forecast": "none",
+    "weather": null,
+    "hidden": []
+  }
+}

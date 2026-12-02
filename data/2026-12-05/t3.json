@@ -1,0 +1,2078 @@
+{
+  "date": "2026-12-05",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:20:35.195Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Meet Santa in the old mill and make a holiday craft",
+          "main": {
+            "ref": "event:wake-parks:9474",
+            "arrive": "09:50",
+            "leave": "12:00",
+            "why": "Your child meets Santa inside the historic gristmill at Historic Yates Mill County Park and can make a holiday craft. The visit is free and ends in time for lunch and nap.",
+            "tips": [
+              "Bring your own phone or camera. Volunteers can take the photo.",
+              "Talk about Santa on the drive so the visit feels familiar.",
+              "Pack a snack for the car so lunch and nap go smoothly."
+            ],
+            "interests": [
+              "art",
+              "nature"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Meet Santa at Yates Mill (morning)",
+              "start": "2026-12-05T10:00:00",
+              "end": "2026-12-05T12:00:00",
+              "venue": "Historic Yates Mill County Park",
+              "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+              "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+              "cost": "Free",
+              "lat": 35.72157134974476,
+              "lon": -78.68526087901417,
+              "ages": null,
+              "registration": false,
+              "indoor": false,
+              "area": "raleigh",
+              "source": "wake-parks",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6a90c82d5d87dc21d53db18d:2026-12-05T09:00:00",
+              "arrive": "09:00",
+              "leave": "11:45",
+              "why": "Your child walks among dinosaurs, sea creatures and Ice Age giants at Jurassic Quest, then runs at Kentwood Park before lunch and nap.",
+              "tips": [
+                "Let {them} pick a favorite dinosaur and roar like it.",
+                "Say the park is next so leaving feels easy."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:kentwood-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Kentwood Park",
+                    "address": "4531 Kaplan Drive, Raleigh, NC 27606",
+                    "lat": 35.7757,
+                    "lon": -78.69608,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/kentwood-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-05T09:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:50",
+              "why": "Your child glides on the outdoor rink at Little Fentonian Skate the Square, a session for kids under 7 and their parents, then plays at Lion's Park.",
+              "tips": [
+                "Tickets are bought in person at the rink.",
+                "Hold hands on the ice and go as slowly as {they} like{s}."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "10:00",
+              "leave": "11:40",
+              "why": "Your child joins the Early Childhood Drop-In at Hideaway Woods for sensory play, songs and stories, then runs at Rock Quarry Park. The program is included with museum admission.",
+              "tips": [
+                "Let {them} stay at each activity as long as {they} like{s}.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:rock-quarry-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rock Quarry Park",
+                    "address": "701 Stadium Dr, Durham, NC",
+                    "lat": 36.03166363636364,
+                    "lon": -78.90176545454545,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Historic Yates Mill County Park"
+            },
+            {
+              "start": "09:50",
+              "end": "12:00",
+              "kind": "outing",
+              "title": "Historic Yates Mill County Park"
+            },
+            {
+              "start": "12:00",
+              "end": "12:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:20",
+              "end": "12:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:50",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Hear carolers in an old hotel, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6b00b9e1a99e45469766db65:2026-12-05T14:00:00",
+            "arrive": "14:00",
+            "leave": "16:30",
+            "why": "After quiet time, your child sees the historic Page-Walker hotel dressed for the holidays at Victorian Christmas, with carolers in Dickensian costume, then runs at Urban Park.",
+            "tips": [
+              "Let {them} look and listen as long as {they} like{s}, then move on.",
+              "Bring a snack and a warm layer for the park.",
+              "Tell {them} the playground is next so leaving feels easy."
+            ],
+            "interests": [
+              "music",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:urban-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Urban Park",
+                  "address": "414 E Chatham Street, Cary, NC",
+                  "lat": 35.788329964555295,
+                  "lon": -78.77140766773927,
+                  "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/urban-park",
+                  "amenities": [
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Victorian Christmas at the Page-Walker",
+              "start": "2026-12-05T14:00:00",
+              "end": "2026-12-05T17:00:00",
+              "venue": "Friends of the Page-Walker",
+              "address": "119 Ambassador Loop, Cary, NC 27513",
+              "url": "https://www.facebook.com/events/1687257786523058",
+              "cost": null,
+              "lat": 35.788772,
+              "lon": -78.7794104,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:00",
+              "leave": "16:30",
+              "why": "After quiet time, your child can ride the carousel and train, watch the boats and play on the playground at Pullen Park Amusements.",
+              "tips": [
+                "Pick one ride first and let {them} choose the next.",
+                "Bring a snack for a break between rides."
+              ],
+              "interests": [
+                "vehicles",
+                "water",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a329362394e82de7027805:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "why": "Your child builds and plays in the Nature PlaySpace at Prairie Ridge Ecostation with a Museum play facilitator and special materials.",
+              "tips": [
+                "Wear clothes that can get dirty.",
+                "Let {them} choose what to build."
+              ],
+              "interests": [
+                "nature",
+                "art",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Play Day",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1697 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1563039434829867/1624087275391749",
+                "cost": "This free, drop-in event runs from 10:00 am to 12:00 pm",
+                "lat": 35.8069733,
+                "lon": -78.715012,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "10:00",
+              "leave": "11:40",
+              "why": "Your child joins the Early Childhood Drop-In at Hideaway Woods for sensory play, songs and stories, then runs at Rock Quarry Park. The program is included with museum admission.",
+              "tips": [
+                "Let {them} stay at each activity as long as {they} like{s}.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:rock-quarry-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rock Quarry Park",
+                    "address": "701 Stadium Dr, Durham, NC",
+                    "lat": 36.03166363636364,
+                    "lon": -78.90176545454545,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:40",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:40",
+              "end": "14:00",
+              "kind": "travel",
+              "title": "Drive to Friends of the Page-Walker"
+            },
+            {
+              "start": "14:00",
+              "end": "16:30",
+              "kind": "outing",
+              "title": "Friends of the Page-Walker"
+            },
+            {
+              "start": "16:30",
+              "end": "16:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Jump and sing along to a story, then play outside",
+          "main": {
+            "ref": "event:macaroni-kid:6aa92d09fa2f20338b93e93b:2026-12-05T09:00:00",
+            "arrive": "08:55",
+            "leave": "11:45",
+            "why": "Your child jumps, hears a story and sings at Little Leapers at Sky Zone, then runs at Westover Park.",
+            "tips": [
+              "Let {them} jump first and settle for the story when {they} {is} ready.",
+              "Bring a snack for the park.",
+              "Say the playground is next so leaving the trampolines feels easy."
+            ],
+            "interests": [
+              "movement",
+              "stories",
+              "music"
+            ],
+            "also": [
+              {
+                "ref": "place:westover-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Westover Park",
+                  "address": "1900 Maryland Ave, Durham, NC",
+                  "lat": 36.02501,
+                  "lon": -78.9217725,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Westover-Park-78",
+                  "amenities": [
+                    "playground",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "durham",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Little Leapers : Jump, Read & Sing",
+              "start": "2026-12-05T09:00:00",
+              "end": "2026-12-05T11:00:00",
+              "venue": "Sky Zone - Durham",
+              "address": "1720 Guess Rd, Durham, NC 27701",
+              "url": "https://www.facebook.com/events/1098732375553234/1098732525553219",
+              "cost": null,
+              "lat": 36.0203382,
+              "lon": -78.91395039999999,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "durham",
+              "source": "macaroni-kid",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:50",
+              "why": "Your child glides on the outdoor rink at Little Fentonian Skate the Square, a session for kids under 7 and their parents, then plays at Lion's Park.",
+              "tips": [
+                "Tickets are bought in person at the rink.",
+                "Hold hands on the ice and go as slowly as {they} like{s}."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a329362394e82de7027805:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "why": "Your child builds and plays in the Nature PlaySpace at Prairie Ridge Ecostation with a Museum play facilitator and special materials.",
+              "tips": [
+                "Wear clothes that can get dirty.",
+                "Let {them} choose what to build."
+              ],
+              "interests": [
+                "nature",
+                "art",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Play Day",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1697 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1563039434829867/1624087275391749",
+                "cost": "This free, drop-in event runs from 10:00 am to 12:00 pm",
+                "lat": 35.8069733,
+                "lon": -78.715012,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a90c82fcdca4b876a0ceb11:2026-12-05T12:00:00",
+              "arrive": "12:00",
+              "leave": "14:30",
+              "why": "Your child sees dinosaurs, sea creatures and Ice Age giants at Jurassic Quest, then plays at Kentwood Park.",
+              "tips": [
+                "Let {them} pick a favorite dinosaur and roar like it.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:kentwood-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Kentwood Park",
+                    "address": "4531 Kaplan Drive, Raleigh, NC 27606",
+                    "lat": 35.7757,
+                    "lon": -78.69608,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/kentwood-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-05T12:00:00",
+                "end": "2026-12-05T15:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:15",
+              "end": "08:35",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "08:35",
+              "end": "08:55",
+              "kind": "travel",
+              "title": "Drive to Sky Zone - Durham"
+            },
+            {
+              "start": "08:55",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Little Leapers : Jump, Read & Sing"
+            },
+            {
+              "start": "11:00",
+              "end": "11:10",
+              "kind": "travel",
+              "title": "Drive to Westover Park"
+            },
+            {
+              "start": "11:10",
+              "end": "11:45",
+              "kind": "outing",
+              "title": "Westover Park"
+            },
+            {
+              "start": "11:45",
+              "end": "12:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:05",
+              "end": "12:35",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:35",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T11:04:40.149Z",
+      "reason": "With a 76% chance of rain, each main outing is now an indoor library, and the earlier outdoor mains moved down to the alternatives.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Saturday",
+        "tempF": 71,
+        "precipProbability": 76,
+        "shortForecast": "Rain Showers",
+        "windMph": 12,
+        "windFrom": "W",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "06:00",
+            "tempF": 63,
+            "pop": 76,
+            "cloud": 85
+          },
+          {
+            "t": "07:00",
+            "tempF": 63,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "08:00",
+            "tempF": 64,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "09:00",
+            "tempF": 65,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "10:00",
+            "tempF": 66,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "11:00",
+            "tempF": 67,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "12:00",
+            "tempF": 68,
+            "pop": 29,
+            "cloud": 74
+          },
+          {
+            "t": "13:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "14:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "15:00",
+            "tempF": 70,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 10,
+            "cloud": 41
+          },
+          {
+            "t": "17:00",
+            "tempF": 66,
+            "pop": 10,
+            "cloud": 41
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Pick out picture books in the children's area",
+          "main": {
+            "ref": "place:green-road-community-library",
+            "arrive": "09:30",
+            "leave": "11:15",
+            "why": "Your child browses the books and settles into the children's area at Green Road Community Library. It's a calm morning that ends in time for lunch and nap.",
+            "tips": [
+              "Let {them} pick a few books to carry to a cozy spot.",
+              "Bring a small snack for the car ride home.",
+              "Say one last book, then it's time for lunch, so leaving feels easy."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "Green Road Community Library",
+              "address": "4101 Green Road, Raleigh, NC",
+              "lat": 35.8393031103746,
+              "lon": -78.5919233951002,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "raleigh",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:9474",
+              "arrive": "09:50",
+              "leave": "12:00",
+              "why": "Your child meets Santa inside the historic gristmill at Historic Yates Mill County Park and can make a holiday craft. The visit is free and ends in time for lunch and nap.",
+              "tips": [
+                "Bring your own phone or camera. Volunteers can take the photo.",
+                "Talk about Santa on the drive so the visit feels familiar.",
+                "Pack a snack for the car so lunch and nap go smoothly."
+              ],
+              "interests": [
+                "art",
+                "nature"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Meet Santa at Yates Mill (morning)",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Historic Yates Mill County Park",
+                "address": "4620 Lake Wheeler Rd., Raleigh, NC  27603",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/meet-santa-at-yates-mill-morning/9474?locale=en-US",
+                "cost": "Free",
+                "lat": 35.72157134974476,
+                "lon": -78.68526087901417,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "wake-parks",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a90c82d5d87dc21d53db18d:2026-12-05T09:00:00",
+              "arrive": "09:00",
+              "leave": "11:45",
+              "why": "Your child walks among dinosaurs, sea creatures and Ice Age giants at Jurassic Quest, then runs at Kentwood Park before lunch and nap.",
+              "tips": [
+                "Let {them} pick a favorite dinosaur and roar like it.",
+                "Say the park is next so leaving feels easy."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:kentwood-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Kentwood Park",
+                    "address": "4531 Kaplan Drive, Raleigh, NC 27606",
+                    "lat": 35.7757,
+                    "lon": -78.69608,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/kentwood-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-05T09:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:50",
+              "why": "Your child glides on the outdoor rink at Little Fentonian Skate the Square, a session for kids under 7 and their parents, then plays at Lion's Park.",
+              "tips": [
+                "Tickets are bought in person at the rink.",
+                "Hold hands on the ice and go as slowly as {they} like{s}."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "10:00",
+              "leave": "11:40",
+              "why": "Your child joins the Early Childhood Drop-In at Hideaway Woods for sensory play, songs and stories, then runs at Rock Quarry Park. The program is included with museum admission.",
+              "tips": [
+                "Let {them} stay at each activity as long as {they} like{s}.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:rock-quarry-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rock Quarry Park",
+                    "address": "701 Stadium Dr, Durham, NC",
+                    "lat": 36.03166363636364,
+                    "lon": -78.90176545454545,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Green Road Community Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:15",
+              "kind": "outing",
+              "title": "Green Road Community Library"
+            },
+            {
+              "start": "11:15",
+              "end": "11:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:35",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Read and explore the children's area at the library",
+          "main": {
+            "ref": "place:eva-perry-regional-library",
+            "arrive": "14:00",
+            "leave": "15:30",
+            "why": "After quiet time, your child looks through books and plays in the children's area at Eva Perry Regional Library. It's an easy, calm afternoon.",
+            "tips": [
+              "Let {them} choose a few books and read them in a cozy spot.",
+              "Bring a snack for after the visit.",
+              "Pick one book to check out so leaving feels easy."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "cary-apex",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "Eva Perry Regional Library",
+              "address": "2100 Shepherds Vineyard Drive, Apex, NC",
+              "lat": 35.7437832024768,
+              "lon": -78.8251607833066,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "cary-apex",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6b00b9e1a99e45469766db65:2026-12-05T14:00:00",
+              "arrive": "14:00",
+              "leave": "16:30",
+              "why": "After quiet time, your child sees the historic Page-Walker hotel dressed for the holidays at Victorian Christmas, with carolers in Dickensian costume, then runs at Urban Park.",
+              "tips": [
+                "Let {them} look and listen as long as {they} like{s}, then move on.",
+                "Bring a snack and a warm layer for the park.",
+                "Tell {them} the playground is next so leaving feels easy."
+              ],
+              "interests": [
+                "music",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:urban-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Urban Park",
+                    "address": "414 E Chatham Street, Cary, NC",
+                    "lat": 35.788329964555295,
+                    "lon": -78.77140766773927,
+                    "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/urban-park",
+                    "amenities": [
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Victorian Christmas at the Page-Walker",
+                "start": "2026-12-05T14:00:00",
+                "end": "2026-12-05T17:00:00",
+                "venue": "Friends of the Page-Walker",
+                "address": "119 Ambassador Loop, Cary, NC 27513",
+                "url": "https://www.facebook.com/events/1687257786523058",
+                "cost": null,
+                "lat": 35.788772,
+                "lon": -78.7794104,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "14:00",
+              "leave": "16:30",
+              "why": "After quiet time, your child can ride the carousel and train, watch the boats and play on the playground at Pullen Park Amusements.",
+              "tips": [
+                "Pick one ride first and let {them} choose the next.",
+                "Bring a snack for a break between rides."
+              ],
+              "interests": [
+                "vehicles",
+                "water",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a329362394e82de7027805:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "why": "Your child builds and plays in the Nature PlaySpace at Prairie Ridge Ecostation with a Museum play facilitator and special materials.",
+              "tips": [
+                "Wear clothes that can get dirty.",
+                "Let {them} choose what to build."
+              ],
+              "interests": [
+                "nature",
+                "art",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Play Day",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1697 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1563039434829867/1624087275391749",
+                "cost": "This free, drop-in event runs from 10:00 am to 12:00 pm",
+                "lat": 35.8069733,
+                "lon": -78.715012,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:weekly:mols-early-childhood:2026-12-05",
+              "arrive": "10:00",
+              "leave": "11:40",
+              "why": "Your child joins the Early Childhood Drop-In at Hideaway Woods for sensory play, songs and stories, then runs at Rock Quarry Park. The program is included with museum admission.",
+              "tips": [
+                "Let {them} stay at each activity as long as {they} like{s}.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "nature",
+                "music",
+                "stories"
+              ],
+              "also": [
+                {
+                  "ref": "place:rock-quarry-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Rock Quarry Park",
+                    "address": "701 Stadium Dr, Durham, NC",
+                    "lat": 36.03166363636364,
+                    "lon": -78.90176545454545,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+                    "amenities": [
+                      "playground",
+                      "splashpad",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Early Childhood Drop-In",
+                "start": "2026-12-05T09:30:00",
+                "end": "2026-12-05T11:30:00",
+                "venue": "Hideaway Woods, Museum of Life and Science",
+                "address": "433 W Murray Ave, Durham, NC 27704",
+                "url": "https://www.lifeandscience.org/learn/drop-in-programs/",
+                "cost": "Included with museum admission",
+                "lat": 36.0294,
+                "lon": -78.8993,
+                "ages": "young children and their caregivers",
+                "registration": false,
+                "indoor": false,
+                "area": "durham",
+                "source": "weekly",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:40",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:40",
+              "end": "14:00",
+              "kind": "travel",
+              "title": "Drive to Eva Perry Regional Library"
+            },
+            {
+              "start": "14:00",
+              "end": "15:30",
+              "kind": "outing",
+              "title": "Eva Perry Regional Library"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "15:50",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Pick out your own books at the library",
+          "main": {
+            "ref": "place:north-regional-library",
+            "arrive": "10:00",
+            "leave": "11:30",
+            "why": "Your child explores the shelves and the children's area at North Regional Library and picks books to look at together.",
+            "tips": [
+              "Let {them} choose the books and turn the pages.",
+              "Bring a snack for after the visit.",
+              "Check out one favorite book to take home so leaving feels easy."
+            ],
+            "interests": [
+              "stories"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "library",
+              "title": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "url": null,
+              "amenities": [
+                "books",
+                "children’s area"
+              ],
+              "indoor": true,
+              "area": "north-raleigh",
+              "hours": {
+                "sun": "1 p.m. - 5 p.m.",
+                "mon": "9 a.m. - 9 p.m.",
+                "tue": "9 a.m. - 9 p.m.",
+                "wed": "9 a.m. - 9 p.m.",
+                "thu": "9 a.m. - 9 p.m.",
+                "fri": "9 a.m. - 6 p.m.",
+                "sat": "9 a.m. - 6 p.m."
+              },
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6aa92d09fa2f20338b93e93b:2026-12-05T09:00:00",
+              "arrive": "08:55",
+              "leave": "11:45",
+              "why": "Your child jumps, hears a story and sings at Little Leapers at Sky Zone, then runs at Westover Park.",
+              "tips": [
+                "Let {them} jump first and settle for the story when {they} {is} ready.",
+                "Bring a snack for the park.",
+                "Say the playground is next so leaving the trampolines feels easy."
+              ],
+              "interests": [
+                "movement",
+                "stories",
+                "music"
+              ],
+              "also": [
+                {
+                  "ref": "place:westover-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Westover Park",
+                    "address": "1900 Maryland Ave, Durham, NC",
+                    "lat": 36.02501,
+                    "lon": -78.9217725,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Westover-Park-78",
+                    "amenities": [
+                      "playground",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "durham",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Leapers",
+                "start": "2026-12-05T09:00:00",
+                "end": "2026-12-05T10:30:00",
+                "venue": "Sky Zone - Durham",
+                "address": "1720 Guess Rd Suite 90, Durham, NC 27701",
+                "url": "https://www.skyzone.com/durham/programs/little-leapers/",
+                "cost": null,
+                "lat": 36.0211686,
+                "lon": -78.9131768,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "durham",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ac2e040afa7494c51ac97f8:2026-12-05T10:00:00",
+              "arrive": "09:50",
+              "leave": "11:50",
+              "why": "Your child glides on the outdoor rink at Little Fentonian Skate the Square, a session for kids under 7 and their parents, then plays at Lion's Park.",
+              "tips": [
+                "Tickets are bought in person at the rink.",
+                "Hold hands on the ice and go as slowly as {they} like{s}."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:lion-s-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Lion's Park",
+                    "address": "815 Tanglewood Drive, Cary, NC",
+                    "lat": 35.77424041224595,
+                    "lon": -78.76884109221454,
+                    "url": "https://www.carync.gov/recreation-enjoyment/parks-greenways-environment/parks/lions-park",
+                    "amenities": [
+                      "playground",
+                      "restroom"
+                    ],
+                    "indoor": false,
+                    "area": "cary-apex",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Little Fentonian Skate the Square",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T11:00:00",
+                "venue": "Skate the Square",
+                "address": "201 Fenton Gtwy Dr, Cary, NC 27511",
+                "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2026-12-05/",
+                "cost": "Please remember that tickets must be purchased in person for children to receive the exclusive event discount: Adult tickets are $18, and Child tickets are $12",
+                "lat": 35.7799271,
+                "lon": -78.75655429999999,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "cary-apex",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:69a329362394e82de7027805:2026-12-05T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:00",
+              "why": "Your child builds and plays in the Nature PlaySpace at Prairie Ridge Ecostation with a Museum play facilitator and special materials.",
+              "tips": [
+                "Wear clothes that can get dirty.",
+                "Let {them} choose what to build."
+              ],
+              "interests": [
+                "nature",
+                "art",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Nature Play Day",
+                "start": "2026-12-05T10:00:00",
+                "end": "2026-12-05T12:00:00",
+                "venue": "Prairie Ridge Ecostation",
+                "address": "1697 Gold Star Dr, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1563039434829867/1624087275391749",
+                "cost": "This free, drop-in event runs from 10:00 am to 12:00 pm",
+                "lat": 35.8069733,
+                "lon": -78.715012,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a90c82fcdca4b876a0ceb11:2026-12-05T12:00:00",
+              "arrive": "12:00",
+              "leave": "14:30",
+              "why": "Your child sees dinosaurs, sea creatures and Ice Age giants at Jurassic Quest, then plays at Kentwood Park.",
+              "tips": [
+                "Let {them} pick a favorite dinosaur and roar like it.",
+                "Bring a snack for the park."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:kentwood-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Kentwood Park",
+                    "address": "4531 Kaplan Drive, Raleigh, NC 27606",
+                    "lat": 35.7757,
+                    "lon": -78.69608,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/kentwood-park",
+                    "amenities": [
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-05T12:00:00",
+                "end": "2026-12-05T15:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "10:00",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:20",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "plan": "nap",
+          "message": "Meet Santa at Yates Mill (morning) is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "quiet",
+          "message": "Victorian Christmas at the Page-Walker is outdoors and the forecast is now 76% chance of rain"
+        },
+        {
+          "plan": "no-nap",
+          "message": "Little Leapers : Jump, Read & Sing is outdoors and the forecast is now 76% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.430Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Saturday",
+      "tempF": 75,
+      "precipProbability": 78,
+      "shortForecast": "Showers And Thunderstorms then Partly Sunny",
+      "windMph": 6,
+      "windFrom": "W",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "06:00",
+          "tempF": 63,
+          "pop": 78,
+          "cloud": 86
+        },
+        {
+          "t": "07:00",
+          "tempF": 63,
+          "pop": 6,
+          "cloud": 76
+        },
+        {
+          "t": "08:00",
+          "tempF": 64,
+          "pop": 6,
+          "cloud": 71
+        },
+        {
+          "t": "09:00",
+          "tempF": 65,
+          "pop": 6,
+          "cloud": 65
+        },
+        {
+          "t": "10:00",
+          "tempF": 67,
+          "pop": 6,
+          "cloud": 60
+        },
+        {
+          "t": "11:00",
+          "tempF": 69,
+          "pop": 6,
+          "cloud": 57
+        },
+        {
+          "t": "12:00",
+          "tempF": 72,
+          "pop": 6,
+          "cloud": 55
+        },
+        {
+          "t": "13:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "14:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 52
+        },
+        {
+          "t": "15:00",
+          "tempF": 74,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "16:00",
+          "tempF": 73,
+          "pop": 3,
+          "cloud": 51
+        },
+        {
+          "t": "17:00",
+          "tempF": 69,
+          "pop": 3,
+          "cloud": 54
+        },
+        {
+          "t": "18:00",
+          "tempF": 65,
+          "pop": 3,
+          "cloud": 56
+        },
+        {
+          "t": "19:00",
+          "tempF": 62,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "20:00",
+          "tempF": 61,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "21:00",
+          "tempF": 60,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "22:00",
+          "tempF": 59,
+          "pop": 1,
+          "cloud": 59
+        },
+        {
+          "t": "23:00",
+          "tempF": 58,
+          "pop": 1,
+          "cloud": 59
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-06",
+  "band": "t3",
+  "versions": [
+    {
+      "at": "2026-11-28T19:22:42.747Z",
+      "reason": null,
+      "forecast": "none",
+      "weather": null,
+      "plans": [
+        {
+          "nap": "nap",
+          "napLabel": "Nap, 1 to 2:30",
+          "headline": "Decorate holiday cookies, then play at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6af16abc6d4092bf8d6ecf09:2026-12-06T10:00:00",
+            "arrive": "10:00",
+            "leave": "12:10",
+            "also": [
+              {
+                "ref": "place:c-m-herndon-park",
+                "source": {
+                  "kind": "park",
+                  "title": "C.M. Herndon Park",
+                  "address": "511 Scott King Rd, Durham, NC",
+                  "lat": 35.87651,
+                  "lon": -78.93593500000001,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                  "amenities": [
+                    "playground",
+                    "picnic-shelter",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "north-raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "Your 3-year-old decorates holiday cookies at For Garden's Sake, then runs off energy at C.M. Herndon Park before lunch and the nap.",
+            "tips": [
+              "Eat a small snack first so tasting does not replace the decorating.",
+              "Let your child pick the sprinkles and decide when the cookie is done.",
+              "Head home right after the park so you are back well before nap."
+            ],
+            "interests": [
+              "art",
+              "movement"
+            ],
+            "area": "north-raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Holiday Cookie Decorating",
+              "start": "2026-12-06T10:00:00",
+              "end": "2026-12-06T17:00:00",
+              "venue": "For Garden's Sake",
+              "address": "9197 NC-751, Durham, NC 27713",
+              "url": "https://www.facebook.com/events/1743141514481551/1743141524481550",
+              "cost": "Holiday Cookie Decorating Join us for a day of holiday cheer at our Holiday Cookie Decorating event! Enjoy FREE admission and onsite parking as you immerse yourself in festive music and family traditions",
+              "lat": 35.8648218,
+              "lon": -78.9478642,
+              "ages": null,
+              "registration": null,
+              "indoor": false,
+              "area": "north-raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:sears-farm-road-park",
+              "arrive": "10:30",
+              "leave": "11:45",
+              "why": "A relaxed morning of open play for your 3-year-old, with time to get home for lunch before the nap.",
+              "tips": [
+                "Bring a water bottle and a snack.",
+                "Give a five-minute warning before leaving."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Sears Farm Road Park",
+                "address": "5077 Sears Farm Road, Cary, NC",
+                "lat": 35.79772786523622,
+                "lon": -78.88310988522716,
+                "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:durham-central-park",
+              "arrive": "10:30",
+              "leave": "11:45",
+              "why": "Your 3-year-old gets free play in Durham, with plenty of time to be home for lunch and the nap.",
+              "tips": [
+                "Pack a snack and a water bottle.",
+                "Let your child pick the last thing to do before leaving."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Durham Central Park",
+                "address": "501 Foster St, Durham, NC",
+                "lat": 36.0006525,
+                "lon": -78.90071999999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Durham-Central-Park-18",
+                "amenities": [
+                  "playground",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to For Garden's Sake"
+            },
+            {
+              "start": "10:00",
+              "end": "12:10",
+              "kind": "outing",
+              "title": "For Garden's Sake",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "12:10",
+              "end": "12:30",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:30",
+              "end": "12:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:30",
+              "end": "14:50",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:50",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "quiet",
+          "napLabel": "Quiet time, no sleep",
+          "headline": "Ride a fire truck, then play in the park",
+          "main": {
+            "ref": "event:totc:372394:2026-12-06",
+            "arrive": "14:15",
+            "leave": "16:00",
+            "also": [
+              {
+                "ref": "place:durham-central-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Durham Central Park",
+                  "address": "501 Foster St, Durham, NC",
+                  "lat": 36.0006525,
+                  "lon": -78.90071999999999,
+                  "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Durham-Central-Park-18",
+                  "amenities": [
+                    "playground",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "durham",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "why": "After quiet time, your 3-year-old gets a fire truck ride with Toys and Books for Rides, then plays at Durham Central Park.",
+            "tips": [
+              "Talk about fire trucks on the drive so your child knows what to expect.",
+              "Bring a snack for the park.",
+              "Say goodbye to the truck, then head to the park together."
+            ],
+            "interests": [
+              "vehicles",
+              "movement"
+            ],
+            "area": "durham",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Donate a toy or book and get a ride on a Durham Fire Department fire truck Dec. 6",
+              "start": "2026-12-06T12:00:00",
+              "end": "2026-12-06T16:00:00",
+              "venue": "501 Foster Street, Durham",
+              "address": "501 Foster Street, Durham, NC",
+              "url": "https://triangleonthecheap.com/durham-fire-department-donation-ride/",
+              "cost": "Free",
+              "lat": 36.000237187707,
+              "lon": -78.901584057214,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "durham",
+              "source": "totc",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:c-m-herndon-park",
+              "arrive": "14:00",
+              "leave": "15:30",
+              "why": "An easy afternoon of open play after quiet time for your 3-year-old.",
+              "tips": [
+                "Bring water and a snack.",
+                "Plan a short walk to end the visit calmly."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "C.M. Herndon Park",
+                "address": "511 Scott King Rd, Durham, NC",
+                "lat": 35.87651,
+                "lon": -78.93593500000001,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:sears-farm-road-park",
+              "arrive": "14:00",
+              "leave": "15:30",
+              "why": "Your 3-year-old can run and explore at {their} own pace after quiet time.",
+              "tips": [
+                "Bring a snack and water.",
+                "Let {them} choose the last activity before you go."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "cary-apex",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Sears Farm Road Park",
+                "address": "5077 Sears Farm Road, Cary, NC",
+                "lat": 35.79772786523622,
+                "lon": -78.88310988522716,
+                "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "cary-apex",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:45",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:45",
+              "end": "12:15",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:15",
+              "end": "13:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "13:00",
+              "end": "13:45",
+              "kind": "quiet",
+              "title": "Quiet time",
+              "detail": "Books or quiet play in their room."
+            },
+            {
+              "start": "13:45",
+              "end": "13:55",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "13:55",
+              "end": "14:15",
+              "kind": "travel",
+              "title": "Drive to 501 Foster Street, Durham"
+            },
+            {
+              "start": "14:15",
+              "end": "16:00",
+              "kind": "outing",
+              "title": "501 Foster Street, Durham"
+            },
+            {
+              "start": "16:00",
+              "end": "16:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "no-nap",
+          "napLabel": "No nap",
+          "headline": "Play outside, then paint at Cheers N Paint",
+          "main": {
+            "ref": "place:sears-farm-road-park",
+            "arrive": "10:30",
+            "leave": "12:15",
+            "also": [
+              {
+                "ref": "event:macaroni-kid:6ad35146d2303854f188fc15:2026-12-06T11:00:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "start": "2026-12-06T11:00:00",
+                  "end": "2026-12-06T13:00:00",
+                  "venue": "2773 NC-55",
+                  "address": "2773 NC-55, Cary, NC 27519",
+                  "url": "https://www.facebook.com/events/2238235413761559/2238235440428223",
+                  "cost": null,
+                  "lat": 35.7860518,
+                  "lon": -78.87316539999999,
+                  "ages": "Open Paint- Pick your Own Painting: Great for all ages",
+                  "registration": null,
+                  "indoor": null,
+                  "area": "cary-apex",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "why": "Your 3-year-old plays at Sears Farm Road Park first, then settles into the Open Paint event at Cheers N Paint.",
+            "tips": [
+              "Let {them} burn off energy at the park before the painting starts.",
+              "Bring a snack and wipes for paint hands.",
+              "Tell {them} the painting is next so leaving the park goes smoothly."
+            ],
+            "interests": [
+              "movement",
+              "art"
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Sears Farm Road Park",
+              "address": "5077 Sears Farm Road, Cary, NC",
+              "lat": 35.79772786523622,
+              "lon": -78.88310988522716,
+              "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/sears-farm-road-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter",
+                "restroom",
+                "greenway"
+              ],
+              "indoor": false,
+              "area": "cary-apex",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6af16abc6d4092bf8d6ecf09:2026-12-06T10:00:00",
+              "arrive": "10:00",
+              "leave": "12:10",
+              "also": [
+                {
+                  "ref": "place:c-m-herndon-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "C.M. Herndon Park",
+                    "address": "511 Scott King Rd, Durham, NC",
+                    "lat": 35.87651,
+                    "lon": -78.93593500000001,
+                    "url": "https://www.dprplaymore.org/Facilities/Facility/Details/CM-Herndon-Park-8",
+                    "amenities": [
+                      "playground",
+                      "picnic-shelter",
+                      "restroom",
+                      "greenway"
+                    ],
+                    "indoor": false,
+                    "area": "north-raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "why": "Your 3-year-old decorates holiday cookies at For Garden's Sake, then plays at C.M. Herndon Park.",
+              "tips": [
+                "Bring a snack for the park.",
+                "Let your child choose the sprinkles."
+              ],
+              "interests": [
+                "art",
+                "movement"
+              ],
+              "area": "north-raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Holiday Cookie Decorating",
+                "start": "2026-12-06T10:00:00",
+                "end": "2026-12-06T17:00:00",
+                "venue": "For Garden's Sake",
+                "address": "9197 NC-751, Durham, NC 27713",
+                "url": "https://www.facebook.com/events/1743141514481551/1743141524481550",
+                "cost": "Holiday Cookie Decorating Join us for a day of holiday cheer at our Holiday Cookie Decorating event! Enjoy FREE admission and onsite parking as you immerse yourself in festive music and family traditions",
+                "lat": 35.8648218,
+                "lon": -78.9478642,
+                "ages": null,
+                "registration": null,
+                "indoor": false,
+                "area": "north-raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:durham-central-park",
+              "arrive": "13:00",
+              "leave": "14:30",
+              "why": "A free-play afternoon in Durham for your 3-year-old, with time to run and explore.",
+              "tips": [
+                "Bring water and a snack.",
+                "Give a warning before leaving."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "durham",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Durham Central Park",
+                "address": "501 Foster St, Durham, NC",
+                "lat": 36.0006525,
+                "lon": -78.90071999999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Durham-Central-Park-18",
+                "amenities": [
+                  "playground",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:50",
+              "end": "10:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "10:10",
+              "end": "10:30",
+              "kind": "travel",
+              "title": "Drive to Sears Farm Road Park"
+            },
+            {
+              "start": "10:30",
+              "end": "10:50",
+              "kind": "outing",
+              "title": "Sears Farm Road Park",
+              "detail": "Pack a lunch to eat there."
+            },
+            {
+              "start": "10:50",
+              "end": "11:00",
+              "kind": "travel",
+              "title": "Drive to 2773 NC-55"
+            },
+            {
+              "start": "11:00",
+              "end": "12:15",
+              "kind": "outing",
+              "title": "Open Paint- Pick your Own Painting: Great for all ages"
+            },
+            {
+              "start": "12:15",
+              "end": "12:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "12:35",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.452Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Sunday",
+      "tempF": 68,
+      "precipProbability": 15,
+      "shortForecast": "Mostly Cloudy then Slight Chance Rain Showers",
+      "windMph": 6,
+      "windFrom": "E",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 53,
+          "pop": 1,
+          "cloud": 69
+        },
+        {
+          "t": "06:00",
+          "tempF": 53,
+          "pop": 1,
+          "cloud": 69
+        },
+        {
+          "t": "07:00",
+          "tempF": 53,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "08:00",
+          "tempF": 54,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "09:00",
+          "tempF": 55,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "10:00",
+          "tempF": 57,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "11:00",
+          "tempF": 60,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "12:00",
+          "tempF": 64,
+          "pop": 2,
+          "cloud": 76
+        },
+        {
+          "t": "13:00",
+          "tempF": 66,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "14:00",
+          "tempF": 67,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "15:00",
+          "tempF": 66,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "16:00",
+          "tempF": 65,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "17:00",
+          "tempF": 63,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "18:00",
+          "tempF": 61,
+          "pop": 15,
+          "cloud": 67
+        },
+        {
+          "t": "19:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "20:00",
+          "tempF": 58,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "21:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "22:00",
+          "tempF": 59,
+          "pop": 58,
+          "cloud": 89
+        },
+        {
+          "t": "23:00",
+          "tempF": 60,
+          "pop": 58,
+          "cloud": 89
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

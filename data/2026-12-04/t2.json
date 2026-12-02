@@ -1,0 +1,2233 @@
+{
+  "date": "2026-12-04",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-28T19:18:50.977Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Friday",
+        "tempF": 70,
+        "precipProbability": 43,
+        "shortForecast": "Chance Rain Showers",
+        "windMph": 8,
+        "windFrom": "S",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 50,
+            "pop": 8,
+            "cloud": 77
+          },
+          {
+            "t": "06:00",
+            "tempF": 50,
+            "pop": 8,
+            "cloud": 77
+          },
+          {
+            "t": "07:00",
+            "tempF": 51,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "08:00",
+            "tempF": 53,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "09:00",
+            "tempF": 57,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "10:00",
+            "tempF": 60,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "11:00",
+            "tempF": 63,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "12:00",
+            "tempF": 65,
+            "pop": 24,
+            "cloud": 73
+          },
+          {
+            "t": "13:00",
+            "tempF": 67,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "14:00",
+            "tempF": 68,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "15:00",
+            "tempF": 69,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "17:00",
+            "tempF": 68,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "18:00",
+            "tempF": 66,
+            "pop": 43,
+            "cloud": 66
+          },
+          {
+            "t": "19:00",
+            "tempF": 64,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "20:00",
+            "tempF": 63,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "21:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "22:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          },
+          {
+            "t": "23:00",
+            "tempF": 62,
+            "pop": 69,
+            "cloud": 84
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Hunt for winter insects in the garden",
+          "main": {
+            "ref": "place:beech-bluff-county-park",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your toddler plays at Beech Bluff County Park, then joins Budding Sprouts to learn where insects go in winter. It meets at the Harvest Hub. A family needs to sign up.",
+            "tips": [
+              "Play for about 20 minutes, then walk to the Harvest Hub before 10:00.",
+              "Let your child lead the search and point out what {they} find{s}.",
+              "Bring a snack for after the program."
+            ],
+            "interests": [
+              "nature",
+              "science",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:wake-parks:9458",
+                "source": {
+                  "kind": "event",
+                  "title": "Budding Sprouts: Where are the Insects?",
+                  "start": "2026-12-04T10:00:00",
+                  "end": "2026-12-04T11:00:00",
+                  "venue": "Beech Bluff County Park",
+                  "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                  "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                  "cost": "Free",
+                  "lat": 35.58537279715877,
+                  "lon": -78.6793341971644,
+                  "ages": "At least 2 but less than 6",
+                  "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                  "indoor": false,
+                  "area": "south-wake",
+                  "source": "wake-parks",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "south-wake",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Beech Bluff County Park",
+              "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+              "lat": 35.58537279715877,
+              "lon": -78.6793341971644,
+              "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+              "amenities": [
+                "playground",
+                "garden",
+                "greenway",
+                "restroom",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "south-wake",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:15",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:walltown-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your toddler plays at Walltown Park, then goes into the gym for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+              "tips": [
+                "Wear clothes that are easy to crawl in.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19841:2026-12-04",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T12:00:00",
+                    "venue": "Walltown Park Rec Ctr",
+                    "address": "1308 W Club Blvd, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "cost": null,
+                    "lat": 36.018264,
+                    "lon": -78.91403399999999,
+                    "ages": "0 - 4",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Walltown Park",
+                "address": "1308 W Club Blvd, Durham, NC",
+                "lat": 36.018264,
+                "lon": -78.91403399999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Walltown-Park-74",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": {
+            "ref": "event:wake:24991",
+            "arrive": "09:30",
+            "leave": "10:45",
+            "why": "Your toddler watches model trains travel through different scenes at North Regional Library.",
+            "tips": [
+              "Ask your child to point out each train as it passes.",
+              "Bring a snack for the car ride home."
+            ],
+            "interests": [
+              "vehicles"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-04T09:30:00-05:00",
+              "end": "2026-12-04T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-5",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Beech Bluff County Park"
+            },
+            {
+              "start": "09:30",
+              "end": "10:00",
+              "kind": "outing",
+              "title": "Beech Bluff County Park"
+            },
+            {
+              "start": "10:00",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "Budding Sprouts: Where are the Insects?"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "11:50",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:50",
+              "end": "12:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Walk among dinosaurs, then run at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6a90c82c6fe7a99e3f89d330:2026-12-04T15:00:00",
+            "arrive": "15:30",
+            "leave": "16:55",
+            "why": "Your toddler sees dinosaurs, prehistoric sea creatures and Ice Age giants at Jurassic Quest, then runs off steam at Method Community Park.",
+            "tips": [
+              "Ask your child to roar like {their} favorite dinosaur.",
+              "Plan to leave Jurassic Quest around 4:10 pm so the park has some daylight.",
+              "Pack a snack for the park."
+            ],
+            "interests": [
+              "dinosaurs",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "place:method-community-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Method Community Park",
+                  "address": "514 Method Rd, Raleigh, NC 27607",
+                  "lat": 35.79273,
+                  "lon": -78.69476,
+                  "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                  "amenities": [
+                    "community-center",
+                    "picnic-shelter",
+                    "courts",
+                    "fields",
+                    "playground"
+                  ],
+                  "indoor": false,
+                  "area": "raleigh",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+              "start": "2026-12-04T15:00:00",
+              "end": "2026-12-04T18:00:00",
+              "venue": "North Carolina State Fairgrounds",
+              "address": "4285 Trinity Rd, Raleigh, NC 27607",
+              "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+              "cost": null,
+              "lat": 35.7955567,
+              "lon": -78.7113889,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "raleigh",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:beech-bluff-county-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Beech Bluff County Park, then joins Budding Sprouts to learn where insects go in winter. A family needs to sign up.",
+              "tips": [
+                "Play for about 20 minutes, then walk to the Harvest Hub before 10:00.",
+                "Let your child lead the search."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9458",
+                  "source": {
+                    "kind": "event",
+                    "title": "Budding Sprouts: Where are the Insects?",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T11:00:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": "At least 2 but less than 6",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                "amenities": [
+                  "playground",
+                  "garden",
+                  "greenway",
+                  "restroom",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:walltown-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your toddler plays at Walltown Park, then goes into the gym for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+              "tips": [
+                "Wear clothes that are easy to crawl in.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19841:2026-12-04",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T12:00:00",
+                    "venue": "Walltown Park Rec Ctr",
+                    "address": "1308 W Club Blvd, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "cost": null,
+                    "lat": 36.018264,
+                    "lon": -78.91403399999999,
+                    "ages": "0 - 4",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Walltown Park",
+                "address": "1308 W Club Blvd, Durham, NC",
+                "lat": 36.018264,
+                "lon": -78.91403399999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Walltown-Park-74",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": {
+            "ref": "event:wake:24769",
+            "arrive": "15:55",
+            "leave": "16:30",
+            "why": "Your toddler watches a short Polar Express and Grinch show by teen actors at Oberlin Regional Library. A family needs to sign up.",
+            "tips": [
+              "Let your child sit on your lap for the show.",
+              "Bring a small snack for after."
+            ],
+            "interests": [
+              "stories",
+              "music"
+            ],
+            "also": [],
+            "area": "raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Raleigh Charter High School Children's Theater Performance",
+              "start": "2026-12-04T16:00:00-05:00",
+              "end": "2026-12-04T16:30:00-05:00",
+              "venue": "Oberlin Regional Library",
+              "address": "1930 Clark Ave., Raleigh, NC, 27605",
+              "url": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "cost": "Free",
+              "lat": 35.7898395688737,
+              "lon": -78.65822660779,
+              "ages": "All Ages",
+              "registration": "https://www.eventbrite.com/e/raleigh-charter-high-school-childrens-theater-performance-tickets-2004389057628",
+              "indoor": true,
+              "area": "raleigh",
+              "source": "wake-county",
+              "dropIn": false
+            }
+          },
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "15:10",
+              "end": "15:30",
+              "kind": "travel",
+              "title": "Drive to North Carolina State Fairgrounds"
+            },
+            {
+              "start": "15:30",
+              "end": "16:55",
+              "kind": "outing",
+              "title": "North Carolina State Fairgrounds"
+            },
+            {
+              "start": "16:55",
+              "end": "17:15",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:15",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Run at the park, then crawl through tunnels",
+          "main": {
+            "ref": "place:walltown-park",
+            "arrive": "09:30",
+            "leave": "11:20",
+            "why": "Your toddler plays at Walltown Park, then goes into the gym for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+            "tips": [
+              "Play for about 20 minutes, then head to the gym before 10:00.",
+              "Wear clothes that are easy to crawl in.",
+              "Give a ten minute warning before you leave."
+            ],
+            "interests": [
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:durham-rec:19841:2026-12-04",
+                "source": {
+                  "kind": "event",
+                  "title": "Total Tot Time",
+                  "start": "2026-12-04T10:00:00",
+                  "end": "2026-12-04T12:00:00",
+                  "venue": "Walltown Park Rec Ctr",
+                  "address": "1308 W Club Blvd, Durham, NC",
+                  "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                  "cost": null,
+                  "lat": 36.018264,
+                  "lon": -78.91403399999999,
+                  "ages": "0 - 4",
+                  "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                  "indoor": true,
+                  "area": "durham",
+                  "source": "durham-rec",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Walltown Park",
+              "address": "1308 W Club Blvd, Durham, NC",
+              "lat": 36.018264,
+              "lon": -78.91403399999999,
+              "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Walltown-Park-74",
+              "amenities": [
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "durham",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:beech-bluff-county-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Beech Bluff County Park, then joins Budding Sprouts to learn where insects go in winter. A family needs to sign up.",
+              "tips": [
+                "Play for about 20 minutes, then walk to the Harvest Hub before 10:00.",
+                "Let your child lead the search."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9458",
+                  "source": {
+                    "kind": "event",
+                    "title": "Budding Sprouts: Where are the Insects?",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T11:00:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": "At least 2 but less than 6",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                "amenities": [
+                  "playground",
+                  "garden",
+                  "greenway",
+                  "restroom",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a90c82fce226fb8f3f328cc:2026-12-04T13:00:00",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Your toddler sees dinosaurs, prehistoric sea creatures and Ice Age giants at Jurassic Quest, then runs at Method Community Park.",
+              "tips": [
+                "Ask your child to roar like {their} favorite dinosaur.",
+                "Leave Jurassic Quest by 3:45 pm so the park has some daylight."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:method-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Method Community Park",
+                    "address": "514 Method Rd, Raleigh, NC 27607",
+                    "lat": 35.79273,
+                    "lon": -78.69476,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                    "amenities": [
+                      "community-center",
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-04T13:00:00",
+                "end": "2026-12-04T16:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to Walltown Park"
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "outing",
+              "title": "Walltown Park"
+            },
+            {
+              "start": "09:50",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Walk to Walltown Park Rec Ctr"
+            },
+            {
+              "start": "10:00",
+              "end": "11:20",
+              "kind": "outing",
+              "title": "Total Tot Time"
+            },
+            {
+              "start": "11:20",
+              "end": "11:30",
+              "kind": "travel",
+              "title": "Walk back to the car"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[early-nap] alternative event:wake:24769: leaves 16:35, event ends 16:30"
+      ]
+    },
+    {
+      "at": "2026-12-01T11:05:01.310Z",
+      "reason": "With a 68% chance of rain, each day's main outing is now indoors: Snap Circuits at the Durham Main Library for the early nap, the Model Train Exhibit for the late nap, and Total Tot Time on its own for the short nap.",
+      "forecast": "nws",
+      "weather": {
+        "period": "Friday",
+        "tempF": 70,
+        "precipProbability": 68,
+        "shortForecast": "Rain Showers Likely",
+        "windMph": 7,
+        "windFrom": "S",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 53,
+            "pop": 19,
+            "cloud": 89
+          },
+          {
+            "t": "06:00",
+            "tempF": 53,
+            "pop": 19,
+            "cloud": 89
+          },
+          {
+            "t": "07:00",
+            "tempF": 54,
+            "pop": 27,
+            "cloud": 90
+          },
+          {
+            "t": "08:00",
+            "tempF": 56,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "09:00",
+            "tempF": 58,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "10:00",
+            "tempF": 60,
+            "pop": 27,
+            "cloud": 88
+          },
+          {
+            "t": "11:00",
+            "tempF": 63,
+            "pop": 27,
+            "cloud": 89
+          },
+          {
+            "t": "12:00",
+            "tempF": 65,
+            "pop": 27,
+            "cloud": 90
+          },
+          {
+            "t": "13:00",
+            "tempF": 68,
+            "pop": 68,
+            "cloud": 91
+          },
+          {
+            "t": "14:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 90
+          },
+          {
+            "t": "15:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 90
+          },
+          {
+            "t": "16:00",
+            "tempF": 69,
+            "pop": 68,
+            "cloud": 89
+          },
+          {
+            "t": "17:00",
+            "tempF": 68,
+            "pop": 68,
+            "cloud": 91
+          },
+          {
+            "t": "18:00",
+            "tempF": 67,
+            "pop": 68,
+            "cloud": 93
+          },
+          {
+            "t": "19:00",
+            "tempF": 65,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "20:00",
+            "tempF": 65,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "21:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "22:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          },
+          {
+            "t": "23:00",
+            "tempF": 64,
+            "pop": 85,
+            "cloud": 95
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Build little circuits at the library lab",
+          "main": {
+            "ref": "event:libcal:durham-county-library:17189142",
+            "arrive": "14:30",
+            "leave": "15:45",
+            "why": "Your toddler explores electricity with Snap Circuits in the Innovation Lab at Main Library. It is open to come and go, so stay as long as {they} like{s}.",
+            "tips": [
+              "Build one small circuit together and let your child try it.",
+              "Bring a snack for the ride home.",
+              "Give a ten minute warning before you leave."
+            ],
+            "interests": [
+              "science"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "This Week In the Lab: Snap Circuits",
+              "start": "2026-12-04T13:00:00",
+              "end": "2026-12-04T17:00:00",
+              "venue": "Main Library",
+              "address": "300 N. Roxboro St, Durham, NC",
+              "url": "https://durhamcountylibrary.libcal.com/event/17189142",
+              "cost": "Free",
+              "lat": 35.99490876306902,
+              "lon": -78.8964971677054,
+              "ages": "Adult, Elementary School, Emerging Adult: 18-24 Year Olds, High School, Intergenerational, Kindergarten, Middle School, Pre-School, Senior Citizen, Teen, Toddler, Tweens: 9-12 Year Olds, DPS",
+              "registration": false,
+              "indoor": true,
+              "area": "durham",
+              "source": "libcal",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:15",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:walltown-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your toddler plays at Walltown Park, then goes into the gym for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+              "tips": [
+                "Wear clothes that are easy to crawl in.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19841:2026-12-04",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T12:00:00",
+                    "venue": "Walltown Park Rec Ctr",
+                    "address": "1308 W Club Blvd, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "cost": null,
+                    "lat": 36.018264,
+                    "lon": -78.91403399999999,
+                    "ages": "0 - 4",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Walltown Park",
+                "address": "1308 W Club Blvd, Durham, NC",
+                "lat": 36.018264,
+                "lon": -78.91403399999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Walltown-Park-74",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake:24991",
+              "arrive": "09:30",
+              "leave": "10:45",
+              "why": "Your toddler watches model trains travel through different scenes at North Regional Library.",
+              "tips": [
+                "Ask your child to point out each train as it passes.",
+                "Bring a snack for the car ride home."
+              ],
+              "interests": [
+                "vehicles"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-04T09:30:00-05:00",
+                "end": "2026-12-04T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-5",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "11:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "11:15",
+              "end": "11:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "11:45",
+              "end": "12:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "14:10",
+              "end": "14:30",
+              "kind": "travel",
+              "title": "Drive to Main Library"
+            },
+            {
+              "start": "14:30",
+              "end": "15:45",
+              "kind": "outing",
+              "title": "Main Library"
+            },
+            {
+              "start": "15:45",
+              "end": "16:05",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "16:05",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Watch model trains roll through tiny towns",
+          "main": {
+            "ref": "event:wake:24991",
+            "arrive": "09:30",
+            "leave": "11:00",
+            "why": "Your toddler watches model trains travel through different scenes at the North Regional Library exhibit. Come and go as {they} like{s}.",
+            "tips": [
+              "Ask your child to point out each train as it passes.",
+              "Let {them} pick a favorite scene and stay there a while.",
+              "Bring a snack for the car ride home."
+            ],
+            "interests": [
+              "vehicles"
+            ],
+            "also": [],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Model Train Exhibit",
+              "start": "2026-12-04T09:30:00-05:00",
+              "end": "2026-12-04T12:30:00-05:00",
+              "venue": "North Regional Library",
+              "address": "7009 Harps Mill Road, Raleigh, NC",
+              "url": "https://www.wake.gov/events/model-train-exhibit-5",
+              "cost": "Free",
+              "lat": 35.880907380619,
+              "lon": -78.6281516610688,
+              "ages": "Young Children All Ages School-Age Children Teens",
+              "registration": null,
+              "indoor": true,
+              "area": "north-raleigh",
+              "source": "wake-county",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:beech-bluff-county-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Beech Bluff County Park, then joins Budding Sprouts to learn where insects go in winter. A family needs to sign up.",
+              "tips": [
+                "Play for about 20 minutes, then walk to the Harvest Hub before 10:00.",
+                "Let your child lead the search."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9458",
+                  "source": {
+                    "kind": "event",
+                    "title": "Budding Sprouts: Where are the Insects?",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T11:00:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": "At least 2 but less than 6",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                "amenities": [
+                  "playground",
+                  "garden",
+                  "greenway",
+                  "restroom",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "place:walltown-park",
+              "arrive": "09:30",
+              "leave": "11:45",
+              "why": "Your toddler plays at Walltown Park, then goes into the gym for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+              "tips": [
+                "Wear clothes that are easy to crawl in.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19841:2026-12-04",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T12:00:00",
+                    "venue": "Walltown Park Rec Ctr",
+                    "address": "1308 W Club Blvd, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "cost": null,
+                    "lat": 36.018264,
+                    "lon": -78.91403399999999,
+                    "ages": "0 - 4",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Walltown Park",
+                "address": "1308 W Club Blvd, Durham, NC",
+                "lat": 36.018264,
+                "lon": -78.91403399999999,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Walltown-Park-74",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "08:50",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "08:50",
+              "end": "09:10",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "travel",
+              "title": "Drive to North Regional Library"
+            },
+            {
+              "start": "09:30",
+              "end": "11:00",
+              "kind": "outing",
+              "title": "North Regional Library"
+            },
+            {
+              "start": "11:00",
+              "end": "11:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:20",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "15:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Crawl through tunnels and shake a parachute",
+          "main": {
+            "ref": "event:durham-rec:19841:2026-12-04",
+            "arrive": "09:50",
+            "leave": "11:30",
+            "why": "Your toddler plays in the gym at Walltown Park Rec Ctr with a parachute and tunnels, alongside other little ones. A family needs to sign up.",
+            "tips": [
+              "Wear clothes that are easy to crawl in.",
+              "Join in on the parachute and let your child copy you.",
+              "Give a ten minute warning before you leave."
+            ],
+            "interests": [
+              "movement"
+            ],
+            "also": [],
+            "area": "durham",
+            "outdoor": false,
+            "source": {
+              "kind": "event",
+              "title": "Total Tot Time",
+              "start": "2026-12-04T10:00:00",
+              "end": "2026-12-04T12:00:00",
+              "venue": "Walltown Park Rec Ctr",
+              "address": "1308 W Club Blvd, Durham, NC",
+              "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+              "cost": null,
+              "lat": 36.018264,
+              "lon": -78.91403399999999,
+              "ages": "0 - 4",
+              "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19841?locale=en-US",
+              "indoor": true,
+              "area": "durham",
+              "source": "durham-rec",
+              "dropIn": false
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "place:beech-bluff-county-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler plays at Beech Bluff County Park, then joins Budding Sprouts to learn where insects go in winter. A family needs to sign up.",
+              "tips": [
+                "Play for about 20 minutes, then walk to the Harvest Hub before 10:00.",
+                "Let your child lead the search."
+              ],
+              "interests": [
+                "nature",
+                "science"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake-parks:9458",
+                  "source": {
+                    "kind": "event",
+                    "title": "Budding Sprouts: Where are the Insects?",
+                    "start": "2026-12-04T10:00:00",
+                    "end": "2026-12-04T11:00:00",
+                    "venue": "Beech Bluff County Park",
+                    "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                    "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "cost": "Free",
+                    "lat": 35.58537279715877,
+                    "lon": -78.6793341971644,
+                    "ages": "At least 2 but less than 6",
+                    "registration": "https://apm.activecommunities.com/wakeparks/Activity_Search/budding-sprouts-where-are-the-insects/9458?locale=en-US",
+                    "indoor": false,
+                    "area": "south-wake",
+                    "source": "wake-parks",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/beech-bluff-county-park",
+                "amenities": [
+                  "playground",
+                  "garden",
+                  "greenway",
+                  "restroom",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "south-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "place:pullen-park-amusements",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler can ride the carousel and the train, then explore the playground at Pullen Park.",
+              "tips": [
+                "Let your child pick the first ride.",
+                "Leave right after a ride so goodbye is easier."
+              ],
+              "interests": [
+                "vehicles",
+                "movement"
+              ],
+              "also": [],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Pullen Park Amusements",
+                "address": "410 Park Ave, Raleigh, NC 27606",
+                "lat": 35.7806,
+                "lon": -78.66396,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                "amenities": [
+                  "carousel",
+                  "boating",
+                  "train",
+                  "amusements",
+                  "courts",
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": {
+                  "mon": "10 a.m.–6 p.m.",
+                  "tue": "10 a.m.–6 p.m.",
+                  "wed": "10 a.m.–6 p.m.",
+                  "thu": "10 a.m.–6 p.m.",
+                  "fri": "10 a.m.–6 p.m.",
+                  "sat": "10 a.m.–6 p.m.",
+                  "sun": "10 a.m.–6 p.m."
+                },
+                "cost": "Free to get in; rides $2 a ticket"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6a90c82fce226fb8f3f328cc:2026-12-04T13:00:00",
+              "arrive": "14:30",
+              "leave": "16:30",
+              "why": "Your toddler sees dinosaurs, prehistoric sea creatures and Ice Age giants at Jurassic Quest, then runs at Method Community Park.",
+              "tips": [
+                "Ask your child to roar like {their} favorite dinosaur.",
+                "Leave Jurassic Quest by 3:45 pm so the park has some daylight."
+              ],
+              "interests": [
+                "dinosaurs",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "place:method-community-park",
+                  "source": {
+                    "kind": "park",
+                    "title": "Method Community Park",
+                    "address": "514 Method Rd, Raleigh, NC 27607",
+                    "lat": 35.79273,
+                    "lon": -78.69476,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/method-community-park",
+                    "amenities": [
+                      "community-center",
+                      "picnic-shelter",
+                      "courts",
+                      "fields",
+                      "playground"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": null,
+                    "cost": "Free"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds",
+                "start": "2026-12-04T13:00:00",
+                "end": "2026-12-04T16:00:00",
+                "venue": "North Carolina State Fairgrounds",
+                "address": "4285 Trinity Rd, Raleigh, NC 27607",
+                "url": "https://ticketmaster.evyy.net/c/2935485/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fjurassic-quest-raleigh-nc-north-carolina-state-fairgrounds-tickets-FPK0GV%3Fref%3Dticketmaster&utm_medium=affiliate",
+                "cost": null,
+                "lat": 35.7955567,
+                "lon": -78.7113889,
+                "ages": null,
+                "registration": null,
+                "indoor": null,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "event:wake:24991",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler watches model trains travel through different scenes at North Regional Library.",
+              "tips": [
+                "Ask your child to point out each train as it passes.",
+                "Bring a snack for the car ride home."
+              ],
+              "interests": [
+                "vehicles"
+              ],
+              "also": [],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Model Train Exhibit",
+                "start": "2026-12-04T09:30:00-05:00",
+                "end": "2026-12-04T12:30:00-05:00",
+                "venue": "North Regional Library",
+                "address": "7009 Harps Mill Road, Raleigh, NC",
+                "url": "https://www.wake.gov/events/model-train-exhibit-5",
+                "cost": "Free",
+                "lat": 35.880907380619,
+                "lon": -78.6281516610688,
+                "ages": "Young Children All Ages School-Age Children Teens",
+                "registration": null,
+                "indoor": true,
+                "area": "north-raleigh",
+                "source": "wake-county",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:10",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:10",
+              "end": "09:30",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:30",
+              "end": "09:50",
+              "kind": "travel",
+              "title": "Drive to Walltown Park Rec Ctr"
+            },
+            {
+              "start": "09:50",
+              "end": "11:30",
+              "kind": "outing",
+              "title": "Walltown Park Rec Ctr"
+            },
+            {
+              "start": "11:30",
+              "end": "11:50",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:50",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "plan": "early-nap",
+          "message": "Beech Bluff County Park is outdoors and the forecast is now 68% chance of rain"
+        },
+        {
+          "plan": "late-nap",
+          "message": "Jurassic Quest – Raleigh, NC | North Carolina State Fairgrounds is outdoors and the forecast is now 68% chance of rain"
+        }
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.423Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Friday",
+      "tempF": 71,
+      "precipProbability": 56,
+      "shortForecast": "Rain Showers Likely",
+      "windMph": 6,
+      "windFrom": "S",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 50,
+          "pop": 12,
+          "cloud": 81
+        },
+        {
+          "t": "06:00",
+          "tempF": 50,
+          "pop": 12,
+          "cloud": 79
+        },
+        {
+          "t": "07:00",
+          "tempF": 51,
+          "pop": 36,
+          "cloud": 78
+        },
+        {
+          "t": "08:00",
+          "tempF": 53,
+          "pop": 36,
+          "cloud": 78
+        },
+        {
+          "t": "09:00",
+          "tempF": 56,
+          "pop": 36,
+          "cloud": 79
+        },
+        {
+          "t": "10:00",
+          "tempF": 59,
+          "pop": 36,
+          "cloud": 79
+        },
+        {
+          "t": "11:00",
+          "tempF": 63,
+          "pop": 36,
+          "cloud": 80
+        },
+        {
+          "t": "12:00",
+          "tempF": 66,
+          "pop": 36,
+          "cloud": 82
+        },
+        {
+          "t": "13:00",
+          "tempF": 69,
+          "pop": 56,
+          "cloud": 83
+        },
+        {
+          "t": "14:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 82
+        },
+        {
+          "t": "15:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 81
+        },
+        {
+          "t": "16:00",
+          "tempF": 70,
+          "pop": 56,
+          "cloud": 80
+        },
+        {
+          "t": "17:00",
+          "tempF": 68,
+          "pop": 56,
+          "cloud": 84
+        },
+        {
+          "t": "18:00",
+          "tempF": 66,
+          "pop": 56,
+          "cloud": 89
+        },
+        {
+          "t": "19:00",
+          "tempF": 65,
+          "pop": 82,
+          "cloud": 93
+        },
+        {
+          "t": "20:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 92
+        },
+        {
+          "t": "21:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 90
+        },
+        {
+          "t": "22:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 89
+        },
+        {
+          "t": "23:00",
+          "tempF": 64,
+          "pop": 82,
+          "cloud": 90
+        }
+      ]
+    },
+    "hidden": []
+  }
+}

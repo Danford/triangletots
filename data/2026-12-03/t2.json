@@ -1,0 +1,1234 @@
+{
+  "date": "2026-12-03",
+  "band": "t2",
+  "versions": [
+    {
+      "at": "2026-11-28T19:17:38.156Z",
+      "reason": null,
+      "forecast": "nws",
+      "weather": {
+        "period": "Thursday",
+        "tempF": 64,
+        "precipProbability": 1,
+        "shortForecast": "Mostly Sunny",
+        "windMph": 3,
+        "windFrom": "SW",
+        "hours": [
+          {
+            "t": "05:00",
+            "tempF": 38,
+            "pop": 0,
+            "cloud": 36
+          },
+          {
+            "t": "06:00",
+            "tempF": 38,
+            "pop": 0,
+            "cloud": 36
+          },
+          {
+            "t": "07:00",
+            "tempF": 39,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "08:00",
+            "tempF": 43,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "09:00",
+            "tempF": 48,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "10:00",
+            "tempF": 53,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "11:00",
+            "tempF": 57,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "12:00",
+            "tempF": 60,
+            "pop": 1,
+            "cloud": 49
+          },
+          {
+            "t": "13:00",
+            "tempF": 62,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "14:00",
+            "tempF": 63,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "15:00",
+            "tempF": 64,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "16:00",
+            "tempF": 63,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "17:00",
+            "tempF": 61,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "18:00",
+            "tempF": 58,
+            "pop": 1,
+            "cloud": 61
+          },
+          {
+            "t": "19:00",
+            "tempF": 55,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "20:00",
+            "tempF": 53,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "21:00",
+            "tempF": 52,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "22:00",
+            "tempF": 51,
+            "pop": 3,
+            "cloud": 73
+          },
+          {
+            "t": "23:00",
+            "tempF": 51,
+            "pop": 3,
+            "cloud": 73
+          }
+        ]
+      },
+      "plans": [
+        {
+          "nap": "early-nap",
+          "napLabel": "One nap, 12 to 2",
+          "headline": "Play at the park, then nature stories outdoors",
+          "main": {
+            "ref": "place:laurel-hills-park",
+            "arrive": "10:00",
+            "leave": "11:15",
+            "why": "Your toddler runs at Laurel Hills Park, then listens to a nature story in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation.",
+            "tips": [
+              "Keep the playground to about 20 minutes so you reach the story on time.",
+              "Let your child sit wherever {they} feel{s} comfortable.",
+              "Bring a snack for the ride home."
+            ],
+            "interests": [
+              "nature",
+              "stories",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:macaroni-kid:69a33904ae3655795c3e64c0:2026-12-03T10:30:00",
+                "source": {
+                  "kind": "event",
+                  "title": "Nature Stories",
+                  "start": "2026-12-03T10:30:00",
+                  "end": "2026-12-03T11:30:00",
+                  "venue": "Prairie Ridge Ecostation",
+                  "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                  "url": "https://www.facebook.com/events/4192474794346328/4192474874346320",
+                  "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                  "lat": 35.8121965,
+                  "lon": -78.7145517,
+                  "ages": null,
+                  "registration": null,
+                  "indoor": false,
+                  "area": "raleigh",
+                  "source": "macaroni-kid",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "raleigh",
+            "outdoor": true,
+            "source": {
+              "kind": "park",
+              "title": "Laurel Hills Park",
+              "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+              "lat": 35.82986,
+              "lon": -78.69733,
+              "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+              "amenities": [
+                "community-center",
+                "playground",
+                "picnic-shelter",
+                "courts",
+                "fields"
+              ],
+              "indoor": false,
+              "area": "raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:wake-parks:8358:2026-12-03",
+              "arrive": "09:00",
+              "leave": "10:30",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park and reads one page of the story at each stop.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end of the loop."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-03T08:00:00",
+                "end": "2026-12-03T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:northgate-park",
+              "arrive": "09:30",
+              "leave": "11:15",
+              "why": "Your toddler plays at Northgate Park, then goes into the gym at Edison Johnson Rec Ctr for Total Tot Time with a parachute and tunnels. A family needs to sign up.",
+              "tips": [
+                "Wear clothes that are easy to crawl in.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:durham-rec:19599:2026-12-03",
+                  "source": {
+                    "kind": "event",
+                    "title": "Total Tot Time",
+                    "start": "2026-12-03T10:00:00",
+                    "end": "2026-12-03T12:00:00",
+                    "venue": "Edison Johnson Rec Ctr",
+                    "address": "W Murray Ave, Durham, NC",
+                    "url": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "cost": null,
+                    "lat": 36.0299,
+                    "lon": -78.9011,
+                    "ages": "0 - 6",
+                    "registration": "https://apm.activecommunities.com/dprplaymore/Activity_Search/total-tot-time/19599?locale=en-US",
+                    "indoor": true,
+                    "area": "durham",
+                    "source": "durham-rec",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "durham",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Northgate Park",
+                "address": "300 W Club Blvd, Durham, NC",
+                "lat": 36.02113714285714,
+                "lon": -78.89581,
+                "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "durham",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:macaroni-kid:6ae0a467b1229155796f811c:2026-12-03T10:00:00",
+              "arrive": "09:55",
+              "leave": "11:15",
+              "why": "Your toddler goes on a short adventure through an apartment building at Knock Knock, then rides or explores at Pullen Park Amusements.",
+              "tips": [
+                "Talk about knocking on doors in the car.",
+                "Let your child pick the first ride and leave on a ride."
+              ],
+              "interests": [
+                "stories",
+                "vehicles"
+              ],
+              "also": [
+                {
+                  "ref": "place:pullen-park-amusements",
+                  "source": {
+                    "kind": "park",
+                    "title": "Pullen Park Amusements",
+                    "address": "410 Park Ave, Raleigh, NC 27606",
+                    "lat": 35.7806,
+                    "lon": -78.66396,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                    "amenities": [
+                      "carousel",
+                      "boating",
+                      "train",
+                      "amusements",
+                      "courts",
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "mon": "10 a.m.–6 p.m.",
+                      "tue": "10 a.m.–6 p.m.",
+                      "wed": "10 a.m.–6 p.m.",
+                      "thu": "10 a.m.–6 p.m.",
+                      "fri": "10 a.m.–6 p.m.",
+                      "sat": "10 a.m.–6 p.m.",
+                      "sun": "10 a.m.–6 p.m."
+                    },
+                    "cost": "Free to get in; rides $2 a ticket"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-03T10:00:00",
+                "end": "2026-12-03T10:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240634214133",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:plummer-park",
+              "arrive": "15:30",
+              "leave": "17:00",
+              "why": "Your toddler plays at Plummer Park, then joins the Cookiemobile, the Bookmobile with a winter makeover, for crafts and games.",
+              "tips": [
+                "Keep the playground to about 20 minutes.",
+                "Let your child pick one craft and take {their} time."
+              ],
+              "interests": [
+                "art",
+                "vehicles",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:wake:25056",
+                  "source": {
+                    "kind": "event",
+                    "title": "Cookiemobile!",
+                    "start": "2026-12-03T16:00:00-05:00",
+                    "end": "2026-12-03T18:00:00-05:00",
+                    "venue": "Northeast Regional Library",
+                    "address": "14401 Green Elm Lane, Raleigh, NC",
+                    "url": "https://www.wake.gov/events/cookiemobile-0",
+                    "cost": "Free",
+                    "lat": 35.9541926372282,
+                    "lon": -78.5438512128256,
+                    "ages": "Young Children School-Age Children",
+                    "registration": null,
+                    "indoor": true,
+                    "area": "north-raleigh",
+                    "source": "wake-county",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "north-raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "park",
+                "title": "Plummer Park",
+                "address": "965 Jones Wynd, Wake Forest, NC",
+                "lat": 35.96978706226675,
+                "lon": -78.5486469005171,
+                "url": "https://www.wakeforestnc.gov/parks-recreation-cultural-resources/parks-facilities/plummer-park",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter"
+                ],
+                "indoor": false,
+                "area": "north-raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "09:20",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "09:20",
+              "end": "09:40",
+              "kind": "routine",
+              "title": "Get ready to go",
+              "detail": "Shoes on, the bag, water and a snack."
+            },
+            {
+              "start": "09:40",
+              "end": "10:00",
+              "kind": "travel",
+              "title": "Drive to Laurel Hills Park"
+            },
+            {
+              "start": "10:00",
+              "end": "10:20",
+              "kind": "outing",
+              "title": "Laurel Hills Park"
+            },
+            {
+              "start": "10:20",
+              "end": "10:30",
+              "kind": "travel",
+              "title": "Drive to Prairie Ridge Ecostation"
+            },
+            {
+              "start": "10:30",
+              "end": "11:15",
+              "kind": "outing",
+              "title": "Nature Stories"
+            },
+            {
+              "start": "11:15",
+              "end": "11:35",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "11:35",
+              "end": "12:00",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:20",
+              "kind": "routine",
+              "title": "Up and a snack"
+            },
+            {
+              "start": "14:20",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "late-nap",
+          "napLabel": "One nap, 1 to 3",
+          "headline": "Play at the park, then crafts at the Cookiemobile",
+          "main": {
+            "ref": "place:plummer-park",
+            "arrive": "15:30",
+            "leave": "17:00",
+            "why": "Your toddler plays at Plummer Park, then joins the Cookiemobile, the Bookmobile with a winter makeover, for crafts and games at Northeast Regional Library.",
+            "tips": [
+              "Keep the playground to about 20 minutes so you arrive on time.",
+              "Let your child pick one craft and take {their} time.",
+              "Bring a snack for the ride home."
+            ],
+            "interests": [
+              "art",
+              "vehicles",
+              "movement"
+            ],
+            "also": [
+              {
+                "ref": "event:wake:25056",
+                "source": {
+                  "kind": "event",
+                  "title": "Cookiemobile!",
+                  "start": "2026-12-03T16:00:00-05:00",
+                  "end": "2026-12-03T18:00:00-05:00",
+                  "venue": "Northeast Regional Library",
+                  "address": "14401 Green Elm Lane, Raleigh, NC",
+                  "url": "https://www.wake.gov/events/cookiemobile-0",
+                  "cost": "Free",
+                  "lat": 35.9541926372282,
+                  "lon": -78.5438512128256,
+                  "ages": "Young Children School-Age Children",
+                  "registration": null,
+                  "indoor": true,
+                  "area": "north-raleigh",
+                  "source": "wake-county",
+                  "dropIn": false
+                }
+              }
+            ],
+            "area": "north-raleigh",
+            "outdoor": false,
+            "source": {
+              "kind": "park",
+              "title": "Plummer Park",
+              "address": "965 Jones Wynd, Wake Forest, NC",
+              "lat": 35.96978706226675,
+              "lon": -78.5486469005171,
+              "url": "https://www.wakeforestnc.gov/parks-recreation-cultural-resources/parks-facilities/plummer-park",
+              "amenities": [
+                "playground",
+                "picnic-shelter"
+              ],
+              "indoor": false,
+              "area": "north-raleigh",
+              "hours": null,
+              "cost": "Free"
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ae0a467b1229155796f811c:2026-12-03T10:00:00",
+              "arrive": "09:55",
+              "leave": "11:30",
+              "why": "Your toddler goes on a short adventure through an apartment building at Knock Knock, then rides or explores at Pullen Park Amusements.",
+              "tips": [
+                "Talk about knocking on doors in the car.",
+                "Let your child pick the first ride and leave on a ride."
+              ],
+              "interests": [
+                "stories",
+                "vehicles"
+              ],
+              "also": [
+                {
+                  "ref": "place:pullen-park-amusements",
+                  "source": {
+                    "kind": "park",
+                    "title": "Pullen Park Amusements",
+                    "address": "410 Park Ave, Raleigh, NC 27606",
+                    "lat": 35.7806,
+                    "lon": -78.66396,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                    "amenities": [
+                      "carousel",
+                      "boating",
+                      "train",
+                      "amusements",
+                      "courts",
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "mon": "10 a.m.–6 p.m.",
+                      "tue": "10 a.m.–6 p.m.",
+                      "wed": "10 a.m.–6 p.m.",
+                      "thu": "10 a.m.–6 p.m.",
+                      "fri": "10 a.m.–6 p.m.",
+                      "sat": "10 a.m.–6 p.m.",
+                      "sun": "10 a.m.–6 p.m."
+                    },
+                    "cost": "Free to get in; rides $2 a ticket"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-03T10:00:00",
+                "end": "2026-12-03T10:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240634214133",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-03",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child lead from page to page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-03T08:00:00",
+                "end": "2026-12-03T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            },
+            {
+              "ref": "place:wendell-park",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler runs, climbs and explores at Wendell Park at {their} own pace.",
+              "tips": [
+                "Bring a snack and use the picnic shelter for a break.",
+                "Give a ten minute warning before you leave."
+              ],
+              "interests": [
+                "movement",
+                "nature"
+              ],
+              "also": [],
+              "area": "east-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Wendell Park",
+                "address": "601 W. Third Street, Wendell, NC",
+                "lat": 35.78171909213524,
+                "lon": -78.37858290652449,
+                "url": "https://townofwendellnc.gov/departments/parks_and_recreation/facilities___rentals/index.php",
+                "amenities": [
+                  "playground",
+                  "picnic-shelter",
+                  "restroom",
+                  "greenway"
+                ],
+                "indoor": false,
+                "area": "east-wake",
+                "hours": null,
+                "cost": "Free"
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "15:00",
+              "end": "15:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "15:10",
+              "end": "15:30",
+              "kind": "travel",
+              "title": "Drive to Plummer Park"
+            },
+            {
+              "start": "15:30",
+              "end": "15:50",
+              "kind": "outing",
+              "title": "Plummer Park"
+            },
+            {
+              "start": "15:50",
+              "end": "16:00",
+              "kind": "travel",
+              "title": "Drive to Northeast Regional Library"
+            },
+            {
+              "start": "16:00",
+              "end": "17:00",
+              "kind": "outing",
+              "title": "Cookiemobile!"
+            },
+            {
+              "start": "17:00",
+              "end": "17:20",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:20",
+              "end": "18:30",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "19:15",
+              "end": "20:00",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        },
+        {
+          "nap": "short-nap",
+          "napLabel": "Short nap, 1 to 2",
+          "headline": "Free play in Cary, then a run at the park",
+          "main": {
+            "ref": "event:macaroni-kid:6b00ca6992f3db2a26d16de0:2026-12-03T13:30:00",
+            "arrive": "14:30",
+            "leave": "16:40",
+            "why": "Your toddler enjoys free open play at We Rock the Spectrum in Cary, then runs and explores at Robert V. Godbold Park.",
+            "tips": [
+              "Let your child choose what to try first.",
+              "Give a ten minute warning before you head to the park.",
+              "Pack a snack for the park."
+            ],
+            "interests": [
+              "movement",
+              "nature"
+            ],
+            "also": [
+              {
+                "ref": "place:robert-v-godbold-park",
+                "source": {
+                  "kind": "park",
+                  "title": "Robert V. Godbold Park",
+                  "address": "2050 NW Maynard Road, Cary, NC",
+                  "lat": 35.801358407374735,
+                  "lon": -78.79136661384827,
+                  "url": "http://www.townofcary.org/recreation-enjoyment/parks-greenways-environment/parks/robert-v-godbold-park",
+                  "amenities": [
+                    "playground",
+                    "restroom",
+                    "greenway"
+                  ],
+                  "indoor": false,
+                  "area": "cary-apex",
+                  "hours": null,
+                  "cost": "Free"
+                }
+              }
+            ],
+            "area": "cary-apex",
+            "outdoor": true,
+            "source": {
+              "kind": "event",
+              "title": "Open Play - Please Book Ahead",
+              "start": "2026-12-03T13:30:00",
+              "end": "2026-12-03T18:00:00",
+              "venue": "We Rock the Spectrum - Cary",
+              "address": "2104 Village Market Place, Morrisville, NC 27560",
+              "url": null,
+              "cost": "If you arrive after 4:00 PM, feel free to walk in, and our staff will assist you with registration at the front desk",
+              "lat": 35.8082619,
+              "lon": -78.81684659999999,
+              "ages": null,
+              "registration": null,
+              "indoor": null,
+              "area": "cary-apex",
+              "source": "macaroni-kid",
+              "dropIn": true
+            }
+          },
+          "alternatives": [
+            {
+              "ref": "event:macaroni-kid:6ae0a467b1229155796f811c:2026-12-03T10:00:00",
+              "arrive": "09:55",
+              "leave": "12:00",
+              "why": "Your toddler goes on a short adventure through an apartment building at Knock Knock, then rides or explores at Pullen Park Amusements.",
+              "tips": [
+                "Talk about knocking on doors in the car.",
+                "Let your child pick the first ride and leave on a ride."
+              ],
+              "interests": [
+                "stories",
+                "vehicles"
+              ],
+              "also": [
+                {
+                  "ref": "place:pullen-park-amusements",
+                  "source": {
+                    "kind": "park",
+                    "title": "Pullen Park Amusements",
+                    "address": "410 Park Ave, Raleigh, NC 27606",
+                    "lat": 35.7806,
+                    "lon": -78.66396,
+                    "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+                    "amenities": [
+                      "carousel",
+                      "boating",
+                      "train",
+                      "amusements",
+                      "courts",
+                      "playground",
+                      "picnic-shelter"
+                    ],
+                    "indoor": false,
+                    "area": "raleigh",
+                    "hours": {
+                      "mon": "10 a.m.–6 p.m.",
+                      "tue": "10 a.m.–6 p.m.",
+                      "wed": "10 a.m.–6 p.m.",
+                      "thu": "10 a.m.–6 p.m.",
+                      "fri": "10 a.m.–6 p.m.",
+                      "sat": "10 a.m.–6 p.m.",
+                      "sun": "10 a.m.–6 p.m."
+                    },
+                    "cost": "Free to get in; rides $2 a ticket"
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": false,
+              "source": {
+                "kind": "event",
+                "title": "Knock Knock - Theatre for the Very Young (TVY)",
+                "start": "2026-12-03T10:00:00",
+                "end": "2026-12-03T10:30:00",
+                "venue": "Raleigh Little Theatre",
+                "address": "301 Pogue St, Raleigh, NC 27607",
+                "url": "https://www.facebook.com/events/1642240614214135/1642240634214133",
+                "cost": null,
+                "lat": 35.791719,
+                "lon": -78.6688599,
+                "ages": null,
+                "registration": null,
+                "indoor": true,
+                "area": "raleigh",
+                "source": "macaroni-kid",
+                "dropIn": false
+              }
+            },
+            {
+              "ref": "place:laurel-hills-park",
+              "arrive": "10:00",
+              "leave": "11:30",
+              "why": "Your toddler runs at Laurel Hills Park, then listens to a nature story in the Nature PlaySpace Amphitheater at Prairie Ridge Ecostation.",
+              "tips": [
+                "Keep the playground to about 20 minutes.",
+                "Bring a snack for the ride home."
+              ],
+              "interests": [
+                "nature",
+                "stories",
+                "movement"
+              ],
+              "also": [
+                {
+                  "ref": "event:macaroni-kid:69a33904ae3655795c3e64c0:2026-12-03T10:30:00",
+                  "source": {
+                    "kind": "event",
+                    "title": "Nature Stories",
+                    "start": "2026-12-03T10:30:00",
+                    "end": "2026-12-03T11:30:00",
+                    "venue": "Prairie Ridge Ecostation",
+                    "address": "1671 Gold Star Dr, Raleigh, NC 27607",
+                    "url": "https://www.facebook.com/events/4192474794346328/4192474874346320",
+                    "cost": "This free program is suitable for children aged 7 and younger, although everyone is welcome to participate",
+                    "lat": 35.8121965,
+                    "lon": -78.7145517,
+                    "ages": null,
+                    "registration": null,
+                    "indoor": false,
+                    "area": "raleigh",
+                    "source": "macaroni-kid",
+                    "dropIn": false
+                  }
+                }
+              ],
+              "area": "raleigh",
+              "outdoor": true,
+              "source": {
+                "kind": "park",
+                "title": "Laurel Hills Park",
+                "address": "3808 Edwards Mill Rd, Raleigh, NC 27612",
+                "lat": 35.82986,
+                "lon": -78.69733,
+                "url": "https://raleighnc.gov/parks-and-recreation/places/laurel-hills-park",
+                "amenities": [
+                  "community-center",
+                  "playground",
+                  "picnic-shelter",
+                  "courts",
+                  "fields"
+                ],
+                "indoor": false,
+                "area": "raleigh",
+                "hours": null,
+                "cost": "Free"
+              }
+            },
+            {
+              "ref": "event:wake-parks:8358:2026-12-03",
+              "arrive": "09:30",
+              "leave": "11:00",
+              "why": "Your toddler follows the StoryWalk loop at Beech Bluff County Park, reading a story one page at a time.",
+              "tips": [
+                "Let your child run ahead to the next page.",
+                "Bring a snack for the end."
+              ],
+              "interests": [
+                "stories",
+                "nature"
+              ],
+              "also": [],
+              "area": "south-wake",
+              "outdoor": true,
+              "source": {
+                "kind": "event",
+                "title": "Beech Bluff County Park StoryWalk® 2026 (Self-Led)",
+                "start": "2026-12-03T08:00:00",
+                "end": "2026-12-03T17:30:00",
+                "venue": "Beech Bluff County Park",
+                "address": "Beech Bluff Park Drive, Fuquay-Varina, NC",
+                "url": "https://apm.activecommunities.com/wakeparks/Activity_Search/beech-bluff-county-park-storywalk-2026-self-led/8358?locale=en-US",
+                "cost": "Free",
+                "lat": 35.58537279715877,
+                "lon": -78.6793341971644,
+                "ages": null,
+                "registration": false,
+                "indoor": false,
+                "area": "south-wake",
+                "source": "wake-parks",
+                "dropIn": true
+              }
+            }
+          ],
+          "rainBackup": null,
+          "timeline": [
+            {
+              "start": "07:00",
+              "end": "07:30",
+              "kind": "meal",
+              "title": "Up and breakfast"
+            },
+            {
+              "start": "07:30",
+              "end": "12:15",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "meal",
+              "title": "Lunch"
+            },
+            {
+              "start": "12:45",
+              "end": "13:00",
+              "kind": "quiet",
+              "title": "Wind down",
+              "detail": "A couple of books to settle."
+            },
+            {
+              "start": "13:00",
+              "end": "14:00",
+              "kind": "nap",
+              "title": "Nap"
+            },
+            {
+              "start": "14:00",
+              "end": "14:10",
+              "kind": "routine",
+              "title": "Up, a snack and out the door",
+              "detail": "Have the bag packed and by the door before the nap."
+            },
+            {
+              "start": "14:10",
+              "end": "14:30",
+              "kind": "travel",
+              "title": "Drive to We Rock the Spectrum - Cary"
+            },
+            {
+              "start": "14:30",
+              "end": "16:40",
+              "kind": "outing",
+              "title": "We Rock the Spectrum - Cary"
+            },
+            {
+              "start": "16:40",
+              "end": "17:00",
+              "kind": "travel",
+              "title": "Drive home"
+            },
+            {
+              "start": "17:00",
+              "end": "18:00",
+              "kind": "play",
+              "title": "Play at home"
+            },
+            {
+              "start": "18:00",
+              "end": "18:45",
+              "kind": "meal",
+              "title": "Dinner"
+            },
+            {
+              "start": "18:45",
+              "end": "19:30",
+              "kind": "routine",
+              "title": "Bath, books and bed"
+            }
+          ]
+        }
+      ],
+      "dropped": [
+        "[late-nap] alternative place:cornwallis-road-park Liv and Sing! is for Baby, Kindergarten, Pre-School, Toddler",
+        "[short-nap] alternative place:old-north-durham-park Bilingual Storytime at The Nasher / Cuento Bilingüe en el Museo de Arte Nasher is for Baby, Kindergarten, Pre-School, Toddler"
+      ]
+    }
+  ],
+  "checked": {
+    "at": "2026-12-02T11:03:48.400Z",
+    "forecast": "nws",
+    "weather": {
+      "period": "Thursday",
+      "tempF": 64,
+      "precipProbability": 0,
+      "shortForecast": "Partly Sunny",
+      "windMph": 2,
+      "windFrom": "SW",
+      "hours": [
+        {
+          "t": "05:00",
+          "tempF": 39,
+          "pop": 0,
+          "cloud": 51
+        },
+        {
+          "t": "06:00",
+          "tempF": 38,
+          "pop": 0,
+          "cloud": 52
+        },
+        {
+          "t": "07:00",
+          "tempF": 38,
+          "pop": 0,
+          "cloud": 53
+        },
+        {
+          "t": "08:00",
+          "tempF": 39,
+          "pop": 0,
+          "cloud": 36
+        },
+        {
+          "t": "09:00",
+          "tempF": 45,
+          "pop": 0,
+          "cloud": 28
+        },
+        {
+          "t": "10:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 21
+        },
+        {
+          "t": "11:00",
+          "tempF": 56,
+          "pop": 0,
+          "cloud": 21
+        },
+        {
+          "t": "12:00",
+          "tempF": 61,
+          "pop": 0,
+          "cloud": 34
+        },
+        {
+          "t": "13:00",
+          "tempF": 62,
+          "pop": 0,
+          "cloud": 49
+        },
+        {
+          "t": "14:00",
+          "tempF": 63,
+          "pop": 0,
+          "cloud": 62
+        },
+        {
+          "t": "15:00",
+          "tempF": 64,
+          "pop": 0,
+          "cloud": 63
+        },
+        {
+          "t": "16:00",
+          "tempF": 63,
+          "pop": 0,
+          "cloud": 82
+        },
+        {
+          "t": "17:00",
+          "tempF": 60,
+          "pop": 0,
+          "cloud": 88
+        },
+        {
+          "t": "18:00",
+          "tempF": 58,
+          "pop": 0,
+          "cloud": 92
+        },
+        {
+          "t": "19:00",
+          "tempF": 53,
+          "pop": 0,
+          "cloud": 96
+        },
+        {
+          "t": "20:00",
+          "tempF": 53,
+          "pop": 0,
+          "cloud": 92
+        },
+        {
+          "t": "21:00",
+          "tempF": 52,
+          "pop": 0,
+          "cloud": 85
+        },
+        {
+          "t": "22:00",
+          "tempF": 51,
+          "pop": 0,
+          "cloud": 78
+        },
+        {
+          "t": "23:00",
+          "tempF": 50,
+          "pop": 0,
+          "cloud": 79
+        }
+      ]
+    },
+    "hidden": []
+  }
+}
